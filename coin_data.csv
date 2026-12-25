@@ -1,0 +1,623 @@
+﻿Country,Currency,Denomination,N ID,Name,Years,Gold/silver,
+United States,Dollar,0.5c,30315,½ Cent,1793,,
+United States,Dollar,0.5c,55103,,1794-1797,,
+United States,Dollar,0.5c,16948,,"1800,1802-1808",,
+United States,Dollar,0.5c,30704,,"1809-1811,1825,1826,1828,1829,1831-1836",,
+United States,Dollar,0.5c,24585,,1840-1857,,
+United States,Dollar,1c,23012,,1787,,
+United States,Dollar,1c,24559,,1793,,
+United States,Dollar,1c,24558,,1793,,
+United States,Dollar,1c,23468,,1793-1796,,
+United States,Dollar,1c,16940,,1796-1807,,
+United States,Dollar,1c,16947,,1808-1814,,
+United States,Dollar,1c,14203,,1816-1835,,
+United States,Dollar,1c,19856,,1835-1839,,
+United States,Dollar,1c,982,,1839-1857,,
+United States,Dollar,1c,14014,,1857-1858,,
+United States,Dollar,1c,4567,,1859,,
+United States,Dollar,1c,1108,,1860-1864,,
+United States,Dollar,1c,2356,,1864-1909,,
+United States,Dollar,1c,908,,"1909-1942,1944-1958",,
+United States,Dollar,1c,3173,,1943,,
+United States,Dollar,1c,42,,1959-1982,,
+United States,Dollar,1c,43,,1982-2008,,
+United States,Dollar,1c,6731,,2009,,
+United States,Dollar,1c,7214,,2009,,
+United States,Dollar,1c,7579,,2009,,
+United States,Dollar,1c,7580,,2009,,
+United States,Dollar,1c,10969,,2010-2025,,
+United States,Dollar,2c,2296,,1864-1873,,
+United States,Dollar,3c,1129,,1851-1853,,
+United States,Dollar,3c,4727,,1854-1858,,
+United States,Dollar,3c,2702,,1859-1873,,
+United States,Dollar,3c,5336,,1865-1889,,
+United States,Dollar,5c,25428,"5 Cents ""Half Disme""",1792,, Check dates
+United States,Dollar,5c,25314,"5 Cents ""Flowing Hair Half Dime""",1794-1795,, Check dates
+United States,Dollar,5c,30319,"½ Dime ""Draped Bust Half Dime"" (small eagle)",1796-1797,, Check dates
+United States,Dollar,5c,30341,"½ Dime ""Draped Bust Half Dime"" (Heraldic eagle)",1800-1805,, Check dates
+United States,Dollar,5c,11135,"5 Cents ""Liberty Cap Half Dime""",1829-1837,, Check dates
+United States,Dollar,5c,14853,"½ Dime ""Seated Liberty Half Dime"" (without stars)",1837-1838,, Check dates
+United States,Dollar,5c,14854,"½ Dime ""Seated Liberty Half Dime"" (with stars no arrows)",1838-1853,, Check dates
+United States,Dollar,5c,6846,"½ Dime ""Seated Liberty Half Dime"" (arrows at date)",1853-1855,, Check dates
+United States,Dollar,5c,313670,"½ Dime ""Seated Liberty Half Dime"" (reduced weight)",1856-1859,, Check dates
+United States,Dollar,5c,17938,"½ Dime - ""Seated Liberty Half Dime"" (obverse legend)",1860-1873,, Check dates
+United States,Dollar,5c,14852,"5 Cents ""Shield Nickel""",1866-1867,, Check dates
+United States,Dollar,5c,4411,"5 Cents ""Shield Nickel"" (without rays)",1867-1883,, Check dates
+United States,Dollar,5c,18294,"5 Cents ""Liberty Nickel"" (without ""CENTS"")",1883,, Check dates
+United States,Dollar,5c,3683,"5 Cents ""Liberty Nickel"" (with ""CENTS"")",1883-1913,, Check dates
+United States,Dollar,5c,4728,"5 Cents ""Buffalo Nickel"" (raised ground)",1913,, Check dates
+United States,Dollar,5c,1109,"5 Cents ""Buffalo Nickel"" (flat ground)",1913-1938,, Check dates
+United States,Dollar,5c,44,"5 Cents ""Jefferson Nickel"" (1st portrait)",1938-2003,, Check dates
+United States,Dollar,5c,45,"5 Cents ""Jefferson Wartime Nickel"" (1st portrait)",1942-1945,, Check dates
+United States,Dollar,5c,46,"5 Cents ""Jefferson Nickel"" (Louisiana Purchase)",2004,, Check dates
+United States,Dollar,5c,47,"5 Cents ""Jefferson Nickel"" (Westward Journey Keelboat)",2004,, Check dates
+United States,Dollar,5c,48,"5 Cents ""Jefferson Nickel"" (Westward Journey Bison)",2005,, Check dates
+United States,Dollar,5c,49,"5 Cents ""Jefferson Nickel"" (Westward Journey Ocean View)",2005,, Check dates
+United States,Dollar,5c,50,"5 Cents ""Jefferson Nickel"" (2nd portrait Return to Monticello)",2006-2025,, Check dates
+United States,Dollar,5c,554482,"5 Cents ""Jefferson Nickel"" (Semiquincentennial)",2026,, Check dates
+United States,Dollar,10c,30320,"1 Dime ""Draped Bust Dime"" (small eagle)",1796-1797,, Check dates
+United States,Dollar,10c,30340,"1 Dime ""Draped Bust Dime"" (Heraldic eagle)",1798-1807,, Check dates
+United States,Dollar,10c,27521,"10 Cents ""Liberty Cap Dime"" (1st variety)",1809-1828,, Check dates
+United States,Dollar,10c,21828,"10 Cents ""Liberty Cap Dime"" (2nd variety)",1828-1837,, Check dates
+United States,Dollar,10c,30782,"1 Dime ""Seated Liberty Dime"" (no stars around rim)",1837-1838,, Check dates
+United States,Dollar,10c,9100,"1 Dime ""Seated Liberty Dime"" (with stars no arrows)",1838-1853,, Check dates
+United States,Dollar,10c,14243,"1 Dime ""Seated Liberty Dime"" (with stars and date arrows)",1853-1855,, Check dates
+United States,Dollar,10c,314650,"1 Dime ""Seated Liberty Dime"" (reduced weight)",1856-1860,, Check dates
+United States,Dollar,10c,18058,"1 Dime ""Seated Liberty Dime"" (without stars date arrows removed)",1860-1873,, Check dates
+United States,Dollar,10c,30783,"1 Dime ""Seated Liberty Dime"" (arrows at date)",1873-1874,, Check dates
+United States,Dollar,10c,317075,"1 Dime ""Seated Liberty Dime"" (without stars increased weight)",1875-1891,, Check dates
+United States,Dollar,10c,5830,"1 Dime ""Barber Dime""",1892-1916,, Check dates
+United States,Dollar,10c,51,"1 Dime ""Mercury Dime""",1916-1945,, Check dates
+United States,Dollar,10c,52,"1 Dime ""Roosevelt Silver Dime""",1946-1964,, Check dates
+United States,Dollar,10c,53,"1 Dime ""Roosevelt Dime""",1965-2025,, Check dates
+United States,Dollar,10c,541866,1 Dime (Emerging Liberty),2026,, Check dates
+United States,Dollar,20c,18403,"20 Cents ""Seated Liberty""",1875-1878,, Check dates
+United States,Dollar,25c,30321,"¼ Dollar ""Draped Bust Quarter"" (small eagle)",1796,, Check dates
+United States,Dollar,25c,30701,"25 Cents ""Draped Bust Quarter""",1804-1807,, Check dates
+United States,Dollar,25c,30778,"25 Cents ""Liberty Cap Quarter"" (with motto)",1815-1828,, Check dates
+United States,Dollar,25c,30781,"25 Cents ""Liberty Cap Quarter"" (without motto)",1831-1838,, Check dates
+United States,Dollar,25c,4942,"¼ Dollar ""Seated Liberty Quarter"" (without motto)",1838-1853,, Check dates
+United States,Dollar,25c,24992,"¼ Dollar ""Seated Liberty Quarter"" (without motto with rays and date arrows)",1853,, Check dates
+United States,Dollar,25c,24993,"¼ Dollar ""Seated Liberty Quarter"" (without motto with date arrows)",1854-1855,, Check dates
+United States,Dollar,25c,315915,"¼ Dollar ""Seated Liberty Quarter"" (without motto reduced weight)",1856-1866,, Check dates
+United States,Dollar,25c,3659,"¼ Dollar ""Seated Liberty Quarter"" (with motto without date arrows)",1866-1873,, Check dates
+United States,Dollar,25c,30784,"¼ Dollar ""Seated Liberty Quarter"" (with motto; with date arrows)",1873-1874,, Check dates
+United States,Dollar,25c,316352,"¼ Dollar ""Seated Liberty Quarter"" (with motto increased weight)",1875-1891,, Check dates
+United States,Dollar,25c,10591,"¼ Dollar ""Barber Quarter""",1892-1916,, Check dates
+United States,Dollar,25c,30785,"¼ Dollar ""Standing Liberty Quarter"" (No Stars Below Eagle)",1916-1917,, Check dates
+United States,Dollar,25c,3573,"¼ Dollar ""Standing Liberty Quarter"" (Stars Below Eagle)",1917-1930,, Check dates
+United States,Dollar,25c,54,"¼ Dollar ""Washington Silver Quarter""",1932-1964,, Check dates
+United States,Dollar,25c,55,"¼ Dollar ""Washington Quarter""",1965-1998,, Check dates
+United States,Dollar,25c,56,"¼ Dollar ""Washington Quarter"" (Bicentennial)",1976,, Check dates
+United States,Dollar,25c,604,"¼ Dollar ""Washington Quarter"" (Delaware)",1999,, Check dates
+United States,Dollar,25c,605,"¼ Dollar ""Washington Quarter"" (Pennsylvania)",1999,, Check dates
+United States,Dollar,25c,606,"¼ Dollar ""Washington Quarter"" (New Jersey)",1999,, Check dates
+United States,Dollar,25c,607,"¼ Dollar ""Washington Quarter"" (Georgia)",1999,, Check dates
+United States,Dollar,25c,608,"¼ Dollar ""Washington Quarter"" (Connecticut)",1999,, Check dates
+United States,Dollar,25c,609,"¼ Dollar ""Washington Quarter"" (Massachusetts)",2000,, Check dates
+United States,Dollar,25c,610,"¼ Dollar ""Washington Quarter"" (Maryland)",2000,, Check dates
+United States,Dollar,25c,611,"¼ Dollar ""Washington Quarter"" (South Carolina)",2000,, Check dates
+United States,Dollar,25c,612,"¼ Dollar ""Washington Quarter"" (New Hampshire)",2000,, Check dates
+United States,Dollar,25c,613,"¼ Dollar ""Washington Quarter"" (Virginia)",2000,, Check dates
+United States,Dollar,25c,614,"¼ Dollar ""Washington Quarter"" (New York)",2001,, Check dates
+United States,Dollar,25c,615,"¼ Dollar ""Washington Quarter"" (North Carolina)",2001,, Check dates
+United States,Dollar,25c,616,"¼ Dollar ""Washington Quarter"" (Rhode Island)",2001,, Check dates
+United States,Dollar,25c,617,"¼ Dollar ""Washington Quarter"" (Vermont)",2001,, Check dates
+United States,Dollar,25c,618,"¼ Dollar ""Washington Quarter"" (Kentucky)",2001,, Check dates
+United States,Dollar,25c,619,"¼ Dollar ""Washington Quarter"" (Tennessee)",2002,, Check dates
+United States,Dollar,25c,620,"¼ Dollar ""Washington Quarter"" (Ohio)",2002,, Check dates
+United States,Dollar,25c,621,"¼ Dollar ""Washington Quarter"" (Louisiana)",2002,, Check dates
+United States,Dollar,25c,622,"¼ Dollar ""Washington Quarter"" (Indiana)",2002,, Check dates
+United States,Dollar,25c,623,"¼ Dollar ""Washington Quarter"" (Mississippi)",2002,, Check dates
+United States,Dollar,25c,624,"¼ Dollar ""Washington Quarter"" (Illinois)",2003,, Check dates
+United States,Dollar,25c,625,"¼ Dollar ""Washington Quarter"" (Alabama)",2003,, Check dates
+United States,Dollar,25c,626,"¼ Dollar ""Washington Quarter"" (Maine)",2003,, Check dates
+United States,Dollar,25c,627,"¼ Dollar ""Washington Quarter"" (Missouri)",2003,, Check dates
+United States,Dollar,25c,628,"¼ Dollar ""Washington Quarter"" (Arkansas)",2003,, Check dates
+United States,Dollar,25c,629,"¼ Dollar ""Washington Quarter"" (Michigan)",2004,, Check dates
+United States,Dollar,25c,630,"¼ Dollar ""Washington Quarter"" (Florida)",2004,, Check dates
+United States,Dollar,25c,631,"¼ Dollar ""Washington Quarter"" (Texas)",2004,, Check dates
+United States,Dollar,25c,632,"¼ Dollar ""Washington Quarter"" (Iowa)",2004,, Check dates
+United States,Dollar,25c,633,"¼ Dollar ""Washington Quarter"" (Wisconsin)",2004,, Check dates
+United States,Dollar,25c,634,"¼ Dollar ""Washington Quarter"" (California)",2005,, Check dates
+United States,Dollar,25c,635,"¼ Dollar ""Washington Quarter"" (Minnesota)",2005,, Check dates
+United States,Dollar,25c,636,"¼ Dollar ""Washington Quarter"" (Oregon)",2005,, Check dates
+United States,Dollar,25c,637,"¼ Dollar ""Washington Quarter"" (Kansas)",2005,, Check dates
+United States,Dollar,25c,638,"¼ Dollar ""Washington Quarter"" (West Virginia)",2005,, Check dates
+United States,Dollar,25c,639,"¼ Dollar ""Washington Quarter"" (Nevada)",2006,, Check dates
+United States,Dollar,25c,640,"¼ Dollar ""Washington Quarter"" (Nebraska)",2006,, Check dates
+United States,Dollar,25c,641,"¼ Dollar ""Washington Quarter"" (Colorado)",2006,, Check dates
+United States,Dollar,25c,642,"¼ Dollar ""Washington Quarter"" (North Dakota)",2006,, Check dates
+United States,Dollar,25c,643,"¼ Dollar ""Washington Quarter"" (South Dakota)",2006,, Check dates
+United States,Dollar,25c,644,"¼ Dollar ""Washington Quarter"" (Montana)",2007,, Check dates
+United States,Dollar,25c,645,"¼ Dollar ""Washington Quarter"" (Washington)",2007,, Check dates
+United States,Dollar,25c,646,"¼ Dollar ""Washington Quarter"" (Idaho)",2007,, Check dates
+United States,Dollar,25c,647,"¼ Dollar ""Washington Quarter"" (Wyoming)",2007,, Check dates
+United States,Dollar,25c,648,"¼ Dollar ""Washington Quarter"" (Utah)",2007,, Check dates
+United States,Dollar,25c,649,"¼ Dollar ""Washington Quarter"" (Oklahoma)",2008,, Check dates
+United States,Dollar,25c,650,"¼ Dollar ""Washington Quarter"" (New Mexico)",2008,, Check dates
+United States,Dollar,25c,651,"¼ Dollar ""Washington Quarter"" (Arizona)",2008,, Check dates
+United States,Dollar,25c,652,"¼ Dollar ""Washington Quarter"" (Alaska)",2008,, Check dates
+United States,Dollar,25c,653,"¼ Dollar ""Washington Quarter"" (Hawaii)",2008,, Check dates
+United States,Dollar,25c,5715,"¼ Dollar ""Washington Quarter"" (District of Columbia)",2009,, Check dates
+United States,Dollar,25c,6624,"¼ Dollar ""Washington Quarter"" (Puerto Rico)",2009,, Check dates
+United States,Dollar,25c,7528,"¼ Dollar ""Washington Quarter"" (Guam)",2009,, Check dates
+United States,Dollar,25c,8123,"¼ Dollar ""Washington Quarter"" (American Samoa)",2009,, Check dates
+United States,Dollar,25c,8126,"¼ Dollar ""Washington Quarter"" (U.S. Virgin Islands)",2009,, Check dates
+United States,Dollar,25c,8127,"¼ Dollar ""Washington Quarter"" (Northern Mariana Islands)",2009,, Check dates
+United States,Dollar,25c,11010,"¼ Dollar ""Washington Quarter"" (Hot Springs Arkansas)",2010,, Check dates
+United States,Dollar,25c,15022,"¼ Dollar ""Washington Quarter"" (Yellowstone Wyoming)",2010,, Check dates
+United States,Dollar,25c,15025,"¼ Dollar ""Washington Quarter"" (Yosemite California)",2010,, Check dates
+United States,Dollar,25c,16196,"¼ Dollar ""Washington Quarter"" (Grand Canyon Arizona)",2010,, Check dates
+United States,Dollar,25c,17265,"¼ Dollar ""Washington Quarter"" (Mount Hood Oregon)",2010,, Check dates
+United States,Dollar,25c,19265,"¼ Dollar ""Washington Quarter"" (Gettysburg National Military Park Pennsylvania)",2011,, Check dates
+United States,Dollar,25c,20923,"¼ Dollar ""Washington Quarter"" (Glacier National Park Montana)",2011,, Check dates
+United States,Dollar,25c,22804,"¼ Dollar ""Washington Quarter"" (Olympic National Park Washington)",2011,, Check dates
+United States,Dollar,25c,24704,"¼ Dollar ""Washington Quarter"" (Vicksburg National Military Park Mississippi)",2011,, Check dates
+United States,Dollar,25c,24705,"¼ Dollar ""Washington Quarter"" (Chickasaw National Recreation Area Oklahoma)",2011,, Check dates
+United States,Dollar,25c,29265,"¼ Dollar ""Washington Quarter"" (El Yunque National Forest Puerto Rico)",2012,, Check dates
+United States,Dollar,25c,32172,"¼ Dollar ""Washington Quarter"" (Chaco Culture National Historical Park New Mexico)",2012,, Check dates
+United States,Dollar,25c,33916,"¼ Dollar ""Washington Quarter"" (Acadia National Park Maine)",2012,, Check dates
+United States,Dollar,25c,33985,"¼ Dollar ""Washington Quarter"" (Hawai'i Volcanoes National Park Hawaii)",2012,, Check dates
+United States,Dollar,25c,33986,"¼ Dollar ""Washington Quarter"" (Denali National Park and Preserve Alaska)",2012,, Check dates
+United States,Dollar,25c,43010,"¼ Dollar ""Washington Quarter"" (White Mountain National Forest New Hampshire)",2013,, Check dates
+United States,Dollar,25c,43520,"¼ Dollar ""Washington Quarter"" (Perry's Victory Ohio)",2013,, Check dates
+United States,Dollar,25c,43521,"¼ Dollar ""Washington Quarter"" (Great Basin National Park Nevada)",2013,, Check dates
+United States,Dollar,25c,43522,"¼ Dollar ""Washington Quarter"" (Fort McHenry Maryland)",2013,, Check dates
+United States,Dollar,25c,43523,"¼ Dollar ""Washington Quarter"" (Mount Rushmore South Dakota)",2013,, Check dates
+United States,Dollar,25c,56544,"¼ Dollar ""Washington Quarter"" (Great Smoky Mountains Tennessee)",2014,, Check dates
+United States,Dollar,25c,58741,"¼ Dollar ""Washington Quarter"" (Shenandoah National Park Virginia)",2014,, Check dates
+United States,Dollar,25c,58944,"¼ Dollar ""Washington Quarter"" (Arches National Park Utah)",2014,, Check dates
+United States,Dollar,25c,58946,"¼ Dollar ""Washington Quarter"" (Great Sand Dunes Colorado)",2014,, Check dates
+United States,Dollar,25c,58945,"¼ Dollar ""Washington Quarter"" (Everglades National Park Florida)",2014,, Check dates
+United States,Dollar,25c,69631,"¼ Dollar ""Washington Quarter"" (Homestead National Monument of America Nebraska)",2015,, Check dates
+United States,Dollar,25c,69632,"¼ Dollar ""Washington Quarter"" (Kisatchie National Forest Louisiana)",2015,, Check dates
+United States,Dollar,25c,69633,"¼ Dollar ""Washington Quarter"" (Blue Ridge Parkway North Carolina)",2015,, Check dates
+United States,Dollar,25c,69634,"¼ Dollar ""Washington Quarter"" (Bombay Hook National Wildlife Refuge Delaware)",2015,, Check dates
+United States,Dollar,25c,69635,"¼ Dollar ""Washington Quarter"" (Saratoga National Historical Park New York)",2015,, Check dates
+United States,Dollar,25c,84533,"¼ Dollar ""Washington Quarter"" (Shawnee National Forest Illinois)",2016,, Check dates
+United States,Dollar,25c,83830,"¼ Dollar ""Washington Quarter"" (Cumberland Gap National Historical Park Kentucky)",2016,, Check dates
+United States,Dollar,25c,83832,"¼ Dollar ""Washington Quarter"" (Harpers Ferry National Historical Park West Virginia)",2016,, Check dates
+United States,Dollar,25c,83834,"¼ Dollar ""Washington Quarter"" (Theodore Roosevelt National Park North Dakota)",2016,, Check dates
+United States,Dollar,25c,83837,"¼ Dollar ""Washington Quarter"" (Fort Moultrie at Fort Sumter National Monument South Carolina)",2016,, Check dates
+United States,Dollar,25c,99696,"¼ Dollar ""Washington Quarter"" (Effigy Mounds National Monument Iowa)",2017,, Check dates
+United States,Dollar,25c,99697,"¼ Dollar ""Washington Quarter"" (Frederick Douglass National Historic Site District of Columbia)",2017,, Check dates
+United States,Dollar,25c,99698,"¼ Dollar ""Washington Quarter"" (Ozark National Scenic Riverways Missouri)",2017,, Check dates
+United States,Dollar,25c,99699,"¼ Dollar ""Washington Quarter"" (Ellis Island (Statue of Liberty National Monument) New Jersey)",2017,, Check dates
+United States,Dollar,25c,99700,"¼ Dollar ""Washington Quarter"" (George Rogers Clark National Historical Park Indiana)",2017,, Check dates
+United States,Dollar,25c,130422,"¼ Dollar ""Washington Quarter"" (Pictured Rocks National Lakeshore Michigan)",2018,, Check dates
+United States,Dollar,25c,130423,"¼ Dollar ""Washington Quarter"" (Apostle Islands National Lakeshore Wisconsin)",2018,, Check dates
+United States,Dollar,25c,130424,"¼ Dollar ""Washington Quarter"" (Voyageurs National Park Minnesota)",2018,, Check dates
+United States,Dollar,25c,130425,"¼ Dollar ""Washington Quarter"" (Cumberland Island National Seashore Georgia)",2018,, Check dates
+United States,Dollar,25c,130426,"¼ Dollar ""Washington Quarter"" (Block Island National Wildlife Refuge Rhode Island)",2018,, Check dates
+United States,Dollar,25c,155583,"¼ Dollar ""Washington Quarter"" (Lowell National Historical Park Massachusetts)",2019,, Check dates
+United States,Dollar,25c,155615,"¼ Dollar ""Washington Quarter"" (American Memorial Park Northern Mariana Islands)",2019,, Check dates
+United States,Dollar,25c,155661,"¼ Dollar ""Washington Quarter"" (War in the Pacific National Historical Park Guam)",2019,, Check dates
+United States,Dollar,25c,155671,"¼ Dollar ""Washington Quarter"" (Frank Church River of No Return Wilderness Idaho)",2019,, Check dates
+United States,Dollar,25c,155666,"¼ Dollar ""Washington Quarter"" (San Antonio Missions National Historical Park Texas)",2019,, Check dates
+United States,Dollar,25c,189627,"¼ Dollar ""Washington Quarter"" (National Park of American Samoa)",2020,, Check dates
+United States,Dollar,25c,189631,"¼ Dollar ""Washington Quarter"" (Weir Farm National Historic Site Connecticut)",2020,, Check dates
+United States,Dollar,25c,189633,"¼ Dollar ""Washington Quarter"" (Salt River Bay National Historical Park and Ecological Preserve U.S. Virgin Islands)",2020,, Check dates
+United States,Dollar,25c,189638,"¼ Dollar ""Washington Quarter"" (Marsh-Billings-Rockefeller National Historical Park Vermont)",2020,, Check dates
+United States,Dollar,25c,189639,"¼ Dollar ""Washington Quarter"" (Tallgrass Prairie National Preserve Kansas)",2020,, Check dates
+United States,Dollar,25c,262199,"¼ Dollar ""Washington Quarter"" (Tuskegee Airmen National Historic Site Alabama)",2021,, Check dates
+United States,Dollar,25c,262204,"¼ Dollar ""Washington Quarter"" (Crossing the Delaware)",2021,, Check dates
+United States,Dollar,25c,314278,"¼ Dollar ""Washington Quarter"" (Maya Angelou)",2022,, Check dates
+United States,Dollar,25c,314280,"¼ Dollar ""Washington Quarter"" (Dr. Sally Ride)",2022,, Check dates
+United States,Dollar,25c,314283,"¼ Dollar ""Washington Quarter"" (Wilma Mankiller)",2022,, Check dates
+United States,Dollar,25c,314287,"¼ Dollar ""Washington Quarter"" (Nina Otero-Warren)",2022,, Check dates
+United States,Dollar,25c,314288,"¼ Dollar ""Washington Quarter"" (Anna May Wong)",2022,, Check dates
+United States,Dollar,25c,349990,"¼ Dollar ""Washington Quarter"" (Bessie Coleman)",2023,, Check dates
+United States,Dollar,25c,349991,"25 Cents ""Washington Quarter"" (Edith Kanakaʻole)",2023,, Check dates
+United States,Dollar,25c,349993,"¼ Dollar ""Washington Quarter"" (Eleanor Roosevelt)",2023,, Check dates
+United States,Dollar,25c,349994,"¼ Dollar ""Washington Quarter"" (Jovita Idar)",2023,, Check dates
+United States,Dollar,25c,349995,"¼ Dollar ""Washington Quarter"" (Maria Tallchief)",2023,, Check dates
+United States,Dollar,25c,390991,"25 Cents ""Washington Quarter"" (Celia Cruz)",2024,, Check dates
+United States,Dollar,25c,390989,"25 Cents ""Washington Quarter"" (Dr. Mary Edwards Walker)",2024,, Check dates
+United States,Dollar,25c,390860,"25 Cents ""Washington Quarter"" (Patsy Takemoto Mink)",2024,, Check dates
+United States,Dollar,25c,390861,"25 Cents ""Washington Quarter"" (Rev. Dr. Pauli Murray)",2024,, Check dates
+United States,Dollar,25c,391010,"25 Cents ""Washington Quarter"" (Zitkala-Ša)",2024,, Check dates
+United States,Dollar,25c,458793,"¼ Dollar ""Washington Quarter"" (Althea Gibson)",2025,, Check dates
+United States,Dollar,25c,458791,"¼ Dollar ""Washington Quarter"" (Dr. Vera Rubin)",2025,, Check dates
+United States,Dollar,25c,454415,"25 Cents ""Washington Quarter"" (Ida B. Wells)",2025,, Check dates
+United States,Dollar,25c,459055,"¼ Dollar ""Washington Quarter"" (Juliette Gordon Low)",2025,, Check dates
+United States,Dollar,25c,458792,"¼ Dollar ""Washington Quarter"" (Stacey Milbern)",2025,, Check dates
+United States,Dollar,25c,550480,¼ Dollar (Constitution),2026,, Check dates
+United States,Dollar,25c,550280,¼ Dollar (Declaration of Independence),2026,, Check dates
+United States,Dollar,25c,551404,25 Cents (Gettysburg Address),2026,, Check dates
+United States,Dollar,25c,547522,25 Cents (Revolutionary War),2026,, Check dates
+United States,Dollar,25c,547409,25 Cents (Mayflower Compact),2026,, Check dates
+United States,Dollar,50c,30316,"½ Dollar ""Flowing Hair Half Dollar"" (large eagle)",1794-1795,, Check dates
+United States,Dollar,50c,30322,"½ Dollar ""Draped Bust Half Dollar"" (small eagle)",1796-1797,, Check dates
+United States,Dollar,50c,30053,"½ Dollar ""Draped Bust Half Dollar"" (Heraldic eagle)",1801-1807,, Check dates
+United States,Dollar,50c,10637,"50 Cents / ½ Dollar ""Capped Bust Half Dollar""",1807-1836,, Check dates
+United States,Dollar,50c,55101,"50 Cents ""Capped Bust Half Dollar"" (Reeded edge)",1836-1837,, Check dates
+United States,Dollar,50c,14900,"½ Dollar ""Capped Bust Half Dollar"" (HALF DOL. below eagle)",1838-1839,, Check dates
+United States,Dollar,50c,14901,"½ Dollar ""Seated Liberty Half Dollar""",1839-1853,, Check dates
+United States,Dollar,50c,14902,"½ Dollar ""Seated Liberty Half Dollar"" (with date arrows rays around eagle)",1853,, Check dates
+United States,Dollar,50c,14903,"½ Dollar ""Seated Liberty Half Dollar"" (with date arrows)",1854-1855,, Check dates
+United States,Dollar,50c,14904,"½ Dollar ""Seated Liberty Half Dollar"" (without date arrows)",1856-1866,, Check dates
+United States,Dollar,50c,15174,"½ Dollar ""Seated Liberty Half Dollar"" (with motto)",1866-1873,, Check dates
+United States,Dollar,50c,6790,"½ Dollar ""Seated Liberty Half Dollar"" (with motto with date arrows)",1873-1874,, Check dates
+United States,Dollar,50c,15175,"½ Dollar ""Seated Liberty Half Dollar"" (without date arrows; with motto)",1875-1891,, Check dates
+United States,Dollar,50c,10085,"½ Dollar ""Barber Half Dollar""",1892-1915,, Check dates
+United States,Dollar,50c,4455,"½ Dollar ""Walking Liberty Half Dollar""",1916-1947,, Check dates
+United States,Dollar,50c,2835,"½ Dollar ""Franklin Half Dollar""",1948-1963,, Check dates
+United States,Dollar,50c,943,"½ Dollar ""Kennedy Half Dollar"" (90% Silver)",1964,, Check dates
+United States,Dollar,50c,10865,"½ Dollar ""Kennedy Half Dollar"" (40% Silver)",1965-1970,, Check dates
+United States,Dollar,50c,6918,"½ Dollar ""Kennedy Half Dollar""",1971-2025,, Check dates
+United States,Dollar,50c,1489,"½ Dollar ""Kennedy Half Dollar"" (Bicentennial)",1976,, Check dates
+United States,Dollar,50c,551567,½ Dollar (Enduring Liberty),2026,, Check dates
+United States,Dollar,1d,30317,"1 Dollar ""Flowing Hair Dollar""",1794-1795,, Check dates
+United States,Dollar,1d,10355,"1 Dollar ""Draped Bust Dollar"" (small eagle)",1795-1798,, Check dates
+United States,Dollar,1d,23359,"1 Dollar ""Draped Bust Dollar"" (Heraldic eagle)",1798-1804,, Check dates
+United States,Dollar,1d,22797,"1 Dollar ""Gobrecht Dollar""",1836,, Check dates
+United States,Dollar,1d,22798,"1 Dollar ""Gobrecht Dollar""",1836-1839,, Check dates
+United States,Dollar,1d,11472,"1 Dollar ""Seated Liberty"" (without motto)",1840-1866,, Check dates
+United States,Dollar,1d,6157,"1 Dollar ""Liberty Head"" (Type 1)",1849-1854,, Check dates
+United States,Dollar,1d,23122,"1 Dollar ""Small Indian Head"" (Type 2)",1854-1856,, Check dates
+United States,Dollar,1d,23120,"1 Dollar ""Large Indian Head"" (Type 3)",1856-1889,, Check dates
+United States,Dollar,1d,27871,"1 Dollar ""Seated Liberty"" (with motto)",1866-1873,, Check dates
+United States,Dollar,1d,16466,"1 Dollar ""Trade Dollar""",1873-1885,, Check dates
+United States,Dollar,1d,1492,"1 Dollar ""Morgan Dollar""",1878-1921,, Check dates
+United States,Dollar,1d,5580,"1 Dollar ""Peace Dollar""",1921-1964,, Check dates
+United States,Dollar,1d,1346,"1 Dollar ""Eisenhower Dollar""",1971-1978,, Check dates
+United States,Dollar,1d,3366,"1 Dollar ""Eisenhower Dollar"" (Bicentennial)",1976,, Check dates
+United States,Dollar,1d,3548,"1 Dollar ""Susan B. Anthony Dollar""",1979-1999,, Check dates
+United States,Dollar,1d,923,"1 Dollar ""Sacagawea Dollar""",2000-2008,, Check dates
+United States,Dollar,1d,1491,1 Dollar (George Washington),2007,, Check dates
+United States,Dollar,1d,1497,1 Dollar (John Adams),2007,, Check dates
+United States,Dollar,1d,1498,1 Dollar (Thomas Jefferson),2007,, Check dates
+United States,Dollar,1d,1499,1 Dollar (James Madison),2007,, Check dates
+United States,Dollar,1d,4951,1 Dollar (James Monroe),2008,, Check dates
+United States,Dollar,1d,4953,1 Dollar (John Quincy Adams),2008,, Check dates
+United States,Dollar,1d,4955,1 Dollar (Andrew Jackson),2008,, Check dates
+United States,Dollar,1d,4957,1 Dollar (Martin Van Buren),2008,, Check dates
+United States,Dollar,1d,7509,1 Dollar (William Henry Harrison),2009,, Check dates
+United States,Dollar,1d,7458,1 Dollar (John Tyler),2009,, Check dates
+United States,Dollar,1d,7577,1 Dollar (James K. Polk),2009,, Check dates
+United States,Dollar,1d,7578,1 Dollar (Zachary Taylor),2009,, Check dates
+United States,Dollar,1d,7282,"1 Dollar ""Native American Dollar"" (Spread of Three Sisters Agriculture)",2009,, Check dates
+United States,Dollar,1d,9953,"1 Dollar ""Native American Dollar"" (Haudenosaunee — Great Law of Peace)",2010,, Check dates
+United States,Dollar,1d,10334,1 Dollar (Millard Fillmore),2010,, Check dates
+United States,Dollar,1d,11130,1 Dollar (Franklin Pierce),2010,, Check dates
+United States,Dollar,1d,14668,1 Dollar (James Buchanan),2010,, Check dates
+United States,Dollar,1d,16546,1 Dollar (Abraham Lincoln),2010,, Check dates
+United States,Dollar,1d,19025,1 Dollar (Andrew Johnson),2011,, Check dates
+United States,Dollar,1d,21839,1 Dollar (Ulysses S. Grant),2011,, Check dates
+United States,Dollar,1d,24693,1 Dollar (Rutherford B. Hayes),2011,, Check dates
+United States,Dollar,1d,22539,1 Dollar (James Garfield),2011,, Check dates
+United States,Dollar,1d,19974,"1 Dollar ""Native American Dollar"" (Wampanoag Treaty)",2011,, Check dates
+United States,Dollar,1d,593105,1 Dollar (250 Years of Independence),2026,, Check dates
+United States,Dollar,2.5d,30323,"2½ Dollars ""Capped Bust to Right - Quarter Eagle""",1796-1807,gold, Check dates
+United States,Dollar,2.5d,30703,"2½ Dollars ""Capped Head - Quarter Eagle""",1808,gold, Check dates
+United States,Dollar,2.5d,30779,"2½ Dollars ""Capped Head - Quarter Eagle""",1821-1827,gold, Check dates
+United States,Dollar,2.5d,30780,"2½ Dollars ""Capped Head - Quarter Eagle""",1829-1834,gold, Check dates
+United States,Dollar,2.5d,55092,"2½ Dollars ""Classic Head No Motto On Reverse - Quarter Eagle""",1834-1839,gold, Check dates
+United States,Dollar,2.5d,13432,"2½ Dollars ""Coronet Head - Quarter Eagle""",1840-1907,gold, Check dates
+United States,Dollar,2.5d,6158,"2½ Dollars ""Indian Head - Quarter Eagle""",1908-1929,gold, Check dates
+United States,Dollar,3d,23121,"3 Dollars ""Indian Princess Head""",1854-1889,gold, Check dates
+United States,Dollar,5d,25381,"5 Dollars ""Draped Bust"" (Small Eagle)",1795-1798,gold, Check dates
+United States,Dollar,5d,25383,"5 Dollars ""Liberty Cap"" (Heraldic Eagle)",1795-1807,gold, Check dates
+United States,Dollar,5d,40772,5 Dollars (Capped Draped Bust),1807-1812,gold, Check dates
+United States,Dollar,5d,40775,5 Dollars (Capped Bust),1813-1834,gold, Check dates
+United States,Dollar,5d,40781,5 Dollars (Classic Head),1834-1838,gold, Check dates
+United States,Dollar,5d,40793,5 Dollars (Coronet Head - No motto),1839-1866,gold, Check dates
+United States,Dollar,5d,18809,5 Dollars (Coronet Head - With motto),1866-1908,gold, Check dates
+United States,Dollar,5d,18681,5 Dollars (Indian Head),1908-1929,gold, Check dates
+United States,Dollar,10d,25382,10 Dollars (Liberty Cap / Small Eagle),1795-1797,gold, Check dates
+United States,Dollar,10d,25384,10 Dollars (Liberty Cap / Heraldic Eagle),1797-1804,gold, Check dates
+United States,Dollar,10d,16125,10 Dollars (Coronet Head - No motto),1838-1866,gold, Check dates
+United States,Dollar,10d,16134,10 Dollars (Coronet Head - With motto),1866-1907,gold, Check dates
+United States,Dollar,10d,23123,10 Dollars (Indian Head - No motto),1907-1908,gold, Check dates
+United States,Dollar,10d,23124,10 Dollars (Indian Head - With motto),1908-1933,gold, Check dates
+United States,Dollar,20d,23656,20 Dollars (Liberty Head - Double Eagle No motto),1849-1866,gold, Check dates
+United States,Dollar,20d,60637,20 Dollars (Liberty Head - Double Eagle No motto Paquet reverse),1861,gold, Check dates
+United States,Dollar,20d,23127,20 Dollars (Liberty Head - Double Eagle With motto),1866-1876,gold, Check dates
+United States,Dollar,20d,23125,20 Dollars (Liberty Head - Double Eagle With motto),1877-1907,gold, Check dates
+United States,Dollar,20d,23128,20 Dollars (Saint-Gaudens - Double Eagle No motto Roman numerals),1907,gold, Check dates
+United States,Dollar,20d,23129,20 Dollars (Saint-Gaudens - Double Eagle No motto),1907-1908,gold, Check dates
+United States,Dollar,20d,23126,20 Dollars (Saint-Gaudens - Double Eagle With motto),1908-1933,gold, Check dates
+France,Franc,1c,1117,1 Centime (First Republic),1797-1799,, Check dates
+France,Franc,1c,1118,1 Centime (2nd Republic),1848-1851,, Check dates
+France,Franc,1c,481,1 Centime - Napoleon III (head without wreath),1853-1857,, Check dates
+France,Franc,1c,482,1 Centime - Napoleon III (head with wreath),1861-1870,, Check dates
+France,Franc,1c,1119,1 Centime,1872-1897,, Check dates
+France,Franc,1c,1120,1 Centime,1898-1920,, Check dates
+France,Franc,2c,483,2 Centimes - Napoleon III,1853-1857,, Check dates
+France,Franc,2c,484,2 Centimes - Napoleon III,1861-1862,, Check dates
+France,Franc,2c,1135,2 Centimes,1877-1897,, Check dates
+France,Franc,2c,1136,2 Centimes,1898-1920,, Check dates
+France,Franc,3c,1137,3 Centimes,1795-1796,, Check dates
+France,Franc,5c,939,5 Centimes,1795-1796,, Check dates
+France,Franc,5c,22047,5 Centimes (Overstrike),1796-1799,, Check dates
+France,Franc,5c,886,5 Centimes,1796-1800,, Check dates
+France,Franc,5c,8023,5 Centimes - Napoleon I,1808,, Check dates
+France,Franc,5c,485,5 Centimes - Napoleon III,1853-1857,, Check dates
+France,Franc,5c,486,5 Centimes - Napoleon III,1861-1865,, Check dates
+France,Franc,5c,676,5 Centimes,1871-1898,, Check dates
+France,Franc,5c,678,5 Centimes,1897-1921,, Check dates
+France,Franc,5c,700,5 Centimes,1917-1920,, Check dates
+France,Franc,5c,701,5 Centimes,1920-1938,, Check dates
+France,Franc,5c,703,5 Centimes (with dots around date),1938-1939,, Check dates
+France,Franc,10c,1138,1 Décime (small module),1795-1796,, Check dates
+France,Franc,10c,27075,1 Décime (change of the 2 décimes),1795-1796,, Check dates
+France,Franc,10c,6474,1 Décime (2 Décime Overstrike),1795-1799,, Check dates
+France,Franc,10c,887,1 Décime Dupré (high module),1796-1800,, Check dates
+France,Franc,10c,1139,10 Centimes - Napoleon I,1807-1810,, Check dates
+France,Franc,10c,3346,1 Décime - Napoleon I,1814,, Check dates
+France,Franc,10c,6678,1 Décime - Louis XVIII (heavy type),1814,, Check dates
+France,Franc,10c,109807,1 Décime - Napoleon I,1815,, Check dates
+France,Franc,10c,109812,1 Décime - Louis XVIII (light type),1815,, Check dates
+France,Franc,10c,320,10 Centimes - Napoleon III,1852-1857,, Check dates
+France,Franc,10c,480,10 Centimes - Napoleon III,1861-1868,, Check dates
+France,Franc,10c,697,10 Centimes,1870-1898,, Check dates
+France,Franc,10c,698,10 Centimes,1897-1921,, Check dates
+France,Franc,10c,18407,10 Centimes,1914-1916,, Check dates
+France,Franc,10c,321,10 Centimes,1917-1938,, Check dates
+France,Franc,10c,702,10 Centimes (with dots around date),1938-1939,, Check dates
+France,Franc,10c,962,10 Centimes (Lindauer),1941,, Check dates
+France,Franc,10c,704,10 Centimes (Vichy French State; large issue),1941-1943,, Check dates
+France,Franc,10c,1140,10 Centimes (Vichy French State; small issue),1943-1944,, Check dates
+France,Franc,10c,690,10 Centimes,1945-1946,, Check dates
+France,Franc,20c,1141,2 Décimes,1795-1796,, Check dates
+France,Franc,20c,1142,20 Centimes,1849-1851,, Check dates
+France,Franc,20c,1146,20 Centimes - Napoleon III,1853-1863,, Check dates
+France,Franc,20c,1144,20 Centimes - Napoleon III,1864-1866,, Check dates
+France,Franc,20c,1145,20 Centimes - Napoleon III,1867-1868,, Check dates
+France,Franc,20c,888,20 Centimes (Vichy French State),1941,, Check dates
+France,Franc,20c,706,"20 Centimes (Vichy French State Zinc ""20""",1941-1944,, Check dates
+France,Franc,20c,1148,20 Centimes (Vichy French State),1941-1944,, Check dates
+France,Franc,20c,151958,"20 Centimes (Vichy French State Zinc ""20""",1943-1944,, Check dates
+France,Franc,20c,675,20 Centimes,1945-1946,, Check dates
+France,Franc,25c,8196,¼ Franc - Napoleon I,1803,, Check dates
+France,Franc,25c,8198,¼ Franc - Napoleon I,1803-1805,, Check dates
+France,Franc,25c,8200,¼ Franc - Napoleon I,1806-1807,, Check dates
+France,Franc,25c,59460,¼ Franc - Napoléon I (African head),1807,, Check dates
+France,Franc,25c,8202,¼ Franc - Napoléon I (Laureate head),1807-1808,, Check dates
+France,Franc,25c,8203,¼ Franc - Napoléon I,1809,, Check dates
+France,Franc,25c,8204,¼ Franc - Louis XVIII,1817-1824,, Check dates
+France,Franc,25c,8205,¼ Franc - Charles X,1825-1830,, Check dates
+France,Franc,25c,8206,¼ Franc - Louis-Philippe,1831-1845,, Check dates
+France,Franc,25c,8207,25 Centimes - Louis-Philippe,1845-1848,, Check dates
+France,Franc,25c,1160,25 Centimes,1903-1904,, Check dates
+France,Franc,25c,1161,25 Centimes,1904-1908,, Check dates
+France,Franc,25c,1162,25 Centimes (Dash under MES),1914-1917,, Check dates
+France,Franc,25c,710,25 Centimes (No Dash),1917-1937,, Check dates
+France,Franc,25c,711,25 Centimes,1938-1940,, Check dates
+France,Franc,50c,8252,½ Franc - Napoleon I,1802-1803,, Check dates
+France,Franc,50c,31659,½ Franc - Napoleon I,1803-1805,, Check dates
+France,Franc,50c,43300,½ Franc - Napoleon I,1806-1807,, Check dates
+France,Franc,50c,45217,½ Franc - Napoleon I,1807,, Check dates
+France,Franc,50c,5938,½ Franc - Napoleon I,1807-1808,, Check dates
+France,Franc,50c,2098,½ Franc - Napoleon I,1809-1814,, Check dates
+France,Franc,50c,2099,½ Franc - Louis XVIII,1816-1824,, Check dates
+France,Franc,50c,21957,½ Franc - Charles X,1825-1830,, Check dates
+France,Franc,50c,6932,½ Franc - Louis Philippe,1831-1845,, Check dates
+France,Franc,50c,2100,50 Centimes - Louis-Philippe,1845-1848,, Check dates
+France,Franc,50c,1164,50 Centimes,1849-1851,, Check dates
+France,Franc,50c,1165,50 Centimes - Louis-Napoléon Bonaparte,1852,, Check dates
+France,Franc,50c,156651,50 Centimes - Napoléon III (big head),1853,, Check dates
+France,Franc,50c,1166,50 Centimes - Napoleon III,1853-1863,, Check dates
+France,Franc,50c,1167,50 Centimes - Napoleon III,1864-1869,, Check dates
+France,Franc,50c,1168,50 Centimes,1871-1895,, Check dates
+France,Franc,50c,691,50 Centimes,1897-1920,, Check dates
+France,Franc,50c,889,50 Centimes (Chambers of Commerce),1921-1929,, Check dates
+France,Franc,50c,890,50 Centimes,1931-1947,, Check dates
+France,Franc,50c,18127,50 Centimes (heavy type),1941,, Check dates
+France,Franc,50c,891,50 Centimes (light type),1941-1947,, Check dates
+France,Franc,50c,18131,50 Centimes (Vichy French State; heavy type),1942-1943,, Check dates
+France,Franc,50c,300,50 Centimes (Vichy French State; light type),1942-1944,, Check dates
+France,Franc,1f,8243,1 Franc - Napoleon I,1802-1803,, Check dates
+France,Franc,1f,8244,1 Franc - Napoleon I,1803-1805,, Check dates
+France,Franc,1f,8245,1 Franc - Napoleon I,1806-1807,, Check dates
+France,Franc,1f,8246,1 Franc - Napoleon I,1807,, Check dates
+France,Franc,1f,6717,1 Franc - Napoleon I,1807-1808,, Check dates
+France,Franc,1f,21923,1 Franc - Napoleon I,1809-1814,, Check dates
+France,Franc,1f,2092,1 Franc - Louis XVIII,1816-1824,, Check dates
+France,Franc,1f,19804,1 Franc - Charles X (Five Leaves on the Reverse),1825-1830,, Check dates
+France,Franc,1f,157584,1 Franc - Charles X (Four Leaves on the Reverse),1827-1830,, Check dates
+France,Franc,1f,157558,1 Franc - Charles X (ridged edge five leaves),1830,, Check dates
+France,Franc,1f,196023,1 Franc - Charles X (Four Leaves on the Reverse - Reeded Edge),1830,, Check dates
+France,Franc,1f,2091,1 Franc - Louis-Philippe,1831,, Check dates
+France,Franc,1f,2090,1 Franc - Louis-Philippe,1832-1848,, Check dates
+France,Franc,1f,1169,1 Franc,1849-1851,, Check dates
+France,Franc,1f,1170,1 Franc - Louis-Napoléon Bonaparte,1852,, Check dates
+France,Franc,1f,157445,1 Franc - Napoléon III (large head),1853,, Check dates
+France,Franc,1f,1171,1 Franc - Napoleon III,1853-1863,, Check dates
+France,Franc,1f,1172,1 Franc - Napoleon III,1866-1870,, Check dates
+France,Franc,1f,1173,1 Franc,1871-1895,, Check dates
+France,Franc,1f,682,1 Franc,1898-1920,, Check dates
+France,Franc,1f,705,1 Franc (Chambers of Commerce),1920-1927,, Check dates
+France,Franc,1f,707,1 Franc,1931-1941,, Check dates
+France,Franc,1f,18129,1 Franc (aluminium heavy type),1941,, Check dates
+France,Franc,1f,708,1 Franc (aluminium light type),1941-1959,, Check dates
+France,Franc,1f,18132,1 Franc (Vichy French State - heavy type),1942-1943,, Check dates
+France,Franc,1f,298,1 Franc (Vichy French State - light type),1942-1944,, Check dates
+France,Franc,1f,36749,1 Franc - Graziani - Zinc,1943,, Check dates
+France,Franc,1f,36748,1 Franc - Graziani - Aluminium,1943,, Check dates
+France,Franc,2f,45218,2 Francs - Napoleon I,1803,, Check dates
+France,Franc,2f,35221,2 Francs - Napoleon I,1803-1805,, Check dates
+France,Franc,2f,46566,2 Francs - Napoleon I,1806-1807,, Check dates
+France,Franc,2f,8250,2 Francs - Napoleon I,1807,, Check dates
+France,Franc,2f,37234,2 Francs - Napoleon I,1807-1808,, Check dates
+France,Franc,2f,20851,2 Francs - Napoleon I,1809-1814,, Check dates
+France,Franc,2f,45144,2 Francs - Napoléon I,1815,, Check dates
+France,Franc,2f,14693,2 Francs - Louis XVIII,1816-1824,, Check dates
+France,Franc,2f,18613,2 Francs - Charles X,1825-1830,, Check dates
+France,Franc,2f,1228,2 Francs - Louis-Philippe,1831-1848,, Check dates
+France,Franc,2f,1174,2 Francs,1849-1851,, Check dates
+France,Franc,2f,1175,2 Francs - Napoleon III,1853-1859,, Check dates
+France,Franc,2f,1176,2 Francs - Napoleon III,1866-1870,, Check dates
+France,Franc,2f,1177,2 Francs (Reverse without legend),1870-1871,, Check dates
+France,Franc,2f,1178,2 Francs,1870-1895,, Check dates
+France,Franc,2f,680,2 Francs,1898-1920,, Check dates
+France,Franc,2f,699,2 Francs (Chambers of Commerce),1920-1927,, Check dates
+France,Franc,2f,709,2 Francs,1931-1941,, Check dates
+France,Franc,2f,677,2 Francs,1941-1959,, Check dates
+France,Franc,2f,299,2 Francs (Vichy French State),1943-1944,, Check dates
+France,Franc,5f,62772,5 Francs Union et Force UNION tight with acorns (Rim by collar),1795-1796,, Check dates
+France,Franc,5f,156959,5 Francs Union et Force UNION untight with inner acorns and outer acorn,1795-1800,, Check dates
+France,Franc,5f,2102,5 Francs Union et force UNION tight with inner acorns and outer acorn,1795-1802,, Check dates
+France,Franc,5f,156961,5 Francs Union et Force UNION tight with outer acorn only,1796-1799,, Check dates
+France,Franc,5f,156962,5 Francs Union et Force UNION untight with outer acorn only,1796-1799,, Check dates
+France,Franc,5f,156965,5 Francs Union et Force UNION tight with inner acorns and outer acorn,1797,, Check dates
+France,Franc,5f,156966,5 Francs Union et Force UNION tight with inner acorn above,1797-1798,, Check dates
+France,Franc,5f,156956,5 Francs Union et Force UNION tight with inner acorn above and outer acorn,1797-1799,, Check dates
+France,Franc,5f,156960,5 Francs Union et Force UNION untight with inner acorn below and outer acorn,1797-1799,, Check dates
+France,Franc,5f,156958,5 Francs Union et Force UNION tight with inner acorn below and outer acorn,1797-1801,, Check dates
+France,Franc,5f,156963,5 Francs Union et Force UNION tight with outer acorn only,1798,, Check dates
+France,Franc,5f,156964,5 Francs Union et Force UNION untight with outer acorn only,1798,, Check dates
+France,Franc,5f,156967,5 Francs Union et Force UNION tight with inner acorns only,1801-1802,, Check dates
+France,Franc,5f,21917,5 Francs - Bonaparte (Premier Consul),1802-1803,, Check dates
+France,Franc,5f,8209,5 Francs - Napoleon I (nude head transitional type),1803,, Check dates
+France,Franc,5f,1224,5 Francs - Napoleon I,1803-1805,, Check dates
+France,Franc,5f,18347,5 Francs - Napoleon I (Gregorian Calendar),1806-1807,, Check dates
+France,Franc,5f,76790,5 Francs - Napoleon I (nude head transitional type),1807,, Check dates
+France,Franc,5f,8212,5 Francs - Napoleon I (French Republic),1807-1808,, Check dates
+France,Franc,5f,2108,5 Francs - Napoleon I (French Empire),1809-1814,, Check dates
+France,Franc,5f,2110,5 Francs - Louis XVIII (dressed bust),1814-1815,, Check dates
+France,Franc,5f,19077,5 Francs - Napoleon I (Hundred Days),1815,, Check dates
+France,Franc,5f,8214,5 Francs - Louis XVIII (bare bust),1816-1824,, Check dates
+France,Franc,5f,8216,5 Francs - Charles X (1st type),1824-1826,, Check dates
+France,Franc,5f,2111,5 Francs - Charles X (2nd type),1827-1830,, Check dates
+France,Franc,5f,21958,5 Francs - Charles X (2nd type relief edge),1830,, Check dates
+France,Franc,5f,6006,5 Francs - Louis-Philippe I (without I engraved edge),1830,, Check dates
+France,Franc,5f,169715,5 Francs - Louis-Philippe I (type Galle),1830,, Check dates
+France,Franc,5f,21959,5 Francs - Louis-Philippe (without I - relief edge),1830,, Check dates
+France,Franc,5f,6003,5 Francs - Louis-Philippe I (with I - engraved edge),1830-1831,, Check dates
+France,Franc,5f,19082,5 Francs - Louis-Philippe (with I - relief edge),1830-1831,, Check dates
+France,Franc,5f,196438,"5 Francs (type Tiolier with ""I"" Hybrid hollow edge)",1831,, Check dates
+France,Franc,5f,18352,5 Francs - Louis-Philippe,1831,, Check dates
+France,Franc,5f,10198,5 Francs - Louis-Philippe (relief),1831,, Check dates
+France,Franc,5f,159426,5 Francs - Louis-philippe I (IIè type Domard Hybride relief edge),1831,, Check dates
+France,Franc,5f,159428,5 Francs (1st type Domard Hybride edge relief),1832,, Check dates
+France,Franc,5f,3653,5 Francs - Louis-Philippe I,1832-1843,, Check dates
+France,Franc,5f,196469,5 Francs - Louis Philippe I (Domard type 3rd retouch relief edge),1844-1848,, Check dates
+France,Franc,5f,1180,5 Francs (Hercule 2nd republic),1848-1849,, Check dates
+France,Franc,5f,1181,5 Francs (Ceres 2nd republic),1849-1851,, Check dates
+France,Franc,5f,1182,5 Francs - Louis-Napoléon Bonaparte,1852,, Check dates
+France,Franc,5f,1183,5 Francs - Napoleon III,1853-1859,, Check dates
+France,Franc,5f,8005,5 Francs - Napoleon III (large head),1854-1855,, Check dates
+France,Franc,5f,7167,5 Francs - Napoleon III (small head),1855-1860,, Check dates
+France,Franc,5f,1184,5 Francs - Napoleon III,1861-1870,, Check dates
+France,Franc,5f,5308,5 Francs - Napoleon III,1862-1869,, Check dates
+France,Franc,5f,1186,5 Francs - Ceres (With Motto),1870,, Check dates
+France,Franc,5f,1185,5 Francs - Ceres (Without Motto),1870-1871,, Check dates
+France,Franc,5f,1187,5 Francs (Hercule 3rd republic),1870-1889,, Check dates
+France,Franc,5f,1188,5 Francs - Third Républic (Bazor),1933,, Check dates
+France,Franc,5f,892,5 Francs,1933-1939,, Check dates
+France,Franc,5f,1189,5 Francs,1939-1947,, Check dates
+France,Franc,5f,1191,5 Francs (Pétain),1941,, Check dates
+France,Franc,5f,1190,5 Francs,1945-1952,, Check dates
+France,Franc,10f,23246,10 Francs,1850-1851,, Check dates
+France,Franc,10f,3389,10 Francs - Napoleon III,1854-1855,, Check dates
+France,Franc,10f,356585,10 Francs - Napoléon III (bare head),1855-1860,, Check dates
+France,Franc,10f,6929,10 Francs - Napoleon III,1861-1868,, Check dates
+France,Franc,10f,8004,10 Francs,1878-1899,, Check dates
+France,Franc,10f,6007,10 Francs,1899-1914,, Check dates
+France,Franc,10f,687,10 Francs,1929-1939,, Check dates
+France,Franc,10f,893,10 Francs (Large Head),1945-1947,, Check dates
+France,Franc,10f,685,10 Francs (Small Head),1947-1949,, Check dates
+France,Franc,10f,894,10 Francs,1950-1958,, Check dates
+France,Franc,20f,24096,20 Francs - Napoleon I,1802-1803,, Check dates
+France,Franc,20f,8251,20 Francs - Napoleon I,1802-1803,, Check dates
+France,Franc,20f,28097,20 Francs - Napoleon I,1804-1805,, Check dates
+France,Franc,20f,25114,20 Francs - Napoleon I (Nude Head; Gregorian Calendar),1806,, Check dates
+France,Franc,20f,25113,20 Francs - Napoleon I,1807,, Check dates
+France,Franc,20f,25123,20 Francs - Napoleon I,1807-1808,, Check dates
+France,Franc,20f,8249,20 Francs - Napoleon I,1809-1814,, Check dates
+France,Franc,20f,3316,20 Francs - Louis XVIII (dressed bust),1814-1815,, Check dates
+France,Franc,20f,25234,20 Francs - Napoleon I,1815,, Check dates
+France,Franc,20f,28648,20 Francs - Louis XVIII (dressed bust; London),1815,, Check dates
+France,Franc,20f,7366,20 Francs - Louis XVIII (nude bust),1816-1824,, Check dates
+France,Franc,20f,7999,20 Francs - Charles X,1824-1830,, Check dates
+France,Franc,20f,147095,20 Francs - Louis-Philippe (Tiolier edge incused),1830-1831,, Check dates
+France,Franc,20f,8000,20 Francs - Louis-Philippe (Tiolier edge raised),1830-1831,, Check dates
+France,Franc,20f,8001,20 Francs - Louis-Philippe I,1832-1848,, Check dates
+France,Franc,20f,8002,20 Francs,1848-1849,, Check dates
+France,Franc,20f,8003,20 Francs,1849-1851,, Check dates
+France,Franc,20f,11336,20 Francs - Louis-Napoléon Bonaparte,1852,, Check dates
+France,Franc,20f,3390,20 Francs - Napoleon III,1853-1860,, Check dates
+France,Franc,20f,6718,20 Francs - Napoleon III,1861-1870,, Check dates
+France,Franc,20f,3654,20 Francs,1871-1898,, Check dates
+France,Franc,20f,7022,20 Francs,1898-1906,, Check dates
+France,Franc,20f,2230,20 Francs,1907-1914,, Check dates
+France,Franc,20f,684,20 Francs,1929-1939,, Check dates
+France,Franc,20f,7917,"20 Francs (signature ""GEORGES GUIRAUD"")",1950,, Check dates
+France,Franc,20f,686,"20 Francs (signature ""G GUIRAUD"")",1950-1954,, Check dates
+France,Franc,40f,8253,40 Francs - Napoleon I,1802-1803,, Check dates
+France,Franc,40f,18609,40 Francs - Napoleon I,1804-1805,, Check dates
+France,Franc,40f,14695,40 Francs - Napoleon I,1806,, Check dates
+France,Franc,40f,18446,40 Francs - Napoleon I,1807,, Check dates
+France,Franc,40f,8247,40 Francs - Napoleon I,1807-1808,, Check dates
+France,Franc,40f,8248,40 Francs - Napoléon I,1809-1813,, Check dates
+France,Franc,40f,18610,40 Francs - Louis XVIII,1816-1824,, Check dates
+France,Franc,40f,18612,40 Francs - Charles X,1824-1830,, Check dates
+France,Franc,40f,17713,40 Francs - Louis-Philippe I,1831-1839,, Check dates
+France,Franc,50f,10256,50 Francs - Napoleon III,1855-1860,, Check dates
+France,Franc,50f,11338,50 Francs - Napoleon III,1862-1868,, Check dates
+France,Franc,50f,11340,50 Francs,1878-1904,, Check dates
+France,Franc,50f,712,50 Francs,1950-1958,, Check dates
+France,Franc,100f,11337,100 Francs - Napoléon III,1855-1859,, Check dates
+France,Franc,100f,11339,100 Francs - Napoleon III,1862-1870,, Check dates
+France,Franc,100f,8039,100 Francs,1878-1906,, Check dates
+France,Franc,100f,18182,100 Francs,1907-1914,, Check dates
+France,Franc,100f,8038,100 Francs,1929-1936,, Check dates
+France,Franc,100f,688,100 Francs,1954-1959,, Check dates
+France,New franc,1c,1,1 Centime,1962-2001,, Check dates
+France,New franc,5c,689,5 Centimes (5th republic),1961-1964,, Check dates
+France,New franc,5c,2,5 Centimes,1966-2001,, Check dates
+France,New franc,10c,3,10 Centimes,1962-2001,, Check dates
+France,New franc,20c,4,20 Centimes,1962-2001,, Check dates
+France,New franc,50c,692,50 Centimes,1962-1964,, Check dates
+France,New franc,50c,5,"½ Franc (signature ""O. Roty"")",1965-2001,, Check dates
+France,New franc,1f,6,"1 Franc (Signature ""O. Roty"")",1960-2001,, Check dates
+France,New franc,1f,12,1 Franc (Charles de Gaulle),1988,, Check dates
+France,New franc,1f,13,1 Franc (Estates General),1989,, Check dates
+France,New franc,1f,14,1 Franc (French Republic),1992,, Check dates
+France,New franc,1f,15,1 Franc (Institut de France),1995,, Check dates
+France,New franc,1f,16,1 Franc (Jacques Rueff),1996,, Check dates
+France,New franc,2f,7,2 Francs,1979-2001,, Check dates
+France,New franc,2f,17,2 Francs (Jean Moulin),1993,, Check dates
+France,New franc,2f,18,2 Francs (Louis Pasteur),1995,, Check dates
+France,New franc,2f,19,2 Francs (Georges Guynemer),1997,, Check dates
+France,New franc,2f,20,2 Francs (Declaration of Human Rights),1998,, Check dates
+France,New franc,5f,679,5 Francs,1960-1969,, Check dates
+France,New franc,5f,8,"5 Francs (signature ""O. Roty"")",1970-2001,, Check dates
+France,New franc,5f,21,5 Francs (Eiffel Tower),1989,, Check dates
+France,New franc,5f,22,5 Francs (Mendès France),1992,, Check dates
+France,New franc,5f,23,5 Francs (Voltaire),1994,, Check dates
+France,New franc,5f,24,5 Francs (Hercule de Dupré),1996,, Check dates
+France,New franc,10f,674,10 Francs,1965-1973,, Check dates
+France,New franc,10f,683,10 Francs,1974-1987,, Check dates
+France,New franc,10f,1192,10 Francs (Leon Gambetta),1982,, Check dates
+France,New franc,10f,696,10 Francs (Space Conquest),1983,, Check dates
+France,New franc,10f,695,10 Francs (Stendhal),1983,, Check dates
+France,New franc,10f,1193,10 Francs (François Rude),1984,, Check dates
+France,New franc,10f,1194,10 Francs (Victor Hugo),1985,, Check dates
+France,New franc,10f,297,10 Francs,1986,, Check dates
+France,New franc,10f,1195,10 Francs Robert Schuman,1986,, Check dates
+France,New franc,10f,693,10 Francs (Hugh Capet),1987,, Check dates
+France,New franc,10f,694,10 Francs (Roland Garros),1988,, Check dates
+France,New franc,10f,9,10 Francs (Génie de la Liberté),1988-2001,, Check dates
+France,New franc,20f,10,20 Francs,1992-2001,, Check dates
+France,New franc,20f,25,20 Francs (Mediterranean Games),1993,, Check dates
+France,New franc,20f,26,20 Francs (Pierre de Coubertin and International Olympic Committee),1994,, Check dates
+France,New franc,50f,450537,50 francs Hercule (Hybride),1974,, Check dates
+France,New franc,50f,681,"50 Francs ""Hercules""",1974-1980,, Check dates
+France,New franc,100f,11,100 Francs,1982-2001,, Check dates
+France,New franc,100f,27,100 Francs (Marie Curie),1984,, Check dates
+France,New franc,100f,28,100 Francs (Germinal),1985,, Check dates
+France,New franc,100f,29,100 Francs (Statue of Liberty),1986,, Check dates
+France,New franc,100f,30,100 Francs (La Fayette),1987,, Check dates
+France,New franc,100f,31,100 Francs (Fraternity),1988,, Check dates
+France,New franc,100f,32,100 Francs (Human Rights),1989,, Check dates
+France,New franc,100f,33,100 Francs (Charlemagne),1990,, Check dates
+France,New franc,100f,34,100 Francs (Rene Descartes),1991,, Check dates
+France,New franc,100f,35,100 Francs (Jean Monnet),1992,, Check dates
+France,New franc,100f,36,100 Francs (Liberté de Delacroix),1993,, Check dates
+France,New franc,100f,37,100 Francs (Liberation),1994,, Check dates
+France,New franc,100f,38,100 Francs (Peace),1995,, Check dates
+France,New franc,100f,39,100 Francs (Clovis),1996,, Check dates
+France,New franc,100f,40,100 Francs (André Malraux),1997,, Check dates

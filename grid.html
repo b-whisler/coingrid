@@ -1,0 +1,250 @@
+<head>
+<title>Coin Collection Grid</title>
+<script src="https://unpkg.com/papaparse@latest/papaparse.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="header">
+<div>
+<div>
+  <p>Select local CSV File:</p>
+  <input id="csv" type="file" accept=".csv">
+</div>
+<p><b id="itemcount">0</b> items loaded</p>
+</div>
+<div>
+Country: <select id="country"><option value="null">Select country</select><br>
+Currency: <select id="currency"><option value="null">Select currency</select></select>
+</div>
+</div>
+<div class="center">
+<table id="grid">
+</table>
+</div>
+
+<script>
+const currencies = [["United States","Dollar","1787-2026",["0.5c","1c","2c","3c","5c","10c","20c","25c","50c","1d","2.5d","3d","5d","10d","20d"]],
+["France","Franc","1795-1959",["1c","2c","3c","5c","10c","20c","25c","50c","1f","2f","5f","10f","20f","40f","50f","100f"]],
+["France","New franc","1960-2001",["1c","5c","10c","20c","50c","1f","2f","5f","10f","20f","50f","100f"]]
+];
+var countriesTemp = [];
+for (let i = 0; i < currencies.length; i++){
+	countriesTemp.push(currencies[i][0]);
+}
+countriesTemp.sort();
+
+const countries = [...new Set(countriesTemp)];
+
+
+var collectionArray = JSON.parse(localStorage.getItem('coinCollection')) || [];
+document.getElementById('itemcount').innerHTML = collectionArray.length;
+
+var currentCountryCurrencies = [];
+var currencyCoins = [];
+
+const coinDataURL = "/coin_data.csv"
+var coinData = []
+const fileInput = document.getElementById('csv')
+const countryInput = document.getElementById('country')
+const currencyInput = document.getElementById('currency')
+const gridTable = document.getElementById('grid')
+
+const parseFile = (file) => {
+	const csvdata = file;
+	//console.log(file);
+	//console.log(csvdata.data.length);
+	collectionArray = [];
+	for (let i = 0; i < csvdata.data.length - 1; i++){
+		let nnumber = csvdata.data[i]["N# number (with link)"].split('N# ')[1];
+		let year = csvdata.data[i]['Gregorian year'];
+		
+		collectionArray.push([nnumber, year]);
+	}
+	//console.log(collectionArray);
+	localStorage.setItem('coinCollection', JSON.stringify(collectionArray));
+	document.getElementById('itemcount').innerHTML = collectionArray.length;
+}
+
+const parseCoinData = (file) => {
+
+}
+
+const readFile = () => {
+	Papa.parse(fileInput.files[0], {
+		header: true,
+		complete: function(results) {
+			//console.log(results);
+			parseFile(results);
+		}
+	})
+}
+
+const loadCoinData = () => {
+	Papa.parse(coinDataURL, {
+		download: true,
+		header: true,
+		complete: function(results) {
+			//console.log(results);
+			coinData = results.data;
+			//console.log(coinData);
+			//parseCoinData(results);
+		}
+	})
+}
+
+const listYearsFromRange = (range) => {
+	var start = range.split("-")[0];
+	var end = range.split("-")[1];
+	
+	var years = []
+	for (y = start; y < end; y++){
+		years.push(y.toString());
+	}
+	years.push(end);
+	return years;
+}
+
+const getCoinsForCurrency = (currency) => {
+	currencyCoins = [];
+	for (let i = 0; i < coinData.length; i++){
+		if (coinData[i].Country == currency[0] && coinData[i].Currency == currency[1]){
+			currencyCoins.push(coinData[i]);
+		}
+	}
+	
+	
+	for (let i = 0; i < currencyCoins.length; i++){
+		let years = currencyCoins[i]["Years"].split(",");
+		let yearsExpanded = [];
+		for (let a = 0; a < years.length; a++){
+			if (years[a].includes("-")){
+				yearsList = listYearsFromRange(years[a]);
+				for (let y = 0; y < yearsList.length; y++){
+					yearsExpanded.push(yearsList[y]);
+				}
+			} else {
+				yearsExpanded.push(years[a]);
+			}
+		}
+		currencyCoins[i]["YearsExpanded"] = yearsExpanded;
+		
+	}
+	//console.log(currencyCoins);
+	return currencyCoins;
+}
+
+const addCountriesToDropdown = () => {
+	for (let i = 0; i < countries.length; i++){
+		let newOption = document.createElement("option");
+		newOption.setAttribute("value",countries[i]);
+		newOption.innerHTML = countries[i];
+		document.getElementById("country").appendChild(newOption);
+	}
+}
+
+const updateCurrencyList = () => {
+	currentCountryCurrencies = [];
+	for (let i = 0; i < currencies.length; i++){
+		if (currencies[i][0] == document.getElementById('country').value){
+			currentCountryCurrencies.push(currencies[i]);
+		}
+	}
+	console.log(currentCountryCurrencies);
+	//check if country has multiple currencies
+
+	document.getElementById("currency").innerHTML = '<option value="null">Select currency</select>';
+	for (let i = 0; i < currentCountryCurrencies.length; i++){
+			let newOption = document.createElement("option");
+			newOption.setAttribute("value",i);
+			newOption.innerHTML = currentCountryCurrencies[i][1];
+			document.getElementById("currency").appendChild(newOption);
+		}	
+	if (currentCountryCurrencies.length == 1){
+		updateTable(currentCountryCurrencies[0])
+		document.getElementById("currency").value = 0;
+	} 		
+	
+}
+
+const getCurrency = () => {
+	let currency = document.getElementById('currency').value;
+	updateTable(currentCountryCurrencies[currency]);
+}
+
+const updateTable = (currency) => {
+	currencyCoins = getCoinsForCurrency(currency);
+	currencyYears = listYearsFromRange(currency[2]);
+	//console.log(currencyYears);
+
+	gridTable.innerHTML = "";
+	var headerRow = document.createElement("tr");
+	//blank year header
+	var newCell = document.createElement("th");
+	headerRow.appendChild(newCell);
+	
+	for (let i = 0; i < currency[3].length; i++){
+		var newCell = document.createElement("th");
+		newCell.innerHTML = currency[3][i];
+		newCell.setAttribute("class","stick");
+		headerRow.appendChild(newCell);
+	}
+	gridTable.appendChild(headerRow);
+	
+	for (let i = 0; i < currencyYears.length; i++){
+		var newRow = document.createElement("tr");
+		var newCell = document.createElement("th");
+		newCell.innerHTML = currencyYears[i];
+		newRow.appendChild(newCell);
+		for (let d = 0; d < currency[3].length; d++){
+			var newCell = document.createElement("td");
+			//newCell.innerHTML = currency[3][d];
+			newCell.setAttribute("ID",currencyYears[i] + "_" + currency[3][d]);
+			newCell.setAttribute("Class","tableCell");
+			newRow.appendChild(newCell);
+		}
+		gridTable.appendChild(newRow);
+	}
+	
+	for (let coin = 0; coin < currencyCoins.length; coin++){
+		for (let year = 0; year < currencyCoins[coin]["YearsExpanded"].length; year++){
+			//console.log("ID" + currencyCoins[coin]["YearsExpanded"][year] + "_" + currencyCoins[coin]["Denomination"])
+			let newDiv = document.createElement("div");
+			newDiv.setAttribute("NID",currencyCoins[coin]["N ID"]);
+			newDiv.setAttribute("Year",currencyCoins[coin]["YearsExpanded"][year]);
+			newDiv.innerHTML = '<a href="https://en.numista.com/' + currencyCoins[coin]["N ID"] + '" target="_blank">' + currencyCoins[coin]["N ID"] + '</a>';
+			document.getElementById(currencyCoins[coin]["YearsExpanded"][year] + "_" + currencyCoins[coin]["Denomination"]).appendChild(newDiv);
+		}
+	}
+	
+	for (let i = 0; i < collectionArray.length; i++){
+		let currentID = collectionArray[i][0];
+		currentIDCoins = document.querySelectorAll('[nid="' + currentID + '"]');
+		if (currentIDCoins.length > 0){
+			//console.log(currentIDCoins);
+			for (let x = 0; x < currentIDCoins.length; x++){
+				if (currentIDCoins[x].getAttribute("Class") != "collectedYear"){
+					currentIDCoins[x].setAttribute("Class","collectedType");
+				}
+				if (currentIDCoins[x].getAttribute("Year") == collectionArray[i][1]){
+					currentIDCoins[x].setAttribute("Class","collectedYear");
+				}
+			}
+		}
+	}
+	
+	
+
+	//document.querySelectorAll('[nid="9999"]')
+	//generate table based on selected currency
+}
+
+fileInput.addEventListener('change', readFile);
+countryInput.addEventListener('change', updateCurrencyList);
+currencyInput.addEventListener('change', getCurrency);
+addCountriesToDropdown();
+loadCoinData();
+
+</script>
+</body>

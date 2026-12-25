@@ -1,0 +1,87 @@
+.tableCellm {
+	display: flex;
+	
+}
+
+body {
+	background-color: cadetblue;
+}
+
+.header {
+	background-color: white;
+	border: 1px solid;
+	margin: auto;
+	width: 500px;
+}
+
+.header div {
+	padding-left: 10px;
+}
+
+td div {
+	background-color: white;
+}
+
+td:has(a) {
+	background-color:white;
+}
+
+.collectedYear {
+	background-color: lightgreen;
+}
+
+.collectedType {
+	background-color: lightblue;
+}
+
+td:has(.collectedYear) {
+	background-color: lightgreen;
+}
+
+td:has(.collectedType) {
+	background-color: lightblue;
+}
+
+table, th, td {
+	border: 1px solid;
+}
+
+th, td a {
+	padding: 4px;
+	color: dimgray;
+	text-decoration: none;
+}
+
+td {
+	text-align: center;
+	font-size: 12;
+
+}
+
+tr {
+	background-color: lightgrey;
+}
+
+tr th {
+	background-color:white;
+}
+
+th {
+	font-size: 12;
+}
+
+table {
+	border-collapse: collapse;
+}
+
+.center {
+	display: flex;
+	justify-content: center;
+	align-items: center; 
+}
+
+.stick {
+	position: sticky;
+	top: 0;
+	background-color: lightsteelblue;
+}
