@@ -9,10 +9,10 @@
 <div class="header">
 <div>
 <div>
-  <p>Select local CSV File:</p>
+  <p>Select local Numista export CSV File:</p>
   <input id="csv" type="file" accept=".csv">
 </div>
-<p><b id="itemcount">0</b> items loaded</p>
+<p><b id="itemcount">0</b> collection items loaded</p>
 </div>
 <div>
 Country: <select id="country"><option value="null">Select country</select><br>
@@ -25,11 +25,21 @@ Currency: <select id="currency"><option value="null">Select currency</select></s
 </div>
 
 <script>
-const currencies = [["United States","Dollar","1787-2026",["0.5c","1c","2c","3c","5c","10c","20c","25c","50c","1d","2.5d","3d","5d","10d","20d"]],
-["France","Franc","1795-1959",["1c","2c","3c","5c","10c","20c","25c","50c","1f","2f","5f","10f","20f","40f","50f","100f"]],
-["France","New franc","1960-2001",["1c","5c","10c","20c","50c","1f","2f","5f","10f","20f","50f","100f"]],
-["Netherlands","Gulden","1817-2001",["0.5c","1c","2.5c","5c","10c","25c","50c","1g","2.5g","3g","5g","5.67g","10g"]],
-["Denmark","Krone","1873-2026",["1o","2o","5o","10o","25o","50o","1k","2k","5k","10k","20k"]]
+const currencies = [["United States","Dollar"],
+["France","Franc"],
+["France","New franc"],
+["Netherlands","Gulden"],
+["Denmark","Krone"],
+["Belgium","Franc"],
+["Norway","Krone"],
+["Sweden","Krona"],
+["Finland","Markka"],
+["Finland","New Markka"],
+["Austria","Krone"],
+["Austria","First Schilling"],
+["Austria","Second Schilling"],
+["United Kingdom","Pound"],
+["United Kingdom","Pound, decimalized"]
 ];
 var countriesTemp = [];
 for (let i = 0; i < currencies.length; i++){
@@ -153,7 +163,7 @@ const updateCurrencyList = () => {
 			currentCountryCurrencies.push(currencies[i]);
 		}
 	}
-	console.log(currentCountryCurrencies);
+	//console.log(currentCountryCurrencies);
 	//check if country has multiple currencies
 
 	document.getElementById("currency").innerHTML = '<option value="null">Select currency</select>';
@@ -177,8 +187,23 @@ const getCurrency = () => {
 
 const updateTable = (currency) => {
 	currencyCoins = getCoinsForCurrency(currency);
-	currencyYears = listYearsFromRange(currency[2]);
-	//console.log(currencyYears);
+	let currencyYearsTemp = [];
+	for (let coin = 0; coin < currencyCoins.length; coin++){
+		for (let year = 0; year < currencyCoins[coin]["YearsExpanded"].length; year++){
+			currencyYearsTemp.push(currencyCoins[coin]["YearsExpanded"][year]);
+		}
+	}
+	currencyYearsTemp.sort();
+	let currencyYears = [...new Set(currencyYearsTemp)];
+	//currencyYears = listYearsFromRange(currency[2]);
+	
+	currencyDenominationsTemp = [];
+	for (let coin = 0; coin < currencyCoins.length; coin++){
+		currencyDenominationsTemp.push(currencyCoins[coin]["Denomination"]);
+		
+	}
+	currencyDenominations = [...new Set(currencyDenominationsTemp)];
+	//console.log(currencyDenominations);
 
 	gridTable.innerHTML = "";
 	var headerRow = document.createElement("tr");
@@ -186,9 +211,9 @@ const updateTable = (currency) => {
 	var newCell = document.createElement("th");
 	headerRow.appendChild(newCell);
 	
-	for (let i = 0; i < currency[3].length; i++){
+	for (let i = 0; i < currencyDenominations.length; i++){
 		var newCell = document.createElement("th");
-		newCell.innerHTML = currency[3][i];
+		newCell.innerHTML = currencyDenominations[i];
 		newCell.setAttribute("class","stick");
 		headerRow.appendChild(newCell);
 	}
@@ -199,10 +224,10 @@ const updateTable = (currency) => {
 		var newCell = document.createElement("th");
 		newCell.innerHTML = currencyYears[i];
 		newRow.appendChild(newCell);
-		for (let d = 0; d < currency[3].length; d++){
+		for (let d = 0; d < currencyDenominations.length; d++){
 			var newCell = document.createElement("td");
 			//newCell.innerHTML = currency[3][d];
-			newCell.setAttribute("ID",currencyYears[i] + "_" + currency[3][d]);
+			newCell.setAttribute("ID",currencyYears[i] + "_" + currencyDenominations[d]);
 			newCell.setAttribute("Class","tableCell");
 			newRow.appendChild(newCell);
 		}
