@@ -1,4 +1,4 @@
-﻿Country,Currency,Denomination,N ID,Name,Years,Gold/silver,
+﻿Country,Currency,Denomination,N ID,Name,Years,Metal,
 United States,Dollar,0.5c,30315,½ Cent,1793,,
 United States,Dollar,0.5c,55103,,1794-1797,,
 United States,Dollar,0.5c,16948,,"1800,1802-1808",,
@@ -27,20 +27,20 @@ United States,Dollar,1c,7579,,2009,,
 United States,Dollar,1c,7580,,2009,,
 United States,Dollar,1c,10969,,2010-2025,,
 United States,Dollar,2c,2296,,1864-1873,,
-United States,Dollar,3c,1129,,1851-1853,,
-United States,Dollar,3c,4727,,1854-1858,,
-United States,Dollar,3c,2702,,1859-1873,,
+United States,Dollar,3c,1129,,1851-1853,silver,
+United States,Dollar,3c,4727,,1854-1858,silver,
+United States,Dollar,3c,2702,,1859-1873,silver,
 United States,Dollar,3c,5336,,1865-1889,,
-United States,Dollar,5c,25428,"5 Cents ""Half Disme""",1792,, Check dates
-United States,Dollar,5c,25314,"5 Cents ""Flowing Hair Half Dime""",1794-1795,, Check dates
-United States,Dollar,5c,30319,"½ Dime ""Draped Bust Half Dime"" (small eagle)",1796-1797,, Check dates
-United States,Dollar,5c,30341,"½ Dime ""Draped Bust Half Dime"" (Heraldic eagle)",1800-1805,, Check dates
-United States,Dollar,5c,11135,"5 Cents ""Liberty Cap Half Dime""",1829-1837,, Check dates
-United States,Dollar,5c,14853,"½ Dime ""Seated Liberty Half Dime"" (without stars)",1837-1838,, Check dates
-United States,Dollar,5c,14854,"½ Dime ""Seated Liberty Half Dime"" (with stars no arrows)",1838-1853,, Check dates
-United States,Dollar,5c,6846,"½ Dime ""Seated Liberty Half Dime"" (arrows at date)",1853-1855,, Check dates
-United States,Dollar,5c,313670,"½ Dime ""Seated Liberty Half Dime"" (reduced weight)",1856-1859,, Check dates
-United States,Dollar,5c,17938,"½ Dime - ""Seated Liberty Half Dime"" (obverse legend)",1860-1873,, Check dates
+United States,Dollar,5c,25428,"5 Cents ""Half Disme""",1792,silver, Check dates
+United States,Dollar,5c,25314,"5 Cents ""Flowing Hair Half Dime""",1794-1795,silver, Check dates
+United States,Dollar,5c,30319,"½ Dime ""Draped Bust Half Dime"" (small eagle)",1796-1797,silver, Check dates
+United States,Dollar,5c,30341,"½ Dime ""Draped Bust Half Dime"" (Heraldic eagle)",1800-1805,silver, Check dates
+United States,Dollar,5c,11135,"5 Cents ""Liberty Cap Half Dime""",1829-1837,silver, Check dates
+United States,Dollar,5c,14853,"½ Dime ""Seated Liberty Half Dime"" (without stars)",1837-1838,silver, Check dates
+United States,Dollar,5c,14854,"½ Dime ""Seated Liberty Half Dime"" (with stars no arrows)",1838-1853,silver, Check dates
+United States,Dollar,5c,6846,"½ Dime ""Seated Liberty Half Dime"" (arrows at date)",1853-1855,silver, Check dates
+United States,Dollar,5c,313670,"½ Dime ""Seated Liberty Half Dime"" (reduced weight)",1856-1859,silver, Check dates
+United States,Dollar,5c,17938,"½ Dime - ""Seated Liberty Half Dime"" (obverse legend)",1860-1873,silver, Check dates
 United States,Dollar,5c,14852,"5 Cents ""Shield Nickel""",1866-1867,, Check dates
 United States,Dollar,5c,4411,"5 Cents ""Shield Nickel"" (without rays)",1867-1883,, Check dates
 United States,Dollar,5c,18294,"5 Cents ""Liberty Nickel"" (without ""CENTS"")",1883,, Check dates
@@ -48,45 +48,45 @@ United States,Dollar,5c,3683,"5 Cents ""Liberty Nickel"" (with ""CENTS"")",1883-
 United States,Dollar,5c,4728,"5 Cents ""Buffalo Nickel"" (raised ground)",1913,, Check dates
 United States,Dollar,5c,1109,"5 Cents ""Buffalo Nickel"" (flat ground)",1913-1938,, Check dates
 United States,Dollar,5c,44,"5 Cents ""Jefferson Nickel"" (1st portrait)",1938-2003,, Check dates
-United States,Dollar,5c,45,"5 Cents ""Jefferson Wartime Nickel"" (1st portrait)",1942-1945,, Check dates
+United States,Dollar,5c,45,"5 Cents ""Jefferson Wartime Nickel"" (1st portrait)",1942-1945,silver, Check dates
 United States,Dollar,5c,46,"5 Cents ""Jefferson Nickel"" (Louisiana Purchase)",2004,, Check dates
 United States,Dollar,5c,47,"5 Cents ""Jefferson Nickel"" (Westward Journey Keelboat)",2004,, Check dates
 United States,Dollar,5c,48,"5 Cents ""Jefferson Nickel"" (Westward Journey Bison)",2005,, Check dates
 United States,Dollar,5c,49,"5 Cents ""Jefferson Nickel"" (Westward Journey Ocean View)",2005,, Check dates
 United States,Dollar,5c,50,"5 Cents ""Jefferson Nickel"" (2nd portrait Return to Monticello)",2006-2025,, Check dates
 United States,Dollar,5c,554482,"5 Cents ""Jefferson Nickel"" (Semiquincentennial)",2026,, Check dates
-United States,Dollar,10c,30320,"1 Dime ""Draped Bust Dime"" (small eagle)",1796-1797,, Check dates
-United States,Dollar,10c,30340,"1 Dime ""Draped Bust Dime"" (Heraldic eagle)",1798-1807,, Check dates
-United States,Dollar,10c,27521,"10 Cents ""Liberty Cap Dime"" (1st variety)",1809-1828,, Check dates
-United States,Dollar,10c,21828,"10 Cents ""Liberty Cap Dime"" (2nd variety)",1828-1837,, Check dates
-United States,Dollar,10c,30782,"1 Dime ""Seated Liberty Dime"" (no stars around rim)",1837-1838,, Check dates
-United States,Dollar,10c,9100,"1 Dime ""Seated Liberty Dime"" (with stars no arrows)",1838-1853,, Check dates
-United States,Dollar,10c,14243,"1 Dime ""Seated Liberty Dime"" (with stars and date arrows)",1853-1855,, Check dates
-United States,Dollar,10c,314650,"1 Dime ""Seated Liberty Dime"" (reduced weight)",1856-1860,, Check dates
-United States,Dollar,10c,18058,"1 Dime ""Seated Liberty Dime"" (without stars date arrows removed)",1860-1873,, Check dates
-United States,Dollar,10c,30783,"1 Dime ""Seated Liberty Dime"" (arrows at date)",1873-1874,, Check dates
-United States,Dollar,10c,317075,"1 Dime ""Seated Liberty Dime"" (without stars increased weight)",1875-1891,, Check dates
-United States,Dollar,10c,5830,"1 Dime ""Barber Dime""",1892-1916,, Check dates
-United States,Dollar,10c,51,"1 Dime ""Mercury Dime""",1916-1945,, Check dates
-United States,Dollar,10c,52,"1 Dime ""Roosevelt Silver Dime""",1946-1964,, Check dates
+United States,Dollar,10c,30320,"1 Dime ""Draped Bust Dime"" (small eagle)",1796-1797,silver, Check dates
+United States,Dollar,10c,30340,"1 Dime ""Draped Bust Dime"" (Heraldic eagle)",1798-1807,silver, Check dates
+United States,Dollar,10c,27521,"10 Cents ""Liberty Cap Dime"" (1st variety)",1809-1828,silver, Check dates
+United States,Dollar,10c,21828,"10 Cents ""Liberty Cap Dime"" (2nd variety)",1828-1837,silver, Check dates
+United States,Dollar,10c,30782,"1 Dime ""Seated Liberty Dime"" (no stars around rim)",1837-1838,silver, Check dates
+United States,Dollar,10c,9100,"1 Dime ""Seated Liberty Dime"" (with stars no arrows)",1838-1853,silver, Check dates
+United States,Dollar,10c,14243,"1 Dime ""Seated Liberty Dime"" (with stars and date arrows)",1853-1855,silver, Check dates
+United States,Dollar,10c,314650,"1 Dime ""Seated Liberty Dime"" (reduced weight)",1856-1860,silver, Check dates
+United States,Dollar,10c,18058,"1 Dime ""Seated Liberty Dime"" (without stars date arrows removed)",1860-1873,silver, Check dates
+United States,Dollar,10c,30783,"1 Dime ""Seated Liberty Dime"" (arrows at date)",1873-1874,silver, Check dates
+United States,Dollar,10c,317075,"1 Dime ""Seated Liberty Dime"" (without stars increased weight)",1875-1891,silver, Check dates
+United States,Dollar,10c,5830,"1 Dime ""Barber Dime""",1892-1916,silver, Check dates
+United States,Dollar,10c,51,"1 Dime ""Mercury Dime""",1916-1945,silver, Check dates
+United States,Dollar,10c,52,"1 Dime ""Roosevelt Silver Dime""",1946-1964,silver, Check dates
 United States,Dollar,10c,53,"1 Dime ""Roosevelt Dime""",1965-2025,, Check dates
 United States,Dollar,10c,541866,1 Dime (Emerging Liberty),2026,, Check dates
-United States,Dollar,20c,18403,"20 Cents ""Seated Liberty""",1875-1878,, Check dates
-United States,Dollar,25c,30321,"¼ Dollar ""Draped Bust Quarter"" (small eagle)",1796,, Check dates
-United States,Dollar,25c,30701,"25 Cents ""Draped Bust Quarter""",1804-1807,, Check dates
-United States,Dollar,25c,30778,"25 Cents ""Liberty Cap Quarter"" (with motto)",1815-1828,, Check dates
-United States,Dollar,25c,30781,"25 Cents ""Liberty Cap Quarter"" (without motto)",1831-1838,, Check dates
-United States,Dollar,25c,4942,"¼ Dollar ""Seated Liberty Quarter"" (without motto)",1838-1853,, Check dates
-United States,Dollar,25c,24992,"¼ Dollar ""Seated Liberty Quarter"" (without motto with rays and date arrows)",1853,, Check dates
-United States,Dollar,25c,24993,"¼ Dollar ""Seated Liberty Quarter"" (without motto with date arrows)",1854-1855,, Check dates
-United States,Dollar,25c,315915,"¼ Dollar ""Seated Liberty Quarter"" (without motto reduced weight)",1856-1866,, Check dates
-United States,Dollar,25c,3659,"¼ Dollar ""Seated Liberty Quarter"" (with motto without date arrows)",1866-1873,, Check dates
-United States,Dollar,25c,30784,"¼ Dollar ""Seated Liberty Quarter"" (with motto; with date arrows)",1873-1874,, Check dates
-United States,Dollar,25c,316352,"¼ Dollar ""Seated Liberty Quarter"" (with motto increased weight)",1875-1891,, Check dates
-United States,Dollar,25c,10591,"¼ Dollar ""Barber Quarter""",1892-1916,, Check dates
-United States,Dollar,25c,30785,"¼ Dollar ""Standing Liberty Quarter"" (No Stars Below Eagle)",1916-1917,, Check dates
-United States,Dollar,25c,3573,"¼ Dollar ""Standing Liberty Quarter"" (Stars Below Eagle)",1917-1930,, Check dates
-United States,Dollar,25c,54,"¼ Dollar ""Washington Silver Quarter""",1932-1964,, Check dates
+United States,Dollar,20c,18403,"20 Cents ""Seated Liberty""",1875-1878,silver, Check dates
+United States,Dollar,25c,30321,"¼ Dollar ""Draped Bust Quarter"" (small eagle)",1796,silver, Check dates
+United States,Dollar,25c,30701,"25 Cents ""Draped Bust Quarter""",1804-1807,silver, Check dates
+United States,Dollar,25c,30778,"25 Cents ""Liberty Cap Quarter"" (with motto)",1815-1828,silver, Check dates
+United States,Dollar,25c,30781,"25 Cents ""Liberty Cap Quarter"" (without motto)",1831-1838,silver, Check dates
+United States,Dollar,25c,4942,"¼ Dollar ""Seated Liberty Quarter"" (without motto)",1838-1853,silver, Check dates
+United States,Dollar,25c,24992,"¼ Dollar ""Seated Liberty Quarter"" (without motto with rays and date arrows)",1853,silver, Check dates
+United States,Dollar,25c,24993,"¼ Dollar ""Seated Liberty Quarter"" (without motto with date arrows)",1854-1855,silver, Check dates
+United States,Dollar,25c,315915,"¼ Dollar ""Seated Liberty Quarter"" (without motto reduced weight)",1856-1866,silver, Check dates
+United States,Dollar,25c,3659,"¼ Dollar ""Seated Liberty Quarter"" (with motto without date arrows)",1866-1873,silver, Check dates
+United States,Dollar,25c,30784,"¼ Dollar ""Seated Liberty Quarter"" (with motto; with date arrows)",1873-1874,silver, Check dates
+United States,Dollar,25c,316352,"¼ Dollar ""Seated Liberty Quarter"" (with motto increased weight)",1875-1891,silver, Check dates
+United States,Dollar,25c,10591,"¼ Dollar ""Barber Quarter""",1892-1916,silver, Check dates
+United States,Dollar,25c,30785,"¼ Dollar ""Standing Liberty Quarter"" (No Stars Below Eagle)",1916-1917,silver, Check dates
+United States,Dollar,25c,3573,"¼ Dollar ""Standing Liberty Quarter"" (Stars Below Eagle)",1917-1930,silver, Check dates
+United States,Dollar,25c,54,"¼ Dollar ""Washington Silver Quarter""",1932-1964,silver, Check dates
 United States,Dollar,25c,55,"¼ Dollar ""Washington Quarter""",1965-1998,, Check dates
 United States,Dollar,25c,56,"¼ Dollar ""Washington Quarter"" (Bicentennial)",1976,,
 United States,Dollar,25c,604,"¼ Dollar ""Washington Quarter"" (Delaware)",1999,,
@@ -227,40 +227,40 @@ United States,Dollar,25c,550280,¼ Dollar (Declaration of Independence),2026,,
 United States,Dollar,25c,551404,25 Cents (Gettysburg Address),2026,,
 United States,Dollar,25c,547522,25 Cents (Revolutionary War),2026,,
 United States,Dollar,25c,547409,25 Cents (Mayflower Compact),2026,,
-United States,Dollar,50c,30316,"½ Dollar ""Flowing Hair Half Dollar"" (large eagle)",1794-1795,, Check dates
-United States,Dollar,50c,30322,"½ Dollar ""Draped Bust Half Dollar"" (small eagle)",1796-1797,, Check dates
-United States,Dollar,50c,30053,"½ Dollar ""Draped Bust Half Dollar"" (Heraldic eagle)",1801-1807,, Check dates
-United States,Dollar,50c,10637,"50 Cents / ½ Dollar ""Capped Bust Half Dollar""",1807-1836,, Check dates
-United States,Dollar,50c,55101,"50 Cents ""Capped Bust Half Dollar"" (Reeded edge)",1836-1837,, Check dates
-United States,Dollar,50c,14900,"½ Dollar ""Capped Bust Half Dollar"" (HALF DOL. below eagle)",1838-1839,, Check dates
-United States,Dollar,50c,14901,"½ Dollar ""Seated Liberty Half Dollar""",1839-1853,, Check dates
-United States,Dollar,50c,14902,"½ Dollar ""Seated Liberty Half Dollar"" (with date arrows rays around eagle)",1853,, Check dates
-United States,Dollar,50c,14903,"½ Dollar ""Seated Liberty Half Dollar"" (with date arrows)",1854-1855,, Check dates
-United States,Dollar,50c,14904,"½ Dollar ""Seated Liberty Half Dollar"" (without date arrows)",1856-1866,, Check dates
-United States,Dollar,50c,15174,"½ Dollar ""Seated Liberty Half Dollar"" (with motto)",1866-1873,, Check dates
-United States,Dollar,50c,6790,"½ Dollar ""Seated Liberty Half Dollar"" (with motto with date arrows)",1873-1874,, Check dates
-United States,Dollar,50c,15175,"½ Dollar ""Seated Liberty Half Dollar"" (without date arrows; with motto)",1875-1891,, Check dates
-United States,Dollar,50c,10085,"½ Dollar ""Barber Half Dollar""",1892-1915,, Check dates
-United States,Dollar,50c,4455,"½ Dollar ""Walking Liberty Half Dollar""",1916-1947,, Check dates
-United States,Dollar,50c,2835,"½ Dollar ""Franklin Half Dollar""",1948-1963,, Check dates
-United States,Dollar,50c,943,"½ Dollar ""Kennedy Half Dollar"" (90% Silver)",1964,, Check dates
-United States,Dollar,50c,10865,"½ Dollar ""Kennedy Half Dollar"" (40% Silver)",1965-1970,, Check dates
+United States,Dollar,50c,30316,"½ Dollar ""Flowing Hair Half Dollar"" (large eagle)",1794-1795,silver, Check dates
+United States,Dollar,50c,30322,"½ Dollar ""Draped Bust Half Dollar"" (small eagle)",1796-1797,silver, Check dates
+United States,Dollar,50c,30053,"½ Dollar ""Draped Bust Half Dollar"" (Heraldic eagle)",1801-1807,silver, Check dates
+United States,Dollar,50c,10637,"50 Cents / ½ Dollar ""Capped Bust Half Dollar""",1807-1836,silver, Check dates
+United States,Dollar,50c,55101,"50 Cents ""Capped Bust Half Dollar"" (Reeded edge)",1836-1837,silver, Check dates
+United States,Dollar,50c,14900,"½ Dollar ""Capped Bust Half Dollar"" (HALF DOL. below eagle)",1838-1839,silver, Check dates
+United States,Dollar,50c,14901,"½ Dollar ""Seated Liberty Half Dollar""",1839-1853,silver, Check dates
+United States,Dollar,50c,14902,"½ Dollar ""Seated Liberty Half Dollar"" (with date arrows rays around eagle)",1853,silver, Check dates
+United States,Dollar,50c,14903,"½ Dollar ""Seated Liberty Half Dollar"" (with date arrows)",1854-1855,silver, Check dates
+United States,Dollar,50c,14904,"½ Dollar ""Seated Liberty Half Dollar"" (without date arrows)",1856-1866,silver, Check dates
+United States,Dollar,50c,15174,"½ Dollar ""Seated Liberty Half Dollar"" (with motto)",1866-1873,silver, Check dates
+United States,Dollar,50c,6790,"½ Dollar ""Seated Liberty Half Dollar"" (with motto with date arrows)",1873-1874,silver, Check dates
+United States,Dollar,50c,15175,"½ Dollar ""Seated Liberty Half Dollar"" (without date arrows; with motto)",1875-1891,silver, Check dates
+United States,Dollar,50c,10085,"½ Dollar ""Barber Half Dollar""",1892-1915,silver, Check dates
+United States,Dollar,50c,4455,"½ Dollar ""Walking Liberty Half Dollar""",1916-1947,silver, Check dates
+United States,Dollar,50c,2835,"½ Dollar ""Franklin Half Dollar""",1948-1963,silver, Check dates
+United States,Dollar,50c,943,"½ Dollar ""Kennedy Half Dollar"" (90% Silver)",1964,silver, Check dates
+United States,Dollar,50c,10865,"½ Dollar ""Kennedy Half Dollar"" (40% Silver)",1965-1970,silver, Check dates
 United States,Dollar,50c,6918,"½ Dollar ""Kennedy Half Dollar""",1971-2025,, Check dates
 United States,Dollar,50c,1489,"½ Dollar ""Kennedy Half Dollar"" (Bicentennial)",1976,, Check dates
 United States,Dollar,50c,551567,½ Dollar (Enduring Liberty),2026,, Check dates
-United States,Dollar,1d,30317,"1 Dollar ""Flowing Hair Dollar""",1794-1795,, Check dates
-United States,Dollar,1d,10355,"1 Dollar ""Draped Bust Dollar"" (small eagle)",1795-1798,, Check dates
-United States,Dollar,1d,23359,"1 Dollar ""Draped Bust Dollar"" (Heraldic eagle)",1798-1804,, Check dates
-United States,Dollar,1d,22797,"1 Dollar ""Gobrecht Dollar""",1836,, Check dates
-United States,Dollar,1d,22798,"1 Dollar ""Gobrecht Dollar""",1836-1839,, Check dates
-United States,Dollar,1d,11472,"1 Dollar ""Seated Liberty"" (without motto)",1840-1866,, Check dates
-United States,Dollar,1d,6157,"1 Dollar ""Liberty Head"" (Type 1)",1849-1854,, Check dates
-United States,Dollar,1d,23122,"1 Dollar ""Small Indian Head"" (Type 2)",1854-1856,, Check dates
-United States,Dollar,1d,23120,"1 Dollar ""Large Indian Head"" (Type 3)",1856-1889,, Check dates
-United States,Dollar,1d,27871,"1 Dollar ""Seated Liberty"" (with motto)",1866-1873,, Check dates
-United States,Dollar,1d,16466,"1 Dollar ""Trade Dollar""",1873-1885,, Check dates
-United States,Dollar,1d,1492,"1 Dollar ""Morgan Dollar""",1878-1921,, Check dates
-United States,Dollar,1d,5580,"1 Dollar ""Peace Dollar""",1921-1964,, Check dates
+United States,Dollar,1d,30317,"1 Dollar ""Flowing Hair Dollar""",1794-1795,silver, Check dates
+United States,Dollar,1d,10355,"1 Dollar ""Draped Bust Dollar"" (small eagle)",1795-1798,silver, Check dates
+United States,Dollar,1d,23359,"1 Dollar ""Draped Bust Dollar"" (Heraldic eagle)",1798-1804,silver, Check dates
+United States,Dollar,1d,22797,"1 Dollar ""Gobrecht Dollar""",1836,silver, Check dates
+United States,Dollar,1d,22798,"1 Dollar ""Gobrecht Dollar""",1836-1839,silver, Check dates
+United States,Dollar,1d,11472,"1 Dollar ""Seated Liberty"" (without motto)",1840-1866,silver, Check dates
+United States,Dollar,1d,6157,"1 Dollar ""Liberty Head"" (Type 1)",1849-1854,gold, Check dates
+United States,Dollar,1d,23122,"1 Dollar ""Small Indian Head"" (Type 2)",1854-1856,gold, Check dates
+United States,Dollar,1d,23120,"1 Dollar ""Large Indian Head"" (Type 3)",1856-1889,gold, Check dates
+United States,Dollar,1d,27871,"1 Dollar ""Seated Liberty"" (with motto)",1866-1873,silver, Check dates
+United States,Dollar,1d,16466,"1 Dollar ""Trade Dollar""",1873-1885,silver, Check dates
+United States,Dollar,1d,1492,"1 Dollar ""Morgan Dollar""",1878-1921,silver, Check dates
+United States,Dollar,1d,5580,"1 Dollar ""Peace Dollar""",1921-1964,silver, Check dates
 United States,Dollar,1d,1346,"1 Dollar ""Eisenhower Dollar""",1971-1978,, Check dates
 United States,Dollar,1d,3366,"1 Dollar ""Eisenhower Dollar"" (Bicentennial)",1976,, Check dates
 United States,Dollar,1d,3548,"1 Dollar ""Susan B. Anthony Dollar""",1979-1999,, Check dates
@@ -344,7 +344,7 @@ France,Franc,10c,1138,1 Décime (small module),1795-1796,, Check dates
 France,Franc,10c,27075,1 Décime (change of the 2 décimes),1795-1796,, Check dates
 France,Franc,10c,6474,1 Décime (2 Décime Overstrike),1795-1799,, Check dates
 France,Franc,10c,887,1 Décime Dupré (high module),1796-1800,, Check dates
-France,Franc,10c,1139,10 Centimes - Napoleon I,1807-1810,, Check dates
+France,Franc,10c,1139,10 Centimes - Napoleon I,1807-1810,silver, Check dates
 France,Franc,10c,3346,1 Décime - Napoleon I,1814,, Check dates
 France,Franc,10c,6678,1 Décime - Louis XVIII (heavy type),1814,, Check dates
 France,Franc,10c,109807,1 Décime - Napoleon I,1815,, Check dates
@@ -361,73 +361,73 @@ France,Franc,10c,704,10 Centimes (Vichy French State; large issue),1941-1943,, C
 France,Franc,10c,1140,10 Centimes (Vichy French State; small issue),1943-1944,, Check dates
 France,Franc,10c,690,10 Centimes,1945-1946,, Check dates
 France,Franc,20c,1141,2 Décimes,1795-1796,, Check dates
-France,Franc,20c,1142,20 Centimes,1849-1851,, Check dates
-France,Franc,20c,1146,20 Centimes - Napoleon III,1853-1863,, Check dates
-France,Franc,20c,1144,20 Centimes - Napoleon III,1864-1866,, Check dates
-France,Franc,20c,1145,20 Centimes - Napoleon III,1867-1868,, Check dates
+France,Franc,20c,1142,20 Centimes,1849-1851,silver, Check dates
+France,Franc,20c,1146,20 Centimes - Napoleon III,1853-1863,silver, Check dates
+France,Franc,20c,1144,20 Centimes - Napoleon III,1864-1866,silver, Check dates
+France,Franc,20c,1145,20 Centimes - Napoleon III,1867-1868,silver, Check dates
 France,Franc,20c,888,20 Centimes (Vichy French State),1941,, Check dates
 France,Franc,20c,706,"20 Centimes (Vichy French State Zinc ""20""",1941-1944,, Check dates
 France,Franc,20c,1148,20 Centimes (Vichy French State),1941-1944,, Check dates
 France,Franc,20c,151958,"20 Centimes (Vichy French State Zinc ""20""",1943-1944,, Check dates
 France,Franc,20c,675,20 Centimes,1945-1946,, Check dates
-France,Franc,25c,8196,¼ Franc - Napoleon I,1803,, Check dates
-France,Franc,25c,8198,¼ Franc - Napoleon I,1803-1805,, Check dates
-France,Franc,25c,8200,¼ Franc - Napoleon I,1806-1807,, Check dates
-France,Franc,25c,59460,¼ Franc - Napoléon I (African head),1807,, Check dates
-France,Franc,25c,8202,¼ Franc - Napoléon I (Laureate head),1807-1808,, Check dates
-France,Franc,25c,8203,¼ Franc - Napoléon I,1809,, Check dates
-France,Franc,25c,8204,¼ Franc - Louis XVIII,1817-1824,, Check dates
-France,Franc,25c,8205,¼ Franc - Charles X,1825-1830,, Check dates
-France,Franc,25c,8206,¼ Franc - Louis-Philippe,1831-1845,, Check dates
-France,Franc,25c,8207,25 Centimes - Louis-Philippe,1845-1848,, Check dates
+France,Franc,25c,8196,¼ Franc - Napoleon I,1803,silver, Check dates
+France,Franc,25c,8198,¼ Franc - Napoleon I,1803-1805,silver, Check dates
+France,Franc,25c,8200,¼ Franc - Napoleon I,1806-1807,silver, Check dates
+France,Franc,25c,59460,¼ Franc - Napoléon I (African head),1807,silver, Check dates
+France,Franc,25c,8202,¼ Franc - Napoléon I (Laureate head),1807-1808,silver, Check dates
+France,Franc,25c,8203,¼ Franc - Napoléon I,1809,silver, Check dates
+France,Franc,25c,8204,¼ Franc - Louis XVIII,1817-1824,silver, Check dates
+France,Franc,25c,8205,¼ Franc - Charles X,1825-1830,silver, Check dates
+France,Franc,25c,8206,¼ Franc - Louis-Philippe,1831-1845,silver, Check dates
+France,Franc,25c,8207,25 Centimes - Louis-Philippe,1845-1848,silver, Check dates
 France,Franc,25c,1160,25 Centimes,1903-1904,, Check dates
 France,Franc,25c,1161,25 Centimes,1904-1908,, Check dates
 France,Franc,25c,1162,25 Centimes (Dash under MES),1914-1917,, Check dates
 France,Franc,25c,710,25 Centimes (No Dash),1917-1937,, Check dates
 France,Franc,25c,711,25 Centimes,1938-1940,, Check dates
-France,Franc,50c,8252,½ Franc - Napoleon I,1802-1803,, Check dates
-France,Franc,50c,31659,½ Franc - Napoleon I,1803-1805,, Check dates
-France,Franc,50c,43300,½ Franc - Napoleon I,1806-1807,, Check dates
-France,Franc,50c,45217,½ Franc - Napoleon I,1807,, Check dates
-France,Franc,50c,5938,½ Franc - Napoleon I,1807-1808,, Check dates
-France,Franc,50c,2098,½ Franc - Napoleon I,1809-1814,, Check dates
-France,Franc,50c,2099,½ Franc - Louis XVIII,1816-1824,, Check dates
-France,Franc,50c,21957,½ Franc - Charles X,1825-1830,, Check dates
-France,Franc,50c,6932,½ Franc - Louis Philippe,1831-1845,, Check dates
-France,Franc,50c,2100,50 Centimes - Louis-Philippe,1845-1848,, Check dates
-France,Franc,50c,1164,50 Centimes,1849-1851,, Check dates
-France,Franc,50c,1165,50 Centimes - Louis-Napoléon Bonaparte,1852,, Check dates
-France,Franc,50c,156651,50 Centimes - Napoléon III (big head),1853,, Check dates
-France,Franc,50c,1166,50 Centimes - Napoleon III,1853-1863,, Check dates
-France,Franc,50c,1167,50 Centimes - Napoleon III,1864-1869,, Check dates
-France,Franc,50c,1168,50 Centimes,1871-1895,, Check dates
-France,Franc,50c,691,50 Centimes,1897-1920,, Check dates
+France,Franc,50c,8252,½ Franc - Napoleon I,1802-1803,silver, Check dates
+France,Franc,50c,31659,½ Franc - Napoleon I,1803-1805,silver, Check dates
+France,Franc,50c,43300,½ Franc - Napoleon I,1806-1807,silver, Check dates
+France,Franc,50c,45217,½ Franc - Napoleon I,1807,silver, Check dates
+France,Franc,50c,5938,½ Franc - Napoleon I,1807-1808,silver, Check dates
+France,Franc,50c,2098,½ Franc - Napoleon I,1809-1814,silver, Check dates
+France,Franc,50c,2099,½ Franc - Louis XVIII,1816-1824,silver, Check dates
+France,Franc,50c,21957,½ Franc - Charles X,1825-1830,silver, Check dates
+France,Franc,50c,6932,½ Franc - Louis Philippe,1831-1845,silver, Check dates
+France,Franc,50c,2100,50 Centimes - Louis-Philippe,1845-1848,silver, Check dates
+France,Franc,50c,1164,50 Centimes,1849-1851,silver, Check dates
+France,Franc,50c,1165,50 Centimes - Louis-Napoléon Bonaparte,1852,silver, Check dates
+France,Franc,50c,156651,50 Centimes - Napoléon III (big head),1853,silver, Check dates
+France,Franc,50c,1166,50 Centimes - Napoleon III,1853-1863,silver, Check dates
+France,Franc,50c,1167,50 Centimes - Napoleon III,1864-1869,silver, Check dates
+France,Franc,50c,1168,50 Centimes,1871-1895,silver, Check dates
+France,Franc,50c,691,50 Centimes,1897-1920,silver, Check dates
 France,Franc,50c,889,50 Centimes (Chambers of Commerce),1921-1929,, Check dates
 France,Franc,50c,890,50 Centimes,1931-1947,, Check dates
 France,Franc,50c,18127,50 Centimes (heavy type),1941,, Check dates
 France,Franc,50c,891,50 Centimes (light type),1941-1947,, Check dates
 France,Franc,50c,18131,50 Centimes (Vichy French State; heavy type),1942-1943,, Check dates
 France,Franc,50c,300,50 Centimes (Vichy French State; light type),1942-1944,, Check dates
-France,Franc,1f,8243,1 Franc - Napoleon I,1802-1803,, Check dates
-France,Franc,1f,8244,1 Franc - Napoleon I,1803-1805,, Check dates
-France,Franc,1f,8245,1 Franc - Napoleon I,1806-1807,, Check dates
-France,Franc,1f,8246,1 Franc - Napoleon I,1807,, Check dates
-France,Franc,1f,6717,1 Franc - Napoleon I,1807-1808,, Check dates
-France,Franc,1f,21923,1 Franc - Napoleon I,1809-1814,, Check dates
-France,Franc,1f,2092,1 Franc - Louis XVIII,1816-1824,, Check dates
-France,Franc,1f,19804,1 Franc - Charles X (Five Leaves on the Reverse),1825-1830,, Check dates
-France,Franc,1f,157584,1 Franc - Charles X (Four Leaves on the Reverse),1827-1830,, Check dates
-France,Franc,1f,157558,1 Franc - Charles X (ridged edge five leaves),1830,, Check dates
-France,Franc,1f,196023,1 Franc - Charles X (Four Leaves on the Reverse - Reeded Edge),1830,, Check dates
-France,Franc,1f,2091,1 Franc - Louis-Philippe,1831,, Check dates
-France,Franc,1f,2090,1 Franc - Louis-Philippe,1832-1848,, Check dates
-France,Franc,1f,1169,1 Franc,1849-1851,, Check dates
-France,Franc,1f,1170,1 Franc - Louis-Napoléon Bonaparte,1852,, Check dates
-France,Franc,1f,157445,1 Franc - Napoléon III (large head),1853,, Check dates
-France,Franc,1f,1171,1 Franc - Napoleon III,1853-1863,, Check dates
-France,Franc,1f,1172,1 Franc - Napoleon III,1866-1870,, Check dates
-France,Franc,1f,1173,1 Franc,1871-1895,, Check dates
-France,Franc,1f,682,1 Franc,1898-1920,, Check dates
+France,Franc,1f,8243,1 Franc - Napoleon I,1802-1803,silver, Check dates
+France,Franc,1f,8244,1 Franc - Napoleon I,1803-1805,silver, Check dates
+France,Franc,1f,8245,1 Franc - Napoleon I,1806-1807,silver, Check dates
+France,Franc,1f,8246,1 Franc - Napoleon I,1807,silver, Check dates
+France,Franc,1f,6717,1 Franc - Napoleon I,1807-1808,silver, Check dates
+France,Franc,1f,21923,1 Franc - Napoleon I,1809-1814,silver, Check dates
+France,Franc,1f,2092,1 Franc - Louis XVIII,1816-1824,silver, Check dates
+France,Franc,1f,19804,1 Franc - Charles X (Five Leaves on the Reverse),1825-1830,silver, Check dates
+France,Franc,1f,157584,1 Franc - Charles X (Four Leaves on the Reverse),1827-1830,silver, Check dates
+France,Franc,1f,157558,1 Franc - Charles X (ridged edge five leaves),1830,silver, Check dates
+France,Franc,1f,196023,1 Franc - Charles X (Four Leaves on the Reverse - Reeded Edge),1830,silver, Check dates
+France,Franc,1f,2091,1 Franc - Louis-Philippe,1831,silver, Check dates
+France,Franc,1f,2090,1 Franc - Louis-Philippe,1832-1848,silver, Check dates
+France,Franc,1f,1169,1 Franc,1849-1851,silver, Check dates
+France,Franc,1f,1170,1 Franc - Louis-Napoléon Bonaparte,1852,silver, Check dates
+France,Franc,1f,157445,1 Franc - Napoléon III (large head),1853,silver, Check dates
+France,Franc,1f,1171,1 Franc - Napoleon III,1853-1863,silver, Check dates
+France,Franc,1f,1172,1 Franc - Napoleon III,1866-1870,silver, Check dates
+France,Franc,1f,1173,1 Franc,1871-1895,silver, Check dates
+France,Franc,1f,682,1 Franc,1898-1920,silver, Check dates
 France,Franc,1f,705,1 Franc (Chambers of Commerce),1920-1927,, Check dates
 France,Franc,1f,707,1 Franc,1931-1941,, Check dates
 France,Franc,1f,18129,1 Franc (aluminium heavy type),1941,, Check dates
@@ -436,134 +436,134 @@ France,Franc,1f,18132,1 Franc (Vichy French State - heavy type),1942-1943,, Chec
 France,Franc,1f,298,1 Franc (Vichy French State - light type),1942-1944,, Check dates
 France,Franc,1f,36749,1 Franc - Graziani - Zinc,1943,, Check dates
 France,Franc,1f,36748,1 Franc - Graziani - Aluminium,1943,, Check dates
-France,Franc,2f,45218,2 Francs - Napoleon I,1803,, Check dates
-France,Franc,2f,35221,2 Francs - Napoleon I,1803-1805,, Check dates
-France,Franc,2f,46566,2 Francs - Napoleon I,1806-1807,, Check dates
-France,Franc,2f,8250,2 Francs - Napoleon I,1807,, Check dates
-France,Franc,2f,37234,2 Francs - Napoleon I,1807-1808,, Check dates
-France,Franc,2f,20851,2 Francs - Napoleon I,1809-1814,, Check dates
-France,Franc,2f,45144,2 Francs - Napoléon I,1815,, Check dates
-France,Franc,2f,14693,2 Francs - Louis XVIII,1816-1824,, Check dates
-France,Franc,2f,18613,2 Francs - Charles X,1825-1830,, Check dates
-France,Franc,2f,1228,2 Francs - Louis-Philippe,1831-1848,, Check dates
-France,Franc,2f,1174,2 Francs,1849-1851,, Check dates
-France,Franc,2f,1175,2 Francs - Napoleon III,1853-1859,, Check dates
-France,Franc,2f,1176,2 Francs - Napoleon III,1866-1870,, Check dates
-France,Franc,2f,1177,2 Francs (Reverse without legend),1870-1871,, Check dates
-France,Franc,2f,1178,2 Francs,1870-1895,, Check dates
-France,Franc,2f,680,2 Francs,1898-1920,, Check dates
+France,Franc,2f,45218,2 Francs - Napoleon I,1803,silver, Check dates
+France,Franc,2f,35221,2 Francs - Napoleon I,1803-1805,silver, Check dates
+France,Franc,2f,46566,2 Francs - Napoleon I,1806-1807,silver, Check dates
+France,Franc,2f,8250,2 Francs - Napoleon I,1807,silver, Check dates
+France,Franc,2f,37234,2 Francs - Napoleon I,1807-1808,silver, Check dates
+France,Franc,2f,20851,2 Francs - Napoleon I,1809-1814,silver, Check dates
+France,Franc,2f,45144,2 Francs - Napoléon I,1815,silver, Check dates
+France,Franc,2f,14693,2 Francs - Louis XVIII,1816-1824,silver, Check dates
+France,Franc,2f,18613,2 Francs - Charles X,1825-1830,silver, Check dates
+France,Franc,2f,1228,2 Francs - Louis-Philippe,1831-1848,silver, Check dates
+France,Franc,2f,1174,2 Francs,1849-1851,silver, Check dates
+France,Franc,2f,1175,2 Francs - Napoleon III,1853-1859,silver, Check dates
+France,Franc,2f,1176,2 Francs - Napoleon III,1866-1870,silver, Check dates
+France,Franc,2f,1177,2 Francs (Reverse without legend),1870-1871,silver, Check dates
+France,Franc,2f,1178,2 Francs,1870-1895,silver, Check dates
+France,Franc,2f,680,2 Francs,1898-1920,silver, Check dates
 France,Franc,2f,699,2 Francs (Chambers of Commerce),1920-1927,, Check dates
 France,Franc,2f,709,2 Francs,1931-1941,, Check dates
 France,Franc,2f,677,2 Francs,1941-1959,, Check dates
 France,Franc,2f,299,2 Francs (Vichy French State),1943-1944,, Check dates
-France,Franc,5f,62772,5 Francs Union et Force UNION tight with acorns (Rim by collar),1795-1796,, Check dates
-France,Franc,5f,156959,5 Francs Union et Force UNION untight with inner acorns and outer acorn,1795-1800,, Check dates
-France,Franc,5f,2102,5 Francs Union et force UNION tight with inner acorns and outer acorn,1795-1802,, Check dates
-France,Franc,5f,156961,5 Francs Union et Force UNION tight with outer acorn only,1796-1799,, Check dates
-France,Franc,5f,156962,5 Francs Union et Force UNION untight with outer acorn only,1796-1799,, Check dates
-France,Franc,5f,156965,5 Francs Union et Force UNION tight with inner acorns and outer acorn,1797,, Check dates
-France,Franc,5f,156966,5 Francs Union et Force UNION tight with inner acorn above,1797-1798,, Check dates
-France,Franc,5f,156956,5 Francs Union et Force UNION tight with inner acorn above and outer acorn,1797-1799,, Check dates
-France,Franc,5f,156960,5 Francs Union et Force UNION untight with inner acorn below and outer acorn,1797-1799,, Check dates
-France,Franc,5f,156958,5 Francs Union et Force UNION tight with inner acorn below and outer acorn,1797-1801,, Check dates
-France,Franc,5f,156963,5 Francs Union et Force UNION tight with outer acorn only,1798,, Check dates
-France,Franc,5f,156964,5 Francs Union et Force UNION untight with outer acorn only,1798,, Check dates
-France,Franc,5f,156967,5 Francs Union et Force UNION tight with inner acorns only,1801-1802,, Check dates
-France,Franc,5f,21917,5 Francs - Bonaparte (Premier Consul),1802-1803,, Check dates
-France,Franc,5f,8209,5 Francs - Napoleon I (nude head transitional type),1803,, Check dates
-France,Franc,5f,1224,5 Francs - Napoleon I,1803-1805,, Check dates
-France,Franc,5f,18347,5 Francs - Napoleon I (Gregorian Calendar),1806-1807,, Check dates
-France,Franc,5f,76790,5 Francs - Napoleon I (nude head transitional type),1807,, Check dates
-France,Franc,5f,8212,5 Francs - Napoleon I (French Republic),1807-1808,, Check dates
-France,Franc,5f,2108,5 Francs - Napoleon I (French Empire),1809-1814,, Check dates
-France,Franc,5f,2110,5 Francs - Louis XVIII (dressed bust),1814-1815,, Check dates
-France,Franc,5f,19077,5 Francs - Napoleon I (Hundred Days),1815,, Check dates
-France,Franc,5f,8214,5 Francs - Louis XVIII (bare bust),1816-1824,, Check dates
-France,Franc,5f,8216,5 Francs - Charles X (1st type),1824-1826,, Check dates
-France,Franc,5f,2111,5 Francs - Charles X (2nd type),1827-1830,, Check dates
-France,Franc,5f,21958,5 Francs - Charles X (2nd type relief edge),1830,, Check dates
-France,Franc,5f,6006,5 Francs - Louis-Philippe I (without I engraved edge),1830,, Check dates
-France,Franc,5f,169715,5 Francs - Louis-Philippe I (type Galle),1830,, Check dates
-France,Franc,5f,21959,5 Francs - Louis-Philippe (without I - relief edge),1830,, Check dates
-France,Franc,5f,6003,5 Francs - Louis-Philippe I (with I - engraved edge),1830-1831,, Check dates
-France,Franc,5f,19082,5 Francs - Louis-Philippe (with I - relief edge),1830-1831,, Check dates
-France,Franc,5f,196438,"5 Francs (type Tiolier with ""I"" Hybrid hollow edge)",1831,, Check dates
-France,Franc,5f,18352,5 Francs - Louis-Philippe,1831,, Check dates
-France,Franc,5f,10198,5 Francs - Louis-Philippe (relief),1831,, Check dates
-France,Franc,5f,159426,5 Francs - Louis-philippe I (IIè type Domard Hybride relief edge),1831,, Check dates
-France,Franc,5f,159428,5 Francs (1st type Domard Hybride edge relief),1832,, Check dates
-France,Franc,5f,3653,5 Francs - Louis-Philippe I,1832-1843,, Check dates
-France,Franc,5f,196469,5 Francs - Louis Philippe I (Domard type 3rd retouch relief edge),1844-1848,, Check dates
-France,Franc,5f,1180,5 Francs (Hercule 2nd republic),1848-1849,, Check dates
-France,Franc,5f,1181,5 Francs (Ceres 2nd republic),1849-1851,, Check dates
-France,Franc,5f,1182,5 Francs - Louis-Napoléon Bonaparte,1852,, Check dates
-France,Franc,5f,1183,5 Francs - Napoleon III,1853-1859,, Check dates
-France,Franc,5f,8005,5 Francs - Napoleon III (large head),1854-1855,, Check dates
-France,Franc,5f,7167,5 Francs - Napoleon III (small head),1855-1860,, Check dates
-France,Franc,5f,1184,5 Francs - Napoleon III,1861-1870,, Check dates
-France,Franc,5f,5308,5 Francs - Napoleon III,1862-1869,, Check dates
-France,Franc,5f,1186,5 Francs - Ceres (With Motto),1870,, Check dates
-France,Franc,5f,1185,5 Francs - Ceres (Without Motto),1870-1871,, Check dates
-France,Franc,5f,1187,5 Francs (Hercule 3rd republic),1870-1889,, Check dates
+France,Franc,5f,62772,5 Francs Union et Force UNION tight with acorns (Rim by collar),1795-1796,silver, Check dates
+France,Franc,5f,156959,5 Francs Union et Force UNION untight with inner acorns and outer acorn,1795-1800,silver, Check dates
+France,Franc,5f,2102,5 Francs Union et force UNION tight with inner acorns and outer acorn,1795-1802,silver, Check dates
+France,Franc,5f,156961,5 Francs Union et Force UNION tight with outer acorn only,1796-1799,silver, Check dates
+France,Franc,5f,156962,5 Francs Union et Force UNION untight with outer acorn only,1796-1799,silver, Check dates
+France,Franc,5f,156965,5 Francs Union et Force UNION tight with inner acorns and outer acorn,1797,silver, Check dates
+France,Franc,5f,156966,5 Francs Union et Force UNION tight with inner acorn above,1797-1798,silver, Check dates
+France,Franc,5f,156956,5 Francs Union et Force UNION tight with inner acorn above and outer acorn,1797-1799,silver, Check dates
+France,Franc,5f,156960,5 Francs Union et Force UNION untight with inner acorn below and outer acorn,1797-1799,silver, Check dates
+France,Franc,5f,156958,5 Francs Union et Force UNION tight with inner acorn below and outer acorn,1797-1801,silver, Check dates
+France,Franc,5f,156963,5 Francs Union et Force UNION tight with outer acorn only,1798,silver, Check dates
+France,Franc,5f,156964,5 Francs Union et Force UNION untight with outer acorn only,1798,silver, Check dates
+France,Franc,5f,156967,5 Francs Union et Force UNION tight with inner acorns only,1801-1802,silver, Check dates
+France,Franc,5f,21917,5 Francs - Bonaparte (Premier Consul),1802-1803,silver, Check dates
+France,Franc,5f,8209,5 Francs - Napoleon I (nude head transitional type),1803,silver, Check dates
+France,Franc,5f,1224,5 Francs - Napoleon I,1803-1805,silver, Check dates
+France,Franc,5f,18347,5 Francs - Napoleon I (Gregorian Calendar),1806-1807,silver, Check dates
+France,Franc,5f,76790,5 Francs - Napoleon I (nude head transitional type),1807,silver, Check dates
+France,Franc,5f,8212,5 Francs - Napoleon I (French Republic),1807-1808,silver, Check dates
+France,Franc,5f,2108,5 Francs - Napoleon I (French Empire),1809-1814,silver, Check dates
+France,Franc,5f,2110,5 Francs - Louis XVIII (dressed bust),1814-1815,silver, Check dates
+France,Franc,5f,19077,5 Francs - Napoleon I (Hundred Days),1815,silver, Check dates
+France,Franc,5f,8214,5 Francs - Louis XVIII (bare bust),1816-1824,silver, Check dates
+France,Franc,5f,8216,5 Francs - Charles X (1st type),1824-1826,silver, Check dates
+France,Franc,5f,2111,5 Francs - Charles X (2nd type),1827-1830,silver, Check dates
+France,Franc,5f,21958,5 Francs - Charles X (2nd type relief edge),1830,silver, Check dates
+France,Franc,5f,6006,5 Francs - Louis-Philippe I (without I engraved edge),1830,silver, Check dates
+France,Franc,5f,169715,5 Francs - Louis-Philippe I (type Galle),1830,silver, Check dates
+France,Franc,5f,21959,5 Francs - Louis-Philippe (without I - relief edge),1830,silver, Check dates
+France,Franc,5f,6003,5 Francs - Louis-Philippe I (with I - engraved edge),1830-1831,silver, Check dates
+France,Franc,5f,19082,5 Francs - Louis-Philippe (with I - relief edge),1830-1831,silver, Check dates
+France,Franc,5f,196438,"5 Francs (type Tiolier with ""I"" Hybrid hollow edge)",1831,silver, Check dates
+France,Franc,5f,18352,5 Francs - Louis-Philippe,1831,silver, Check dates
+France,Franc,5f,10198,5 Francs - Louis-Philippe (relief),1831,silver, Check dates
+France,Franc,5f,159426,5 Francs - Louis-philippe I (IIè type Domard Hybride relief edge),1831,silver, Check dates
+France,Franc,5f,159428,5 Francs (1st type Domard Hybride edge relief),1832,silver, Check dates
+France,Franc,5f,3653,5 Francs - Louis-Philippe I,1832-1843,silver, Check dates
+France,Franc,5f,196469,5 Francs - Louis Philippe I (Domard type 3rd retouch relief edge),1844-1848,silver, Check dates
+France,Franc,5f,1180,5 Francs (Hercule 2nd republic),1848-1849,silver, Check dates
+France,Franc,5f,1181,5 Francs (Ceres 2nd republic),1849-1851,silver, Check dates
+France,Franc,5f,1182,5 Francs - Louis-Napoléon Bonaparte,1852,silver, Check dates
+France,Franc,5f,1183,5 Francs - Napoleon III,1853-1859,silver, Check dates
+France,Franc,5f,8005,5 Francs - Napoleon III (large head),1854-1855,gold, Check dates
+France,Franc,5f,7167,5 Francs - Napoleon III (small head),1855-1860,gold, Check dates
+France,Franc,5f,1184,5 Francs - Napoleon III,1861-1870,silver, Check dates
+France,Franc,5f,5308,5 Francs - Napoleon III,1862-1869,gold, Check dates
+France,Franc,5f,1186,5 Francs - Ceres (With Motto),1870,silver, Check dates
+France,Franc,5f,1185,5 Francs - Ceres (Without Motto),1870-1871,silver, Check dates
+France,Franc,5f,1187,5 Francs (Hercule 3rd republic),1870-1889,silver, Check dates
 France,Franc,5f,1188,5 Francs - Third Républic (Bazor),1933,, Check dates
 France,Franc,5f,892,5 Francs,1933-1939,, Check dates
 France,Franc,5f,1189,5 Francs,1939-1947,, Check dates
 France,Franc,5f,1191,5 Francs (Pétain),1941,, Check dates
 France,Franc,5f,1190,5 Francs,1945-1952,, Check dates
-France,Franc,10f,23246,10 Francs,1850-1851,, Check dates
-France,Franc,10f,3389,10 Francs - Napoleon III,1854-1855,, Check dates
-France,Franc,10f,356585,10 Francs - Napoléon III (bare head),1855-1860,, Check dates
-France,Franc,10f,6929,10 Francs - Napoleon III,1861-1868,, Check dates
-France,Franc,10f,8004,10 Francs,1878-1899,, Check dates
-France,Franc,10f,6007,10 Francs,1899-1914,, Check dates
-France,Franc,10f,687,10 Francs,1929-1939,, Check dates
+France,Franc,10f,23246,10 Francs,1850-1851,gold, Check dates
+France,Franc,10f,3389,10 Francs - Napoleon III,1854-1855,gold, Check dates
+France,Franc,10f,356585,10 Francs - Napoléon III (bare head),1855-1860,gold, Check dates
+France,Franc,10f,6929,10 Francs - Napoleon III,1861-1868,gold, Check dates
+France,Franc,10f,8004,10 Francs,1878-1899,gold, Check dates
+France,Franc,10f,6007,10 Francs,1899-1914,gold, Check dates
+France,Franc,10f,687,10 Francs,1929-1939,silver, Check dates
 France,Franc,10f,893,10 Francs (Large Head),1945-1947,, Check dates
 France,Franc,10f,685,10 Francs (Small Head),1947-1949,, Check dates
 France,Franc,10f,894,10 Francs,1950-1958,, Check dates
-France,Franc,20f,24096,20 Francs - Napoleon I,1802-1803,, Check dates
-France,Franc,20f,8251,20 Francs - Napoleon I,1802-1803,, Check dates
-France,Franc,20f,28097,20 Francs - Napoleon I,1804-1805,, Check dates
-France,Franc,20f,25114,20 Francs - Napoleon I (Nude Head; Gregorian Calendar),1806,, Check dates
-France,Franc,20f,25113,20 Francs - Napoleon I,1807,, Check dates
-France,Franc,20f,25123,20 Francs - Napoleon I,1807-1808,, Check dates
-France,Franc,20f,8249,20 Francs - Napoleon I,1809-1814,, Check dates
-France,Franc,20f,3316,20 Francs - Louis XVIII (dressed bust),1814-1815,, Check dates
-France,Franc,20f,25234,20 Francs - Napoleon I,1815,, Check dates
-France,Franc,20f,28648,20 Francs - Louis XVIII (dressed bust; London),1815,, Check dates
-France,Franc,20f,7366,20 Francs - Louis XVIII (nude bust),1816-1824,, Check dates
-France,Franc,20f,7999,20 Francs - Charles X,1824-1830,, Check dates
-France,Franc,20f,147095,20 Francs - Louis-Philippe (Tiolier edge incused),1830-1831,, Check dates
-France,Franc,20f,8000,20 Francs - Louis-Philippe (Tiolier edge raised),1830-1831,, Check dates
-France,Franc,20f,8001,20 Francs - Louis-Philippe I,1832-1848,, Check dates
-France,Franc,20f,8002,20 Francs,1848-1849,, Check dates
-France,Franc,20f,8003,20 Francs,1849-1851,, Check dates
-France,Franc,20f,11336,20 Francs - Louis-Napoléon Bonaparte,1852,, Check dates
-France,Franc,20f,3390,20 Francs - Napoleon III,1853-1860,, Check dates
-France,Franc,20f,6718,20 Francs - Napoleon III,1861-1870,, Check dates
-France,Franc,20f,3654,20 Francs,1871-1898,, Check dates
-France,Franc,20f,7022,20 Francs,1898-1906,, Check dates
-France,Franc,20f,2230,20 Francs,1907-1914,, Check dates
-France,Franc,20f,684,20 Francs,1929-1939,, Check dates
+France,Franc,20f,24096,20 Francs - Napoleon I,1802-1803,gold, Check dates
+France,Franc,20f,8251,20 Francs - Napoleon I,1802-1803,gold, Check dates
+France,Franc,20f,28097,20 Francs - Napoleon I,1804-1805,gold, Check dates
+France,Franc,20f,25114,20 Francs - Napoleon I (Nude Head; Gregorian Calendar),1806,gold, Check dates
+France,Franc,20f,25113,20 Francs - Napoleon I,1807,gold, Check dates
+France,Franc,20f,25123,20 Francs - Napoleon I,1807-1808,gold, Check dates
+France,Franc,20f,8249,20 Francs - Napoleon I,1809-1814,gold, Check dates
+France,Franc,20f,3316,20 Francs - Louis XVIII (dressed bust),1814-1815,gold, Check dates
+France,Franc,20f,25234,20 Francs - Napoleon I,1815,gold, Check dates
+France,Franc,20f,28648,20 Francs - Louis XVIII (dressed bust; London),1815,gold, Check dates
+France,Franc,20f,7366,20 Francs - Louis XVIII (nude bust),1816-1824,gold, Check dates
+France,Franc,20f,7999,20 Francs - Charles X,1824-1830,gold, Check dates
+France,Franc,20f,147095,20 Francs - Louis-Philippe (Tiolier edge incused),1830-1831,gold, Check dates
+France,Franc,20f,8000,20 Francs - Louis-Philippe (Tiolier edge raised),1830-1831,gold, Check dates
+France,Franc,20f,8001,20 Francs - Louis-Philippe I,1832-1848,gold, Check dates
+France,Franc,20f,8002,20 Francs,1848-1849,gold, Check dates
+France,Franc,20f,8003,20 Francs,1849-1851,gold, Check dates
+France,Franc,20f,11336,20 Francs - Louis-Napoléon Bonaparte,1852,gold, Check dates
+France,Franc,20f,3390,20 Francs - Napoleon III,1853-1860,gold, Check dates
+France,Franc,20f,6718,20 Francs - Napoleon III,1861-1870,gold, Check dates
+France,Franc,20f,3654,20 Francs,1871-1898,gold, Check dates
+France,Franc,20f,7022,20 Francs,1898-1906,gold, Check dates
+France,Franc,20f,2230,20 Francs,1907-1914,gold, Check dates
+France,Franc,20f,684,20 Francs,1929-1939,silver, Check dates
 France,Franc,20f,7917,"20 Francs (signature ""GEORGES GUIRAUD"")",1950,, Check dates
 France,Franc,20f,686,"20 Francs (signature ""G GUIRAUD"")",1950-1954,, Check dates
-France,Franc,40f,8253,40 Francs - Napoleon I,1802-1803,, Check dates
-France,Franc,40f,18609,40 Francs - Napoleon I,1804-1805,, Check dates
-France,Franc,40f,14695,40 Francs - Napoleon I,1806,, Check dates
-France,Franc,40f,18446,40 Francs - Napoleon I,1807,, Check dates
-France,Franc,40f,8247,40 Francs - Napoleon I,1807-1808,, Check dates
-France,Franc,40f,8248,40 Francs - Napoléon I,1809-1813,, Check dates
-France,Franc,40f,18610,40 Francs - Louis XVIII,1816-1824,, Check dates
-France,Franc,40f,18612,40 Francs - Charles X,1824-1830,, Check dates
-France,Franc,40f,17713,40 Francs - Louis-Philippe I,1831-1839,, Check dates
-France,Franc,50f,10256,50 Francs - Napoleon III,1855-1860,, Check dates
-France,Franc,50f,11338,50 Francs - Napoleon III,1862-1868,, Check dates
-France,Franc,50f,11340,50 Francs,1878-1904,, Check dates
+France,Franc,40f,8253,40 Francs - Napoleon I,1802-1803,gold, Check dates
+France,Franc,40f,18609,40 Francs - Napoleon I,1804-1805,gold, Check dates
+France,Franc,40f,14695,40 Francs - Napoleon I,1806,gold, Check dates
+France,Franc,40f,18446,40 Francs - Napoleon I,1807,gold, Check dates
+France,Franc,40f,8247,40 Francs - Napoleon I,1807-1808,gold, Check dates
+France,Franc,40f,8248,40 Francs - Napoléon I,1809-1813,gold, Check dates
+France,Franc,40f,18610,40 Francs - Louis XVIII,1816-1824,gold, Check dates
+France,Franc,40f,18612,40 Francs - Charles X,1824-1830,gold, Check dates
+France,Franc,40f,17713,40 Francs - Louis-Philippe I,1831-1839,gold, Check dates
+France,Franc,50f,10256,50 Francs - Napoleon III,1855-1860,gold, Check dates
+France,Franc,50f,11338,50 Francs - Napoleon III,1862-1868,gold, Check dates
+France,Franc,50f,11340,50 Francs,1878-1904,gold, Check dates
 France,Franc,50f,712,50 Francs,1950-1958,, Check dates
-France,Franc,100f,11337,100 Francs - Napoléon III,1855-1859,, Check dates
-France,Franc,100f,11339,100 Francs - Napoleon III,1862-1870,, Check dates
-France,Franc,100f,8039,100 Francs,1878-1906,, Check dates
-France,Franc,100f,18182,100 Francs,1907-1914,, Check dates
-France,Franc,100f,8038,100 Francs,1929-1936,, Check dates
+France,Franc,100f,11337,100 Francs - Napoléon III,1855-1859,gold, Check dates
+France,Franc,100f,11339,100 Francs - Napoleon III,1862-1870,gold, Check dates
+France,Franc,100f,8039,100 Francs,1878-1906,gold, Check dates
+France,Franc,100f,18182,100 Francs,1907-1914,gold, Check dates
+France,Franc,100f,8038,100 Francs,1929-1936,gold, Check dates
 France,Franc,100f,688,100 Francs,1954-1959,, Check dates
 France,New franc,1c,1,1 Centime,1962-2001,, Check dates
 France,New franc,5c,689,5 Centimes (5th republic),1961-1964,, Check dates
@@ -583,13 +583,13 @@ France,New franc,2f,17,2 Francs (Jean Moulin),1993,, Check dates
 France,New franc,2f,18,2 Francs (Louis Pasteur),1995,, Check dates
 France,New franc,2f,19,2 Francs (Georges Guynemer),1997,, Check dates
 France,New franc,2f,20,2 Francs (Declaration of Human Rights),1998,, Check dates
-France,New franc,5f,679,5 Francs,1960-1969,, Check dates
+France,New franc,5f,679,5 Francs,1960-1969,silver, Check dates
 France,New franc,5f,8,"5 Francs (signature ""O. Roty"")",1970-2001,, Check dates
 France,New franc,5f,21,5 Francs (Eiffel Tower),1989,, Check dates
 France,New franc,5f,22,5 Francs (Mendès France),1992,, Check dates
 France,New franc,5f,23,5 Francs (Voltaire),1994,, Check dates
 France,New franc,5f,24,5 Francs (Hercule de Dupré),1996,, Check dates
-France,New franc,10f,674,10 Francs,1965-1973,, Check dates
+France,New franc,10f,674,10 Francs,1965-1973,silver, Check dates
 France,New franc,10f,683,10 Francs,1974-1987,, Check dates
 France,New franc,10f,1192,10 Francs (Leon Gambetta),1982,, Check dates
 France,New franc,10f,696,10 Francs (Space Conquest),1983,, Check dates
@@ -604,23 +604,23 @@ France,New franc,10f,9,10 Francs (Génie de la Liberté),1988-2001,, Check dates
 France,New franc,20f,10,20 Francs,1992-2001,, Check dates
 France,New franc,20f,25,20 Francs (Mediterranean Games),1993,, Check dates
 France,New franc,20f,26,20 Francs (Pierre de Coubertin and International Olympic Committee),1994,, Check dates
-France,New franc,50f,450537,50 francs Hercule (Hybride),1974,, Check dates
-France,New franc,50f,681,"50 Francs ""Hercules""",1974-1980,, Check dates
-France,New franc,100f,11,100 Francs,1982-2001,, Check dates
-France,New franc,100f,27,100 Francs (Marie Curie),1984,, Check dates
-France,New franc,100f,28,100 Francs (Germinal),1985,, Check dates
-France,New franc,100f,29,100 Francs (Statue of Liberty),1986,, Check dates
-France,New franc,100f,30,100 Francs (La Fayette),1987,, Check dates
-France,New franc,100f,31,100 Francs (Fraternity),1988,, Check dates
-France,New franc,100f,32,100 Francs (Human Rights),1989,, Check dates
-France,New franc,100f,33,100 Francs (Charlemagne),1990,, Check dates
-France,New franc,100f,34,100 Francs (Rene Descartes),1991,, Check dates
-France,New franc,100f,35,100 Francs (Jean Monnet),1992,, Check dates
-France,New franc,100f,36,100 Francs (Liberté de Delacroix),1993,, Check dates
-France,New franc,100f,37,100 Francs (Liberation),1994,, Check dates
-France,New franc,100f,38,100 Francs (Peace),1995,, Check dates
-France,New franc,100f,39,100 Francs (Clovis),1996,, Check dates
-France,New franc,100f,40,100 Francs (André Malraux),1997,, Check dates
+France,New franc,50f,450537,50 francs Hercule (Hybride),1974,silver, Check dates
+France,New franc,50f,681,"50 Francs ""Hercules""",1974-1980,silver, Check dates
+France,New franc,100f,11,100 Francs,1982-2001,silver, Check dates
+France,New franc,100f,27,100 Francs (Marie Curie),1984,silver, Check dates
+France,New franc,100f,28,100 Francs (Germinal),1985,silver, Check dates
+France,New franc,100f,29,100 Francs (Statue of Liberty),1986,silver, Check dates
+France,New franc,100f,30,100 Francs (La Fayette),1987,silver, Check dates
+France,New franc,100f,31,100 Francs (Fraternity),1988,silver, Check dates
+France,New franc,100f,32,100 Francs (Human Rights),1989,silver, Check dates
+France,New franc,100f,33,100 Francs (Charlemagne),1990,silver, Check dates
+France,New franc,100f,34,100 Francs (Rene Descartes),1991,silver, Check dates
+France,New franc,100f,35,100 Francs (Jean Monnet),1992,silver, Check dates
+France,New franc,100f,36,100 Francs (Liberté de Delacroix),1993,silver, Check dates
+France,New franc,100f,37,100 Francs (Liberation),1994,silver, Check dates
+France,New franc,100f,38,100 Francs (Peace),1995,silver, Check dates
+France,New franc,100f,39,100 Francs (Clovis),1996,silver, Check dates
+France,New franc,100f,40,100 Francs (André Malraux),1997,silver, Check dates
 Netherlands,Gulden,0.5c,21544,½ Cent - Willem I,1818-1837,, Check dates
 Netherlands,Gulden,0.5c,37972,½ Cent - Willem II,1841-1847,, Check dates
 Netherlands,Gulden,0.5c,16120,½ Cent - Willem III,1850-1877,, Check dates
@@ -641,92 +641,92 @@ Netherlands,Gulden,2.5c,4414,2½ Cents,1877-1898,, Check dates
 Netherlands,Gulden,2.5c,3369,2½ Cents,1903-1906,, Check dates
 Netherlands,Gulden,2.5c,9775,2½ Cents (Type III),1912-1941,, Check dates
 Netherlands,Gulden,2.5c,6542,2½ Cents - German Occupation,1941-1942,, Check dates
-Netherlands,Gulden,5c,24444,5 Cents - Willem I,1818-1828,, Check dates
-Netherlands,Gulden,5c,124260,5 Cents - Willem II,1848,, Check dates
-Netherlands,Gulden,5c,6543,5 Cents - Willem III,1850-1887,, Check dates
+Netherlands,Gulden,5c,24444,5 Cents - Willem I,1818-1828,silver, Check dates
+Netherlands,Gulden,5c,124260,5 Cents - Willem II,1848,silver, Check dates
+Netherlands,Gulden,5c,6543,5 Cents - Willem III,1850-1887,silver, Check dates
 Netherlands,Gulden,5c,4146,5 Cents,1907-1909,, Check dates
 Netherlands,Gulden,5c,3370,5 Cents,1913-1940,, Check dates
 Netherlands,Gulden,5c,1150,5 Cents - German Occupation,1941-1943,, Check dates
 Netherlands,Gulden,5c,1901,5 Cents - Wilhelmina,1948,, Check dates
 Netherlands,Gulden,5c,663,5 Cents - Juliana,1950-1980,, Check dates
 Netherlands,Gulden,5c,732,5 Cents - Beatrix,1982-2001,, Check dates
-Netherlands,Gulden,10c,22250,10 Cents - Willem I,1818-1828,, Check dates
-Netherlands,Gulden,10c,16121,10 Cents - Willem II,1848-1849,, Check dates
-Netherlands,Gulden,10c,11045,10 Cents - Willem III,1849-1890,, Check dates
-Netherlands,Gulden,10c,7056,10 Cents - Wilhelmina,1892-1897,, Check dates
-Netherlands,Gulden,10c,16112,10 Cents - Wilhelmina,1898-1901,, Check dates
-Netherlands,Gulden,10c,15638,10 Cents - Wilhelmina,1903,, Check dates
-Netherlands,Gulden,10c,12306,10 Cents - Wilhelmina,1904-1906,, Check dates
-Netherlands,Gulden,10c,5264,10 Cents - Wilhelmina,1910-1925,, Check dates
-Netherlands,Gulden,10c,2838,10 Cents - Wilhelmina,1926-1945,, Check dates
+Netherlands,Gulden,10c,22250,10 Cents - Willem I,1818-1828,silver, Check dates
+Netherlands,Gulden,10c,16121,10 Cents - Willem II,1848-1849,silver, Check dates
+Netherlands,Gulden,10c,11045,10 Cents - Willem III,1849-1890,silver, Check dates
+Netherlands,Gulden,10c,7056,10 Cents - Wilhelmina,1892-1897,silver, Check dates
+Netherlands,Gulden,10c,16112,10 Cents - Wilhelmina,1898-1901,silver, Check dates
+Netherlands,Gulden,10c,15638,10 Cents - Wilhelmina,1903,silver, Check dates
+Netherlands,Gulden,10c,12306,10 Cents - Wilhelmina,1904-1906,silver, Check dates
+Netherlands,Gulden,10c,5264,10 Cents - Wilhelmina,1910-1925,silver, Check dates
+Netherlands,Gulden,10c,2838,10 Cents - Wilhelmina,1926-1945,silver, Check dates
 Netherlands,Gulden,10c,2549,10 Cents - German Occupation,1941-1943,, Check dates
 Netherlands,Gulden,10c,3115,10 Cents - Wilhelmina,1948,, Check dates
 Netherlands,Gulden,10c,734,10 Cents - Juliana,1950-1980,, Check dates
 Netherlands,Gulden,10c,735,10 Cents - Beatrix,1982-2001,, Check dates
-Netherlands,Gulden,25c,29611,25 Cents - Willem I,1817-1830,, Check dates
-Netherlands,Gulden,25c,16122,25 Cents - Willem II,1848-1849,, Check dates
-Netherlands,Gulden,25c,21539,25 Cents - Willem III,1849-1890,, Check dates
-Netherlands,Gulden,25c,7324,25 Cents - Wilhelmina,1891-1897,, Check dates
-Netherlands,Gulden,25c,9183,25 Cents - Wilhelmina,1898-1906,, Check dates
-Netherlands,Gulden,25c,6547,25 Cents - Wilhelmina,1910-1925,, Check dates
-Netherlands,Gulden,25c,2837,25 Cents - Wilhelmina,1926-1945,, Check dates
+Netherlands,Gulden,25c,29611,25 Cents - Willem I,1817-1830,silver, Check dates
+Netherlands,Gulden,25c,16122,25 Cents - Willem II,1848-1849,silver, Check dates
+Netherlands,Gulden,25c,21539,25 Cents - Willem III,1849-1890,silver, Check dates
+Netherlands,Gulden,25c,7324,25 Cents - Wilhelmina,1891-1897,silver, Check dates
+Netherlands,Gulden,25c,9183,25 Cents - Wilhelmina,1898-1906,silver, Check dates
+Netherlands,Gulden,25c,6547,25 Cents - Wilhelmina,1910-1925,silver, Check dates
+Netherlands,Gulden,25c,2837,25 Cents - Wilhelmina,1926-1945,silver, Check dates
 Netherlands,Gulden,25c,2550,25 Cents - German Occupation,1941-1943,, Check dates
 Netherlands,Gulden,25c,1367,25 Cents - Wilhelmina,1948,, Check dates
 Netherlands,Gulden,25c,656,25 Cents - Juliana,1950-1980,, Check dates
 Netherlands,Gulden,25c,731,25 Cents - Beatrix,1982-2001,, Check dates
-Netherlands,Gulden,50c,24445,½ Gulden - Willem I,1818-1830,, Check dates
-Netherlands,Gulden,50c,6548,½ Gulden - Willem II,1846-1848,, Check dates
-Netherlands,Gulden,50c,16114,½ Gulden - Willem III,1850-1868,, Check dates
-Netherlands,Gulden,50c,16123,½ Gulden - Wilhelmina,1898-1909,, Check dates
-Netherlands,Gulden,50c,16124,½ Gulden - Wilhelmina,1910-1919,, Check dates
-Netherlands,Gulden,50c,6549,½ Gulden - Wilhelmina,1921-1930,, Check dates
-Netherlands,Gulden,1g,24446,1 Gulden - Willem I,1818-1837,, Check dates
-Netherlands,Gulden,1g,43774,1 Gulden - Willem I,1840,, Check dates
-Netherlands,Gulden,1g,16188,1 Gulden - Willem II,1840-1849,, Check dates
-Netherlands,Gulden,1g,16130,1 Gulden - Willem III,1850-1867,, Check dates
-Netherlands,Gulden,1g,16129,1 Gulden - Wilhelmina,1892-1897,, Check dates
-Netherlands,Gulden,1g,16128,1 Gulden - Wilhelmina,1898-1909,, Check dates
-Netherlands,Gulden,1g,16127,1 Gulden - Wilhelmina,1910-1917,, Check dates
-Netherlands,Gulden,1g,6070,1 Gulden - Wilhelmina,1922-1945,, Check dates
-Netherlands,Gulden,1g,737,1 Gulden - Juliana,1954-1967,, Check dates
+Netherlands,Gulden,50c,24445,½ Gulden - Willem I,1818-1830,silver, Check dates
+Netherlands,Gulden,50c,6548,½ Gulden - Willem II,1846-1848,silver, Check dates
+Netherlands,Gulden,50c,16114,½ Gulden - Willem III,1850-1868,silver, Check dates
+Netherlands,Gulden,50c,16123,½ Gulden - Wilhelmina,1898-1909,silver, Check dates
+Netherlands,Gulden,50c,16124,½ Gulden - Wilhelmina,1910-1919,silver, Check dates
+Netherlands,Gulden,50c,6549,½ Gulden - Wilhelmina,1921-1930,silver, Check dates
+Netherlands,Gulden,1g,24446,1 Gulden - Willem I,1818-1837,silver, Check dates
+Netherlands,Gulden,1g,43774,1 Gulden - Willem I,1840,silver, Check dates
+Netherlands,Gulden,1g,16188,1 Gulden - Willem II,1840-1849,silver, Check dates
+Netherlands,Gulden,1g,16130,1 Gulden - Willem III,1850-1867,silver, Check dates
+Netherlands,Gulden,1g,16129,1 Gulden - Wilhelmina,1892-1897,silver, Check dates
+Netherlands,Gulden,1g,16128,1 Gulden - Wilhelmina,1898-1909,silver, Check dates
+Netherlands,Gulden,1g,16127,1 Gulden - Wilhelmina,1910-1917,silver, Check dates
+Netherlands,Gulden,1g,6070,1 Gulden - Wilhelmina,1922-1945,silver, Check dates
+Netherlands,Gulden,1g,737,1 Gulden - Juliana,1954-1967,silver, Check dates
 Netherlands,Gulden,1g,738,1 Gulden - Juliana,1967-1980,, Check dates
 Netherlands,Gulden,1g,5278,1 Gulden - Beatrix (Investiture of New Queen),1980,, Check dates
 Netherlands,Gulden,1g,1285,1 Gulden - Beatrix,1982-2001,, Check dates
 Netherlands,Gulden,1g,1284,1 Gulden - Beatrix (Last Gulden),2001,, Check dates
-Netherlands,Gulden,2.5g,43773,2½ Gulden - Willem I,1840,, Check dates
-Netherlands,Gulden,2.5g,16148,2½ Gulden - Willem II,1841-1849,, Check dates
-Netherlands,Gulden,2.5g,16143,2½ Gulden - Willem III,1849-1874,, Check dates
-Netherlands,Gulden,2.5g,6550,2½ Gulden - Wilhelmina,1898,, Check dates
-Netherlands,Gulden,2.5g,6551,2½ Gulden - Wilhelmina,1929-1940,, Check dates
-Netherlands,Gulden,2.5g,4130,2½ Gulden - Juliana,1959-1966,, Check dates
+Netherlands,Gulden,2.5g,43773,2½ Gulden - Willem I,1840,silver, Check dates
+Netherlands,Gulden,2.5g,16148,2½ Gulden - Willem II,1841-1849,silver, Check dates
+Netherlands,Gulden,2.5g,16143,2½ Gulden - Willem III,1849-1874,silver, Check dates
+Netherlands,Gulden,2.5g,6550,2½ Gulden - Wilhelmina,1898,silver, Check dates
+Netherlands,Gulden,2.5g,6551,2½ Gulden - Wilhelmina,1929-1940,silver, Check dates
+Netherlands,Gulden,2.5g,4130,2½ Gulden - Juliana,1959-1966,silver, Check dates
 Netherlands,Gulden,2.5g,736,2½ Gulden - Juliana,1969-1980,, Check dates
 Netherlands,Gulden,2.5g,1286,2½ Gulden - Juliana (Union of Utrecht),1979,, Check dates
 Netherlands,Gulden,2.5g,4249,2½ Gulden - Beatrix (Investiture of New Queen),1980,, Check dates
 Netherlands,Gulden,2.5g,2153,2½ Gulden - Beatrix,1982-2001,, Check dates
-Netherlands,Gulden,3g,6552,3 Gulden - Willem I,1817-1832,, Check dates
-Netherlands,Gulden,5g,38123,5 Gulden - Willem I,1826-1827,, Check dates
-Netherlands,Gulden,5g,43775,5 Gulden - Willem II,1843,, Check dates
-Netherlands,Gulden,5g,379491,5 Gulden - Willem II,1848,, Check dates
-Netherlands,Gulden,5g,24449,5 Gulden - Willem III,1850-1851,, Check dates
-Netherlands,Gulden,5g,11955,5 Gulden - Wilhelmina,1912,, Check dates
+Netherlands,Gulden,3g,6552,3 Gulden - Willem I,1817-1832,silver, Check dates
+Netherlands,Gulden,5g,38123,5 Gulden - Willem I,1826-1827,gold, Check dates
+Netherlands,Gulden,5g,43775,5 Gulden - Willem II,1843,gold, Check dates
+Netherlands,Gulden,5g,379491,5 Gulden - Willem II,1848,gold, Check dates
+Netherlands,Gulden,5g,24449,5 Gulden - Willem III,1850-1851,gold, Check dates
+Netherlands,Gulden,5g,11955,5 Gulden - Wilhelmina,1912,gold, Check dates
 Netherlands,Gulden,5g,1283,5 Gulden - Beatrix,1987-2001,, Check dates
 Netherlands,Gulden,5g,7957,5 Gulden - Beatrix (European Football Championship),2000,, Check dates
-Netherlands,Gulden,5.67g,24443,1 Ducat - Willem I (Trade Coinage),1817-1840,, Check dates
-Netherlands,Gulden,5.67g,69689,1 Ducat - Willem II (Trade Coinage),1841,, Check dates
-Netherlands,Gulden,5.67g,24448,1 Ducat - Willem III (Trade Coinage),1849-1885,, Check dates
-Netherlands,Gulden,5.67g,56204,1 Ducat (Trade Coinage),1960-1985,, Check dates
-Netherlands,Gulden,10g,24447,10 Gulden - Willem I,1818-1840,, Check dates
-Netherlands,Gulden,10g,95702,10 Gulden - Willem II,1842,, Check dates
-Netherlands,Gulden,10g,26721,10 Gulden - Willem III,1875,, Check dates
-Netherlands,Gulden,10g,8323,10 Gulden - Willem III,1876-1889,, Check dates
-Netherlands,Gulden,10g,37612,10 Gulden - Wilhelmina,1892-1897,, Check dates
-Netherlands,Gulden,10g,43776,10 Gulden - Wilhelmina,1898,, Check dates
-Netherlands,Gulden,10g,6553,10 Gulden - Wilhelmina,1911-1917,, Check dates
-Netherlands,Gulden,10g,24451,10 Gulden - Wilhelmina,1925-1933,, Check dates
-Netherlands,Gulden,10g,7946,10 Gulden - Juliana (Liberation),1970,, Check dates
-Netherlands,Gulden,10g,7947,10 Gulden - Juliana (Anniversary of Reign),1973,, Check dates
-Netherlands,Gulden,10g,7963,10 Gulden - Beatrix (Hugo de Groot),1995,, Check dates
-Netherlands,Gulden,10g,7964,10 Gulden - Beatrix (Jan Steen),1996,, Check dates
+Netherlands,Gulden,5.67g,24443,1 Ducat - Willem I (Trade Coinage),1817-1840,gold, Check dates
+Netherlands,Gulden,5.67g,69689,1 Ducat - Willem II (Trade Coinage),1841,gold, Check dates
+Netherlands,Gulden,5.67g,24448,1 Ducat - Willem III (Trade Coinage),1849-1885,gold, Check dates
+Netherlands,Gulden,5.67g,56204,1 Ducat (Trade Coinage),1960-1985,gold, Check dates
+Netherlands,Gulden,10g,24447,10 Gulden - Willem I,1818-1840,gold, Check dates
+Netherlands,Gulden,10g,95702,10 Gulden - Willem II,1842,gold, Check dates
+Netherlands,Gulden,10g,26721,10 Gulden - Willem III,1875,gold, Check dates
+Netherlands,Gulden,10g,8323,10 Gulden - Willem III,1876-1889,gold, Check dates
+Netherlands,Gulden,10g,37612,10 Gulden - Wilhelmina,1892-1897,gold, Check dates
+Netherlands,Gulden,10g,43776,10 Gulden - Wilhelmina,1898,gold, Check dates
+Netherlands,Gulden,10g,6553,10 Gulden - Wilhelmina,1911-1917,gold, Check dates
+Netherlands,Gulden,10g,24451,10 Gulden - Wilhelmina,1925-1933,gold, Check dates
+Netherlands,Gulden,10g,7946,10 Gulden - Juliana (Liberation),1970,silver, Check dates
+Netherlands,Gulden,10g,7947,10 Gulden - Juliana (Anniversary of Reign),1973,silver, Check dates
+Netherlands,Gulden,10g,7963,10 Gulden - Beatrix (Hugo de Groot),1995,silver, Check dates
+Netherlands,Gulden,10g,7964,10 Gulden - Beatrix (Jan Steen),1996,silver, Check dates
 Denmark,Krone,1o,5265,1 Øre - Christian IX,1874-1904,, Check dates
 Denmark,Krone,1o,9393,1 Øre - Frederik VIII,1907-1912,, Check dates
 Denmark,Krone,1o,8497,1 Øre - Christian X (Bronze),1913-1923,, Check dates
@@ -752,18 +752,18 @@ Denmark,Krone,5o,7890,5 Øre - Christian X (German Occupation; zinc),1942-1945,,
 Denmark,Krone,5o,1409,5 Øre - Frederik IX,1950-1964,, Check dates
 Denmark,Krone,5o,1000,5 Øre - Frederik IX,1960-1972,, Check dates
 Denmark,Krone,5o,1407,5 Øre - Margrethe II,1973-1988,, Check dates
-Denmark,Krone,10o,5567,10 Øre - Christian IX,1874-1905,, Check dates
-Denmark,Krone,10o,8496,10 Øre - Frederik VIII,1907-1912,, Check dates
-Denmark,Krone,10o,5568,10 Øre - Christian X (Silver),1914-1919,, Check dates
+Denmark,Krone,10o,5567,10 Øre - Christian IX,1874-1905,silver, Check dates
+Denmark,Krone,10o,8496,10 Øre - Frederik VIII,1907-1912,silver, Check dates
+Denmark,Krone,10o,5568,10 Øre - Christian X (Silver),1914-1919,silver, Check dates
 Denmark,Krone,10o,8495,10 Øre - Christian X (Copper-nickel),1920-1923,, Check dates
 Denmark,Krone,10o,1413,10 Øre - Christian X (Copper-nickel),1924-1947,, Check dates
 Denmark,Krone,10o,6903,10 Øre - Christian X (Zinc),1941-1945,, Check dates
 Denmark,Krone,10o,2133,10 Øre - Frederik IX,1948-1960,, Check dates
 Denmark,Krone,10o,981,10 Øre - Frederik IX,1960-1972,, Check dates
 Denmark,Krone,10o,1423,10 Øre - Margrethe II,1973-1988,, Check dates
-Denmark,Krone,25o,9392,25 Øre - Christian IX,1874-1905,, Check dates
-Denmark,Krone,25o,15562,25 Øre - Frederik VIII,1907-1911,, Check dates
-Denmark,Krone,25o,11634,25 Øre - Christian X (Silver),1913-1919,, Check dates
+Denmark,Krone,25o,9392,25 Øre - Christian IX,1874-1905,silver, Check dates
+Denmark,Krone,25o,15562,25 Øre - Frederik VIII,1907-1911,silver, Check dates
+Denmark,Krone,25o,11634,25 Øre - Christian X (Silver),1913-1919,silver, Check dates
 Denmark,Krone,25o,14553,25 Øre - Christian X (Copper-nickel),1920-1922,, Check dates
 Denmark,Krone,25o,3803,25 Øre - Christian X (Copper-nickel),1924-1947,, Check dates
 Denmark,Krone,25o,8114,25 Øre - Christian X (Zinc),1941-1945,, Check dates
@@ -774,8 +774,8 @@ Denmark,Krone,25o,1411,25 Øre - Margrethe II,1973-1988,, Check dates
 Denmark,Krone,25o,1057,25 Øre,1990-2008,, Check dates
 Denmark,Krone,50o,14514,½ Krone - Christian X,1924-1940,, Check dates
 Denmark,Krone,50o,1415,50 Øre,1989-2023,, Check dates
-Denmark,Krone,1k,18141,1 Krone - Christian IX,1875-1898,, Check dates
-Denmark,Krone,1k,14539,1 Krone - Christian X,1915-1916,, Check dates
+Denmark,Krone,1k,18141,1 Krone - Christian IX,1875-1898,silver, Check dates
+Denmark,Krone,1k,14539,1 Krone - Christian X,1915-1916,silver, Check dates
 Denmark,Krone,1k,5064,1 Krone - Christian X,1924-1941,, Check dates
 Denmark,Krone,1k,4927,1 Krone - Christian X,1942-1947,, Check dates
 Denmark,Krone,1k,1414,1 Krone - Frederik IX,1947-1960,, Check dates
@@ -783,13 +783,13 @@ Denmark,Krone,1k,1408,1 Krone - Frederik IX,1960-1972,, Check dates
 Denmark,Krone,1k,1416,1 Krone - Margrethe II,1973-1989,, Check dates
 Denmark,Krone,1k,1417,1 Krone - Margrethe II,1992-2023,, Check dates
 Denmark,Krone,1k,536199,1 Krone - Frederik X,2025-2026,, Check dates
-Denmark,Krone,2k,8493,2 Kroner - Christian IX,1875-1899,, Check dates
-Denmark,Krone,2k,18163,2 Kroner - Christian IX (Silver Jubilee),1888,, Check dates
-Denmark,Krone,2k,18164,2 Kroner - Christian IX (Golden Wedding),1892,, Check dates
-Denmark,Krone,2k,18143,2 Kroner - Christian IX (40th Jubilee),1903,, Check dates
-Denmark,Krone,2k,14541,2 Kroner - Christian X (Throne Accession),1912,, Check dates
-Denmark,Krone,2k,14542,2 Kroner - Christian X,1915-1916,, Check dates
-Denmark,Krone,2k,14543,2 Kroner - Christian X (Silver Wedding),1923,, Check dates
+Denmark,Krone,2k,8493,2 Kroner - Christian IX,1875-1899,silver, Check dates
+Denmark,Krone,2k,18163,2 Kroner - Christian IX (Silver Jubilee),1888,silver, Check dates
+Denmark,Krone,2k,18164,2 Kroner - Christian IX (Golden Wedding),1892,silver, Check dates
+Denmark,Krone,2k,18143,2 Kroner - Christian IX (40th Jubilee),1903,silver, Check dates
+Denmark,Krone,2k,14541,2 Kroner - Christian X (Throne Accession),1912,silver, Check dates
+Denmark,Krone,2k,14542,2 Kroner - Christian X,1915-1916,silver, Check dates
+Denmark,Krone,2k,14543,2 Kroner - Christian X (Silver Wedding),1923,silver, Check dates
 Denmark,Krone,2k,4926,2 Kroner - Christian X,1924-1941,, Check dates
 Denmark,Krone,2k,1418,2 Kroner - Frederik IX,1947-1959,, Check dates
 Denmark,Krone,2k,1419,2 Kroner - Margrethe II,1992-2023,, Check dates
@@ -798,9 +798,9 @@ Denmark,Krone,5k,1420,5 Kroner - Frederik IX,1960-1972,, Check dates
 Denmark,Krone,5k,1421,5 Kroner - Margrethe II,1973-1988,, Check dates
 Denmark,Krone,5k,1422,5 Kroner - Margrethe II,1990-2023,, Check dates
 Denmark,Krone,5k,536202,5 Kroner - Frederik X,2025-2026,, Check dates
-Denmark,Krone,10k,26768,10 Kroner - Christian IX,1873-1900,, Check dates
-Denmark,Krone,10k,26769,10 Kroner - Frederik VIII,1908-1909,, Check dates
-Denmark,Krone,10k,39996,10 Kroner - Christian X,1913-1917,, Check dates
+Denmark,Krone,10k,26768,10 Kroner - Christian IX,1873-1900,gold, Check dates
+Denmark,Krone,10k,26769,10 Kroner - Frederik VIII,1908-1909,gold, Check dates
+Denmark,Krone,10k,39996,10 Kroner - Christian X,1913-1917,gold, Check dates
 Denmark,Krone,10k,2379,10 Kroner - Margrethe II (1st portrait),1979-1988,, Check dates
 Denmark,Krone,10k,11294,10 Kroner - Margrethe II (Crown Prince's Birthday; copper-nickel),1986,, Check dates
 Denmark,Krone,10k,817,10 Kroner - Margrethe II (2nd portrait),1989-1993,, Check dates
@@ -819,9 +819,9 @@ Denmark,Krone,10k,26011,10 Kroner - Margrethe II (5th portrait; 3rd arms),2011-2
 Denmark,Krone,10k,65243,10 Kroner - Margrethe II (5th portrait; 1st arms),2013-2022,, Check dates
 Denmark,Krone,10k,368747,10 Kroner - Margrethe II (6th portrait),2023,, Check dates
 Denmark,Krone,10k,536204,10 Kroner - Frederik X,2025-2026,, Check dates
-Denmark,Krone,20k,41928,20 Kroner - Christian IX,1873-1900,, Check dates
-Denmark,Krone,20k,26770,20 Kroner - Frederik VIII,1908-1912,, Check dates
-Denmark,Krone,20k,25627,20 Kroner - Christian X,1913-1931,, Check dates
+Denmark,Krone,20k,41928,20 Kroner - Christian IX,1873-1900,gold, Check dates
+Denmark,Krone,20k,26770,20 Kroner - Frederik VIII,1908-1912,gold, Check dates
+Denmark,Krone,20k,25627,20 Kroner - Christian X,1913-1931,gold, Check dates
 Denmark,Krone,20k,14554,20 Kroner - Margrethe II (Queen's 50th Birthday),1990,, Check dates
 Denmark,Krone,20k,1465,20 Kroner - Margrethe II (2nd portrait),1990-1993,, Check dates
 Denmark,Krone,20k,14555,20 Kroner - Margrethe II (Silver Wedding),1992,, Check dates
@@ -921,12 +921,12 @@ Belgium,Franc,10c,5561,10 Centimes - Léopold III (BELGIQUE-BELGIE),1938-1939,, 
 Belgium,Franc,10c,5431,10 Centimes - Leopold III (BELGIE-BELGIQUE),1939,, Check dates
 Belgium,Franc,10c,5328,10 Centimes - Léopold III (BELGIQUE-BELGIE),1941-1946,, Check dates
 Belgium,Franc,10c,1257,10 Centimes - Léopold III (BELGIE-BELGIQUE),1941-1946,, Check dates
-Belgium,Franc,20c,266,20 Centimes - Léopold I,1852-1858,, Check dates
+Belgium,Franc,20c,266,20 Centimes - Léopold I,1852-1858,silver, Check dates
 Belgium,Franc,20c,273,20 Centimes - Léopold I,1860-1861,, Check dates
 Belgium,Franc,20c,1878,20 Centimes (French text),1953-1963,, Check dates
 Belgium,Franc,20c,748,20 Centimes (Dutch text),1954-1960,, Check dates
-Belgium,Franc,25c,260,¼ Franc - Léopold I,1834-1844,, Check dates
-Belgium,Franc,25c,24913,¼ Franc - Léopold I,1849-1850,, Check dates
+Belgium,Franc,25c,260,¼ Franc - Léopold I,1834-1844,silver, Check dates
+Belgium,Franc,25c,24913,¼ Franc - Léopold I,1849-1850,silver, Check dates
 Belgium,Franc,25c,5323,25 Centimes - Léopold II (Dutch text),1908,, Check dates
 Belgium,Franc,25c,288,25 Centimes - Léopold II (French text),1908-1909,, Check dates
 Belgium,Franc,25c,292,25 Centimes - Albert I (Dutch text),1910-1929,, Check dates
@@ -938,30 +938,30 @@ Belgium,Franc,25c,5330,25 Centimes - Léopold III (BELGIQUE-BELGIE),1942-1946,, 
 Belgium,Franc,25c,5331,25 Centimes - Léopold III (BELGIE-BELGIQUE),1942-1946,, Check dates
 Belgium,Franc,25c,751,25 Centimes - Baudouin I (French text),1964-1975,, Check dates
 Belgium,Franc,25c,1368,25 Centimes - Baudouin I (Dutch text),1964-1975,, Check dates
-Belgium,Franc,50c,259,½ Franc - Léopold I,1833-1844,, Check dates
-Belgium,Franc,50c,24911,½ Franc - Léopold I,1847-1850,, Check dates
-Belgium,Franc,50c,284,50 Centimes - Léopold II (French text),1866-1899,, Check dates
-Belgium,Franc,50c,16053,50 Centimes - Léopold II (Dutch text),1866-1899,, Check dates
-Belgium,Franc,50c,1305,50 Centimes - Léopold II (French text),1901,, Check dates
-Belgium,Franc,50c,286,50 Centimes - Léopold II (Dutch text),1901,, Check dates
-Belgium,Franc,50c,285,50 Centimes - Léopold II (French text),1907-1909,, Check dates
-Belgium,Franc,50c,2139,50 Centimes - Léopold II (Dutch text),1907-1909,, Check dates
-Belgium,Franc,50c,492,50 Centimes - Albert I (French text),1910-1914,, Check dates
-Belgium,Franc,50c,491,50 Centimes - Albert I (Dutch text),1910-1914,, Check dates
+Belgium,Franc,50c,259,½ Franc - Léopold I,1833-1844,silver, Check dates
+Belgium,Franc,50c,24911,½ Franc - Léopold I,1847-1850,silver, Check dates
+Belgium,Franc,50c,284,50 Centimes - Léopold II (French text),1866-1899,silver, Check dates
+Belgium,Franc,50c,16053,50 Centimes - Léopold II (Dutch text),1866-1899,silver, Check dates
+Belgium,Franc,50c,1305,50 Centimes - Léopold II (French text),1901,silver, Check dates
+Belgium,Franc,50c,286,50 Centimes - Léopold II (Dutch text),1901,silver, Check dates
+Belgium,Franc,50c,285,50 Centimes - Léopold II (French text),1907-1909,silver, Check dates
+Belgium,Franc,50c,2139,50 Centimes - Léopold II (Dutch text),1907-1909,silver, Check dates
+Belgium,Franc,50c,492,50 Centimes - Albert I (French text),1910-1914,silver, Check dates
+Belgium,Franc,50c,491,50 Centimes - Albert I (Dutch text),1910-1914,silver, Check dates
 Belgium,Franc,50c,512,50 Centimes (German Occupation Coinage),1918,, Check dates
 Belgium,Franc,50c,510,50 Centimes (French text),1922-1933,, Check dates
 Belgium,Franc,50c,511,50 Centimes (Dutch text),1923-1934,, Check dates
 Belgium,Franc,50c,752,50 Centimes (Dutch text),1952-2001,, Check dates
 Belgium,Franc,50c,1239,50 Centimes (French text),1952-2001,, Check dates
-Belgium,Franc,1f,258,1 Franc - Léopold I,1833-1844,, Check dates
-Belgium,Franc,1f,24914,1 Franc - Léopold I,1849-1850,, Check dates
-Belgium,Franc,1f,282,1 Franc - Léopold II (French text),1866-1886,, Check dates
-Belgium,Franc,1f,281,1 Franc - Leopold II (Independence),1880,, Check dates
-Belgium,Franc,1f,7140,1 Franc - Léopold II (Dutch text),1886-1887,, Check dates
-Belgium,Franc,1f,283,1 Franc - Léopold II (French text),1904-1909,, Check dates
-Belgium,Franc,1f,5888,1 Franc - Léopold II (Dutch text),1904-1909,, Check dates
-Belgium,Franc,1f,490,1 Franc - Albert I (French text),1910-1918,, Check dates
-Belgium,Franc,1f,489,1 Franc - Albert I (Dutch text),1910-1918,, Check dates
+Belgium,Franc,1f,258,1 Franc - Léopold I,1833-1844,silver, Check dates
+Belgium,Franc,1f,24914,1 Franc - Léopold I,1849-1850,silver, Check dates
+Belgium,Franc,1f,282,1 Franc - Léopold II (French text),1866-1886,silver, Check dates
+Belgium,Franc,1f,281,1 Franc - Leopold II (Independence),1880,silver, Check dates
+Belgium,Franc,1f,7140,1 Franc - Léopold II (Dutch text),1886-1887,silver, Check dates
+Belgium,Franc,1f,283,1 Franc - Léopold II (French text),1904-1909,silver, Check dates
+Belgium,Franc,1f,5888,1 Franc - Léopold II (Dutch text),1904-1909,silver, Check dates
+Belgium,Franc,1f,490,1 Franc - Albert I (French text),1910-1918,silver, Check dates
+Belgium,Franc,1f,489,1 Franc - Albert I (Dutch text),1910-1918,silver, Check dates
 Belgium,Franc,1f,508,1 Franc (French text),1922-1934,, Check dates
 Belgium,Franc,1f,509,1 Franc (Dutch text),1922-1935,, Check dates
 Belgium,Franc,1f,1107,1 Franc (BELGIQUE-BELGIE),1939,, Check dates
@@ -974,29 +974,29 @@ Belgium,Franc,1f,1245,1 Franc - Baudouin I (French text),1989-1993,, Check dates
 Belgium,Franc,1f,755,1 Franc - Baudouin I (Dutch text),1989-1993,, Check dates
 Belgium,Franc,1f,1247,1 Franc - Albert II (French text),1994-2001,, Check dates
 Belgium,Franc,1f,756,1 Franc - Albert II (Dutch text),1994-2001,, Check dates
-Belgium,Franc,2f,24663,2 Francs - Léopold I,1834-1844,, Check dates
-Belgium,Franc,2f,24662,2 Francs - Léopold I,1848-1865,, Check dates
-Belgium,Franc,2f,38141,2 Francs (French text - Anniversary of Inauguration),1856,, Check dates
-Belgium,Franc,2f,38142,2 Francs (Dutch text - Anniversary of Inauguration),1856,, Check dates
-Belgium,Franc,2f,277,2 Francs - Léopold II (French text),1866-1868,, Check dates
-Belgium,Franc,2f,280,2 Francs (Independence),1880,, Check dates
-Belgium,Franc,2f,20448,2 Francs - Léopold II (Dutch text),1887,, Check dates
-Belgium,Franc,2f,278,2 Francs - Léopold II (French text),1904-1909,, Check dates
-Belgium,Franc,2f,279,2 Francs - Léopold II (Dutch text),1904-1909,, Check dates
-Belgium,Franc,2f,488,2 Francs - Albert I (French text),1910-1912,, Check dates
-Belgium,Franc,2f,487,2 Francs - Albert I (Dutch text),1911-1912,, Check dates
+Belgium,Franc,2f,24663,2 Francs - Léopold I,1834-1844,silver, Check dates
+Belgium,Franc,2f,24662,2 Francs - Léopold I,1848-1865,silver, Check dates
+Belgium,Franc,2f,38141,2 Francs (French text - Anniversary of Inauguration),1856,silver, Check dates
+Belgium,Franc,2f,38142,2 Francs (Dutch text - Anniversary of Inauguration),1856,silver, Check dates
+Belgium,Franc,2f,277,2 Francs - Léopold II (French text),1866-1868,silver, Check dates
+Belgium,Franc,2f,280,2 Francs (Independence),1880,silver, Check dates
+Belgium,Franc,2f,20448,2 Francs - Léopold II (Dutch text),1887,silver, Check dates
+Belgium,Franc,2f,278,2 Francs - Léopold II (French text),1904-1909,silver, Check dates
+Belgium,Franc,2f,279,2 Francs - Léopold II (Dutch text),1904-1909,silver, Check dates
+Belgium,Franc,2f,488,2 Francs - Albert I (French text),1910-1912,silver, Check dates
+Belgium,Franc,2f,487,2 Francs - Albert I (Dutch text),1911-1912,silver, Check dates
 Belgium,Franc,2f,506,2 Francs (French text),1923-1930,, Check dates
 Belgium,Franc,2f,507,2 Francs (Dutch text),1923-1930,, Check dates
 Belgium,Franc,2f,3103,2 Francs (Allied Occupation Coinage),1944,, Check dates
-Belgium,Franc,2f,102829,2 Francs (Allied Occupation Coinage; silver),1944,, Check dates
-Belgium,Franc,2.5f,262,2½ Francs - Léopold I (Small head),1848-1849,, Check dates
-Belgium,Franc,2.5f,296,2½ Francs - Léopold I (large head),1848-1865,, Check dates
-Belgium,Franc,5f,255,5 Francs - Léopold I,1832-1849,, Check dates
-Belgium,Franc,5f,261,5 Francs - Léopold I,1849-1865,, Check dates
-Belgium,Franc,5f,30255,5 Francs - Léopold I (Marriage of The Duke),1853,, Check dates
-Belgium,Franc,5f,24661,5 Francs - Léopold II (large head),1865-1868,, Check dates
-Belgium,Franc,5f,276,5 Francs - Léopold II (small head),1865-1878,, Check dates
-Belgium,Franc,5f,27258,5 Francs (50 Years of Belgium),1880,, Check dates
+Belgium,Franc,2f,102829,2 Francs (Allied Occupation Coinage; silver),1944,silver, Check dates
+Belgium,Franc,2.5f,262,2½ Francs - Léopold I (Small head),1848-1849,silver, Check dates
+Belgium,Franc,2.5f,296,2½ Francs - Léopold I (large head),1848-1865,silver, Check dates
+Belgium,Franc,5f,255,5 Francs - Léopold I,1832-1849,silver, Check dates
+Belgium,Franc,5f,261,5 Francs - Léopold I,1849-1865,silver, Check dates
+Belgium,Franc,5f,30255,5 Francs - Léopold I (Marriage of The Duke),1853,silver, Check dates
+Belgium,Franc,5f,24661,5 Francs - Léopold II (large head),1865-1868,silver, Check dates
+Belgium,Franc,5f,276,5 Francs - Léopold II (small head),1865-1878,silver, Check dates
+Belgium,Franc,5f,27258,5 Francs (50 Years of Belgium),1880,silver, Check dates
 Belgium,Franc,5f,504,1 Belga / 5 Francs - Albert I (Dutch text),1930-1933,, Check dates
 Belgium,Franc,5f,505,1 Belga / 5 Francs - Albert I (French text),1930-1934,, Check dates
 Belgium,Franc,5f,5889,5 Francs - Léopold III (Dutch text),1936,, Check dates
@@ -1011,46 +1011,46 @@ Belgium,Franc,5f,757,5 Francs - Baudouin I (French text),1986-1993,, Check dates
 Belgium,Franc,5f,1250,5 Francs - Baudouin I (Dutch text),1986-1993,, Check dates
 Belgium,Franc,5f,1253,5 Francs - Albert II (French text),1994-2001,, Check dates
 Belgium,Franc,5f,1252,5 Francs - Albert II (Dutch text),1994-2001,, Check dates
-Belgium,Franc,10f,24332,10 Francs - Léopold I,1849-1850,, Check dates
+Belgium,Franc,10f,24332,10 Francs - Léopold I,1849-1850,gold, Check dates
 Belgium,Franc,10f,503,2 Belga / 10 Francs (French text; Centennial of Belgium's Independence),1930,, Check dates
 Belgium,Franc,10f,502,2 Belga / 10 Francs (Dutch text; Centennial of Belgium's Independence),1930,, Check dates
 Belgium,Franc,10f,1358,10 Francs - Baudouin I (French text),1969-1979,, Check dates
 Belgium,Franc,10f,1872,10 Francs - Baudouin I (Dutch text),1969-1979,, Check dates
-Belgium,Franc,20f,11103,20 Francs - Léopold I,1864-1866,, Check dates
-Belgium,Franc,20f,13801,20 Francs - Léopold II (heavy coarser beard),1867-1870,, Check dates
-Belgium,Franc,20f,7499,20 Francs - Léopold II (finer beard),1870-1882,, Check dates
-Belgium,Franc,20f,11104,20 Francs - Albert I (French text),1914,, Check dates
-Belgium,Franc,20f,19913,20 Francs - Albert I (Dutch text),1914,, Check dates
+Belgium,Franc,20f,11103,20 Francs - Léopold I,1864-1866,gold, Check dates
+Belgium,Franc,20f,13801,20 Francs - Léopold II (heavy coarser beard),1867-1870,gold, Check dates
+Belgium,Franc,20f,7499,20 Francs - Léopold II (finer beard),1870-1882,gold, Check dates
+Belgium,Franc,20f,11104,20 Francs - Albert I (French text),1914,gold, Check dates
+Belgium,Franc,20f,19913,20 Francs - Albert I (Dutch text),1914,gold, Check dates
 Belgium,Franc,20f,500,4 Belga / 20 Francs - Albert I (French text),1931-1932,, Check dates
 Belgium,Franc,20f,501,4 Belga / 20 Francs - Albert I (Dutch text),1931-1932,, Check dates
-Belgium,Franc,20f,494,20 Francs - Albert I (French text),1933-1934,, Check dates
-Belgium,Franc,20f,493,20 Francs - Albert I (Dutch text),1933-1934,, Check dates
-Belgium,Franc,20f,2138,20 Francs - Léopold III,1934-1935,, Check dates
-Belgium,Franc,20f,1259,20 Francs (French text),1949-1955,, Check dates
-Belgium,Franc,20f,7285,20 Francs (Dutch text),1949-1955,, Check dates
+Belgium,Franc,20f,494,20 Francs - Albert I (French text),1933-1934,silver, Check dates
+Belgium,Franc,20f,493,20 Francs - Albert I (Dutch text),1933-1934,silver, Check dates
+Belgium,Franc,20f,2138,20 Francs - Léopold III,1934-1935,silver, Check dates
+Belgium,Franc,20f,1259,20 Francs (French text),1949-1955,silver, Check dates
+Belgium,Franc,20f,7285,20 Francs (Dutch text),1949-1955,silver, Check dates
 Belgium,Franc,20f,760,20 Francs - Baudouin I (French text),1980-1993,, Check dates
 Belgium,Franc,20f,753,20 Francs - Baudouin I (Dutch text),1980-1993,, Check dates
 Belgium,Franc,20f,1044,20 Francs - Albert II (French text),1994-2001,, Check dates
 Belgium,Franc,20f,1251,20 Francs - Albert II (Dutch text),1994-2001,, Check dates
-Belgium,Franc,25f,385292,25 Francs - Léopold I (Lettered Edge),1848,, Check dates
-Belgium,Franc,25f,24331,25 Francs - Léopold I (Reeded Edge),1848-1850,, Check dates
-Belgium,Franc,50f,18914,50 Francs (Brussels World's Fair 1935; Dutch text),1935,, Check dates
-Belgium,Franc,50f,7421,50 Francs (Brussels World's Fair 1935; French text),1935,, Check dates
-Belgium,Franc,50f,7141,50 Francs - Léopold III (BELGIQUE:BELGIE),1939-1940,, Check dates
-Belgium,Franc,50f,8310,50 Francs - Léopold III (BELGIE:BELGIQUE),1939-1940,, Check dates
-Belgium,Franc,50f,1870,50 Francs (French text),1948-1954,, Check dates
-Belgium,Franc,50f,1871,50 Francs (Dutch text),1948-1954,, Check dates
-Belgium,Franc,50f,6460,50 Francs - Baudouin I (Brussels World's Fair 1958; Dutch text),1958,, Check dates
-Belgium,Franc,50f,6459,50 Francs - Baudouin I (Brussels World's Fair 1958; French text),1958,, Check dates
-Belgium,Franc,50f,6461,50 Francs (King Baudouin's Marriage),1960,, Check dates
+Belgium,Franc,25f,385292,25 Francs - Léopold I (Lettered Edge),1848,gold, Check dates
+Belgium,Franc,25f,24331,25 Francs - Léopold I (Reeded Edge),1848-1850,gold, Check dates
+Belgium,Franc,50f,18914,50 Francs (Brussels World's Fair 1935; Dutch text),1935,silver, Check dates
+Belgium,Franc,50f,7421,50 Francs (Brussels World's Fair 1935; French text),1935,silver, Check dates
+Belgium,Franc,50f,7141,50 Francs - Léopold III (BELGIQUE:BELGIE),1939-1940,silver, Check dates
+Belgium,Franc,50f,8310,50 Francs - Léopold III (BELGIE:BELGIQUE),1939-1940,silver, Check dates
+Belgium,Franc,50f,1870,50 Francs (French text),1948-1954,silver, Check dates
+Belgium,Franc,50f,1871,50 Francs (Dutch text),1948-1954,silver, Check dates
+Belgium,Franc,50f,6460,50 Francs - Baudouin I (Brussels World's Fair 1958; Dutch text),1958,silver, Check dates
+Belgium,Franc,50f,6459,50 Francs - Baudouin I (Brussels World's Fair 1958; French text),1958,silver, Check dates
+Belgium,Franc,50f,6461,50 Francs (King Baudouin's Marriage),1960,silver, Check dates
 Belgium,Franc,50f,1254,50 Francs - Baudouin I (French text),1987-1993,, Check dates
 Belgium,Franc,50f,761,50 Francs - Baudouin I (Dutch text),1987-1993,, Check dates
 Belgium,Franc,50f,1256,50 Francs - Albert II (French text),1994-2001,, Check dates
 Belgium,Franc,50f,1255,50 Francs - Albert II (Dutch text),1994-2001,, Check dates
 Belgium,Franc,50f,6397,50 Francs - Albert II (European Football Championship; French text),2000,, Check dates
 Belgium,Franc,50f,8551,50 Francs - Albert II (European Football Championship; Dutch text),2000,, Check dates
-Belgium,Franc,100f,1877,100 Francs (Kings; Dutch text),1948-1951,, Check dates
-Belgium,Franc,100f,1876,100 Francs (Kings; French text),1948-1954,, Check dates
+Belgium,Franc,100f,1877,100 Francs (Kings; Dutch text),1948-1951,silver, Check dates
+Belgium,Franc,100f,1876,100 Francs (Kings; French text),1948-1954,silver, Check dates
 Norway,Krone,1o,4137,1 Øre - Oscar II,"1876-1878,1884,1885,1889,1891,1893,1897,1899,1902",,
 Norway,Krone,1o,24380,1 Øre - Haakon VII,1906-1907,, Check dates
 Norway,Krone,1o,4127,1 Øre - Haakon VII,1908-1952,, Check dates
@@ -1074,9 +1074,9 @@ Norway,Krone,5o,5051,5 Øre (German Occupation Coinage),1941-1945,, Check dates
 Norway,Krone,5o,5050,5 Øre - Haakon VII,1952-1957,, Check dates
 Norway,Krone,5o,1426,5 Øre - Olav V,1958-1973,, Check dates
 Norway,Krone,5o,1427,5 Øre,1973-1982,, Check dates
-Norway,Krone,10o,24384,10 Øre / 3 Skilling - Oscar II,1874-1875,, Check dates
-Norway,Krone,10o,15293,10 Øre - Oscar II,1875-1903,, Check dates
-Norway,Krone,10o,11444,10 Øre - Haakon VII,1909-1919,, Check dates
+Norway,Krone,10o,24384,10 Øre / 3 Skilling - Oscar II,1874-1875,silver, Check dates
+Norway,Krone,10o,15293,10 Øre - Oscar II,1875-1903,silver, Check dates
+Norway,Krone,10o,11444,10 Øre - Haakon VII,1909-1919,silver, Check dates
 Norway,Krone,10o,24383,10 Øre - Haakon VII,1920-1923,, Check dates
 Norway,Krone,10o,1456,10 Øre,1924-1951,, Check dates
 Norway,Krone,10o,3716,10 Øre (German Occupation Coinage),1941-1945,, Check dates
@@ -1085,9 +1085,9 @@ Norway,Krone,10o,1435,10 Øre - Haakon VII,1951-1957,, Check dates
 Norway,Krone,10o,19956,10 Øre - Olav V (Small letters),1958,, Check dates
 Norway,Krone,10o,1428,10 Øre - Olav V (Large letters),1959-1973,, Check dates
 Norway,Krone,10o,1429,10 Øre - Olav V,1974-1991,, Check dates
-Norway,Krone,25o,24386,25 Øre - Oscar II,1876,, Check dates
-Norway,Krone,25o,24390,25 Øre - Oscar II,1896-1904,, Check dates
-Norway,Krone,25o,23974,25 Øre - Haakon VII,1909-1919,, Check dates
+Norway,Krone,25o,24386,25 Øre - Oscar II,1876,silver, Check dates
+Norway,Krone,25o,24390,25 Øre - Oscar II,1896-1904,silver, Check dates
+Norway,Krone,25o,23974,25 Øre - Haakon VII,1909-1919,silver, Check dates
 Norway,Krone,25o,24391,25 Øre - Haakon VII,1921-1923,, Check dates
 Norway,Krone,25o,8716,25 Øre - Haakon VII,1921-1923,, Check dates
 Norway,Krone,25o,4129,25 Øre - Haakon VII,1924-1950,, Check dates
@@ -1096,9 +1096,9 @@ Norway,Krone,25o,6083,25 Øre (German Occupation Coinage),1943-1945,, Check date
 Norway,Krone,25o,1436,25 Øre - Haakon VII,1952-1957,, Check dates
 Norway,Krone,25o,1431,25 Øre - Olav V,1958-1973,, Check dates
 Norway,Krone,25o,3704,25 Øre - Olav V,1974-1982,, Check dates
-Norway,Krone,50o,24394,50 Øre / 15 Skilling - Oscar II,1874-1875,, Check dates
-Norway,Krone,50o,21165,50 Øre - Oscar II,1877-1904,, Check dates
-Norway,Krone,50o,1451,50 Øre - Haakon VII,1909-1919,, Check dates
+Norway,Krone,50o,24394,50 Øre / 15 Skilling - Oscar II,1874-1875,silver, Check dates
+Norway,Krone,50o,21165,50 Øre - Oscar II,1877-1904,silver, Check dates
+Norway,Krone,50o,1451,50 Øre - Haakon VII,1909-1919,silver, Check dates
 Norway,Krone,50o,3296,50 Øre - Haakon VII,1920-1923,, Check dates
 Norway,Krone,50o,1453,50 Øre - Haakon VII,1920-1923,, Check dates
 Norway,Krone,50o,1454,50 Øre - Haakon VII,1926-1949,, Check dates
@@ -1108,21 +1108,21 @@ Norway,Krone,50o,1437,50 Øre - Haakon VII,1953-1957,, Check dates
 Norway,Krone,50o,1438,50 Øre - Olav V,1958-1973,, Check dates
 Norway,Krone,50o,1439,50 Øre,1974-1996,, Check dates
 Norway,Krone,50o,1442,50 Øre,1996-2011,, Check dates
-Norway,Krone,1k,24395,1 Krone / 30 Skilling - Oscar II,1875,, Check dates
-Norway,Krone,1k,10301,1 Krone - Oscar II,1877-1904,, Check dates
-Norway,Krone,1k,14690,1 Krone - Haakon VII,1908-1917,, Check dates
+Norway,Krone,1k,24395,1 Krone / 30 Skilling - Oscar II,1875,silver, Check dates
+Norway,Krone,1k,10301,1 Krone - Oscar II,1877-1904,silver, Check dates
+Norway,Krone,1k,14690,1 Krone - Haakon VII,1908-1917,silver, Check dates
 Norway,Krone,1k,1440,1 Krone - Haakon VII,1925-1951,, Check dates
 Norway,Krone,1k,2769,1 Krone - Haakon VII,1951-1957,, Check dates
 Norway,Krone,1k,2399,1 Krone - Olav V,1958-1973,, Check dates
 Norway,Krone,1k,984,1 Krone - Olav V,1974-1991,, Check dates
 Norway,Krone,1k,1443,1 Krone - Harald V,1992-1996,, Check dates
 Norway,Krone,1k,1444,1 Krone - Harald V,1997-2016,, Check dates
-Norway,Krone,2k,15295,2 Kroner - Oscar II,1878-1904,, Check dates
-Norway,Krone,2k,24402,2 Kroner - Haakon VII (Independence; Type 1a - large Coat of Arms),1906,, Check dates
-Norway,Krone,2k,24922,2 Kroner - Haakon VII (Independence; Type 1b - small Coat of Arms),1907,, Check dates
-Norway,Krone,2k,24923,2 Kroner - Haakon VII (Independence; Type 2 - rifles on reverse),1907,, Check dates
-Norway,Krone,2k,13423,2 Kroner - Haakon VII,1908-1917,, Check dates
-Norway,Krone,2k,23426,"2 Kroner ""Mor Norge"" - Haakon VII (Constitution)",1914,, Check dates
+Norway,Krone,2k,15295,2 Kroner - Oscar II,1878-1904,silver, Check dates
+Norway,Krone,2k,24402,2 Kroner - Haakon VII (Independence; Type 1a - large Coat of Arms),1906,silver, Check dates
+Norway,Krone,2k,24922,2 Kroner - Haakon VII (Independence; Type 1b - small Coat of Arms),1907,silver, Check dates
+Norway,Krone,2k,24923,2 Kroner - Haakon VII (Independence; Type 2 - rifles on reverse),1907,silver, Check dates
+Norway,Krone,2k,13423,2 Kroner - Haakon VII,1908-1917,silver, Check dates
+Norway,Krone,2k,23426,"2 Kroner ""Mor Norge"" - Haakon VII (Constitution)",1914,silver, Check dates
 Norway,Krone,5k,1445,5 Kroner - Olav V (Type 1),1963-1973,, Check dates
 Norway,Krone,5k,1446,5 Kroner - Olav V (Type 2),1974-1988,, Check dates
 Norway,Krone,5k,14683,5 Kroner - Olav V (Krone Currency Anniversary),1975,, Check dates
@@ -1136,18 +1136,18 @@ Norway,Krone,5k,23231,5 Kroner - Harald V (United Nations),1995,, Check dates
 Norway,Krone,5k,14686,5 Kroner - Harald V (Return of Nansen from the Arctic),1996,, Check dates
 Norway,Krone,5k,14687,5 Kroner (Norwegian Postal Service),1997,, Check dates
 Norway,Krone,5k,1448,5 Kroner - Harald V,1998-2017,, Check dates
-Norway,Krone,10k,38995,10 Kroner / 2½ Speciedaler - Oscar II,1874,, Check dates
-Norway,Krone,10k,38992,10 Kroner - Oscar II,1877-1902,, Check dates
-Norway,Krone,10k,58612,10 Kroner - Haakon VII,1910,, Check dates
+Norway,Krone,10k,38995,10 Kroner / 2½ Speciedaler - Oscar II,1874,gold, Check dates
+Norway,Krone,10k,38992,10 Kroner - Oscar II,1877-1902,gold, Check dates
+Norway,Krone,10k,58612,10 Kroner - Haakon VII,1910,gold, Check dates
 Norway,Krone,10k,2398,10 Kroner - Olav V,1983-1991,, Check dates
 Norway,Krone,10k,1449,10 Kroner - Harald V,1995-2012,, Check dates
 Norway,Krone,10k,11072,10 Kroner - Harald V (Henrik Wergeland),2008,, Check dates
 Norway,Krone,10k,10941,10 Kroner - Harald V (Ole Bull),2010,, Check dates
 Norway,Krone,10k,23248,10 Kroner - Harald V (Norway University Anniversary),2011,, Check dates
 Norway,Krone,10k,44927,10 Kroner - Harald V (Universal Suffrage),2013,, Check dates
-Norway,Krone,20k,38994,20 Kroner / 5 Speciedaler - Oscar II,1874-1875,, Check dates
-Norway,Krone,20k,38993,20 Kroner - Oscar II,1876-1902,, Check dates
-Norway,Krone,20k,54419,20 Kroner - Haakon VII,1910,, Check dates
+Norway,Krone,20k,38994,20 Kroner / 5 Speciedaler - Oscar II,1874-1875,gold, Check dates
+Norway,Krone,20k,38993,20 Kroner - Oscar II,1876-1902,gold, Check dates
+Norway,Krone,20k,54419,20 Kroner - Haakon VII,1910,gold, Check dates
 Norway,Krone,20k,1450,20 Kroner - Harald V,1994-2009,, Check dates
 Norway,Krone,20k,6858,20 Kroner - Harald V (Akershus),1999,,
 Norway,Krone,20k,9779,20 Kroner - Harald V (Leif Ericson),1999,,
@@ -1190,40 +1190,40 @@ Sweden,Krona,5o,1494,5 Öre - Gustaf VI Adolf,1952-1971,, Check dates
 Sweden,Krona,5o,1508,5 Öre,1972-1973,, Check dates
 Sweden,Krona,5o,1467,5 Öre - Carl XVI Gustaf (Bronze),1976-1981,, Check dates
 Sweden,Krona,5o,6861,5 Öre - Carl XVI Gustaf (Brass),1981-1984,, Check dates
-Sweden,Krona,10o,10722,10 Öre - Oscar II,1874-1876,, Check dates
-Sweden,Krona,10o,13443,10 Öre - Oscar II,1880-1904,, Check dates
-Sweden,Krona,10o,10731,10 Öre - Oscar II,1907,, Check dates
-Sweden,Krona,10o,4035,10 Öre - Gustaf V,1909-1942,, Check dates
+Sweden,Krona,10o,10722,10 Öre - Oscar II,1874-1876,silver, Check dates
+Sweden,Krona,10o,13443,10 Öre - Oscar II,1880-1904,silver, Check dates
+Sweden,Krona,10o,10731,10 Öre - Oscar II,1907,silver, Check dates
+Sweden,Krona,10o,4035,10 Öre - Gustaf V,1909-1942,silver, Check dates
 Sweden,Krona,10o,4036,10 Öre - Gustaf V,1920-1947,, Check dates
-Sweden,Krona,10o,2787,10 Öre - Gustaf V,1942-1950,, Check dates
-Sweden,Krona,10o,1510,10 Öre,1952-1962,, Check dates
+Sweden,Krona,10o,2787,10 Öre - Gustaf V,1942-1950,silver, Check dates
+Sweden,Krona,10o,1510,10 Öre,1952-1962,silver, Check dates
 Sweden,Krona,10o,1504,10 Öre - Gustaf VI Adolf,1962-1973,, Check dates
 Sweden,Krona,10o,1466,10 Öre - Carl XVI Gustaf,1976-1991,, Check dates
-Sweden,Krona,25o,25785,25 Öre - Oscar II,1874-1878,, Check dates
-Sweden,Krona,25o,7575,25 Öre - Oscar II,1880-1905,, Check dates
-Sweden,Krona,25o,6152,25 Öre - Oscar II,1907,, Check dates
-Sweden,Krona,25o,1505,25 Öre - Gustaf V,1910-1941,, Check dates
+Sweden,Krona,25o,25785,25 Öre - Oscar II,1874-1878,silver, Check dates
+Sweden,Krona,25o,7575,25 Öre - Oscar II,1880-1905,silver, Check dates
+Sweden,Krona,25o,6152,25 Öre - Oscar II,1907,silver, Check dates
+Sweden,Krona,25o,1505,25 Öre - Gustaf V,1910-1941,silver, Check dates
 Sweden,Krona,25o,1511,25 Öre - Gustaf V,1921-1947,, Check dates
-Sweden,Krona,25o,1468,25 Öre - Gustaf V,1943-1950,, Check dates
-Sweden,Krona,25o,1029,25 Öre,1952-1961,, Check dates
+Sweden,Krona,25o,1468,25 Öre - Gustaf V,1943-1950,silver, Check dates
+Sweden,Krona,25o,1029,25 Öre,1952-1961,silver, Check dates
 Sweden,Krona,25o,1503,25 Öre - Gustaf VI Adolf,1962-1973,, Check dates
 Sweden,Krona,25o,1464,25 Öre - Carl XVI Gustaf,1976-1984,, Check dates
-Sweden,Krona,50o,19820,50 Öre - Oscar II,1875-1899,, Check dates
-Sweden,Krona,50o,5048,50 Öre - Oscar II,1906-1907,, Check dates
-Sweden,Krona,50o,6153,50 Öre - Gustaf V,1911-1939,, Check dates
+Sweden,Krona,50o,19820,50 Öre - Oscar II,1875-1899,silver, Check dates
+Sweden,Krona,50o,5048,50 Öre - Oscar II,1906-1907,silver, Check dates
+Sweden,Krona,50o,6153,50 Öre - Gustaf V,1911-1939,silver, Check dates
 Sweden,Krona,50o,1509,50 Öre - Gustaf V,1920-1947,, Check dates
-Sweden,Krona,50o,3966,50 Öre - Gustaf V,1943-1950,, Check dates
-Sweden,Krona,50o,4037,50 Öre,1952-1961,, Check dates
+Sweden,Krona,50o,3966,50 Öre - Gustaf V,1943-1950,silver, Check dates
+Sweden,Krona,50o,4037,50 Öre,1952-1961,silver, Check dates
 Sweden,Krona,50o,1502,50 Öre - Gustaf VI Adolf,1962-1973,, Check dates
 Sweden,Krona,50o,3380,50 Öre - Carl XVI Gustaf,1976-1991,, Check dates
 Sweden,Krona,50o,1507,50 Öre,1992-2009,, Check dates
-Sweden,Krona,1k,19141,"1 Krona - Oscar II (""O"" in title)",1875-1876,, Check dates
-Sweden,Krona,1k,15890,"1 Krona - Oscar II (""OCH"" in title)",1877-1889,, Check dates
-Sweden,Krona,1k,5049,1 Krona - Oscar II,1890-1904,, Check dates
-Sweden,Krona,1k,12987,1 Krona - Oscar II,1906-1907,, Check dates
-Sweden,Krona,1k,6154,1 Krona - Gustaf V,1910-1942,, Check dates
-Sweden,Krona,1k,1495,1 Krona - Gustaf V,1942-1950,, Check dates
-Sweden,Krona,1k,6860,1 Krona - Gustaf VI Adolf (Silver),1952-1968,, Check dates
+Sweden,Krona,1k,19141,"1 Krona - Oscar II (""O"" in title)",1875-1876,silver, Check dates
+Sweden,Krona,1k,15890,"1 Krona - Oscar II (""OCH"" in title)",1877-1889,silver, Check dates
+Sweden,Krona,1k,5049,1 Krona - Oscar II,1890-1904,silver, Check dates
+Sweden,Krona,1k,12987,1 Krona - Oscar II,1906-1907,silver, Check dates
+Sweden,Krona,1k,6154,1 Krona - Gustaf V,1910-1942,silver, Check dates
+Sweden,Krona,1k,1495,1 Krona - Gustaf V,1942-1950,silver, Check dates
+Sweden,Krona,1k,6860,1 Krona - Gustaf VI Adolf (Silver),1952-1968,silver, Check dates
 Sweden,Krona,1k,1516,1 Krona - Gustaf VI Adolf (Copper-nickel clad),1968-1973,, Check dates
 Sweden,Krona,1k,1513,1 Krona - Carl XVI Gustaf (Copper-nickel clad),1976-1981,, Check dates
 Sweden,Krona,1k,6862,1 Krona - Carl XVI Gustaf (Copper-nickel),1982-2000,, Check dates
@@ -1232,38 +1232,38 @@ Sweden,Krona,1k,2848,1 Krona - Carl XVI Gustaf,2001-2012,, Check dates
 Sweden,Krona,1k,9931,1 Krona - Carl XVI Gustaf (Separation from Finland),2009,, Check dates
 Sweden,Krona,1k,53288,1 Krona - Carl XVI Gustaf (40th Jubilee),2013,, Check dates
 Sweden,Krona,1k,88649,1 Krona - Carl XVI Gustaf,2016,, Check dates
-Sweden,Krona,2k,27781,"2 Kronor - Oscar II (""O"" in title)",1876-1880,, Check dates
-Sweden,Krona,2k,8388,"2 Kronor - Oscar II (""OCH"" in title)",1878-1880,, Check dates
-Sweden,Krona,2k,12989,2 Kronor - Oscar II,1890-1904,, Check dates
-Sweden,Krona,2k,27632,2 Kronor - Oscar II (Silver jubilee),1897,, Check dates
-Sweden,Krona,2k,7998,2 Kronor - Oscar II,1906-1907,, Check dates
-Sweden,Krona,2k,10916,2 Kronor - Oscar II (Golden Wedding),1907,, Check dates
-Sweden,Krona,2k,12990,2 Kronor - Gustaf V,1910-1940,, Check dates
-Sweden,Krona,2k,7402,2 Kronor - Gustaf V (Gustaf Vasa),1921,, Check dates
-Sweden,Krona,2k,12991,2 Kronor - Gustaf V (Death of Gustaf II Adolf),1932,, Check dates
-Sweden,Krona,2k,12992,2 Kronor - Gustaf V (Settlement of New Sweden),1938,, Check dates
-Sweden,Krona,2k,9671,2 Kronor - Gustaf V,1942-1950,, Check dates
-Sweden,Krona,2k,6193,2 Kronor - Gustaf VI Adolf (Silver),1952-1966,, Check dates
+Sweden,Krona,2k,27781,"2 Kronor - Oscar II (""O"" in title)",1876-1880,silver, Check dates
+Sweden,Krona,2k,8388,"2 Kronor - Oscar II (""OCH"" in title)",1878-1880,silver, Check dates
+Sweden,Krona,2k,12989,2 Kronor - Oscar II,1890-1904,silver, Check dates
+Sweden,Krona,2k,27632,2 Kronor - Oscar II (Silver jubilee),1897,silver, Check dates
+Sweden,Krona,2k,7998,2 Kronor - Oscar II,1906-1907,silver, Check dates
+Sweden,Krona,2k,10916,2 Kronor - Oscar II (Golden Wedding),1907,silver, Check dates
+Sweden,Krona,2k,12990,2 Kronor - Gustaf V,1910-1940,silver, Check dates
+Sweden,Krona,2k,7402,2 Kronor - Gustaf V (Gustaf Vasa),1921,silver, Check dates
+Sweden,Krona,2k,12991,2 Kronor - Gustaf V (Death of Gustaf II Adolf),1932,silver, Check dates
+Sweden,Krona,2k,12992,2 Kronor - Gustaf V (Settlement of New Sweden),1938,silver, Check dates
+Sweden,Krona,2k,9671,2 Kronor - Gustaf V,1942-1950,silver, Check dates
+Sweden,Krona,2k,6193,2 Kronor - Gustaf VI Adolf (Silver),1952-1966,silver, Check dates
 Sweden,Krona,2k,16615,2 Kronor - Gustaf VI Adolf (Copper-nickel),1968-1971,, Check dates
 Sweden,Krona,2k,88650,2 Kronor - Carl XVI Gustaf,2016-2020,, Check dates
-Sweden,Krona,5k,18066,5 Kronor - Oscar II,1881-1899,, Check dates
-Sweden,Krona,5k,37589,5 Kronor - Oscar II,1901,, Check dates
-Sweden,Krona,5k,34316,5 Kronor - Gustaf V,1920,, Check dates
-Sweden,Krona,5k,12994,5 Kronor - Gustaf VI Adolf,1954-1971,, Check dates
+Sweden,Krona,5k,18066,5 Kronor - Oscar II,1881-1899,gold, Check dates
+Sweden,Krona,5k,37589,5 Kronor - Oscar II,1901,gold, Check dates
+Sweden,Krona,5k,34316,5 Kronor - Gustaf V,1920,gold, Check dates
+Sweden,Krona,5k,12994,5 Kronor - Gustaf VI Adolf,1954-1971,silver, Check dates
 Sweden,Krona,5k,6195,5 Kronor - Gustaf VI Adolf,1972-1973,, Check dates
 Sweden,Krona,5k,2752,5 Kronor - Carl XVI Gustaf,1976-2009,, Check dates
 Sweden,Krona,5k,12997,5 Kronor - Carl XVI Gustaf (United Nations),1995,, Check dates
 Sweden,Krona,5k,88651,5 Kronor - Carl XVI Gustaf,2016-2024,, Check dates
-Sweden,Krona,10k,34317,"10 Kronor - Oscar II (""O"" in title)",1873-1876,, Check dates
-Sweden,Krona,10k,26541,"10 Kronor - Oscar II (""OCH"" in title)",1876-1895,, Check dates
-Sweden,Krona,10k,35510,10 Kronor - Oscar II,1901,, Check dates
+Sweden,Krona,10k,34317,"10 Kronor - Oscar II (""O"" in title)",1873-1876,gold, Check dates
+Sweden,Krona,10k,26541,"10 Kronor - Oscar II (""OCH"" in title)",1876-1895,gold, Check dates
+Sweden,Krona,10k,35510,10 Kronor - Oscar II,1901,gold, Check dates
 Sweden,Krona,10k,2750,10 Kronor - Carl XVI Gustaf,1991-2000,, Check dates
 Sweden,Krona,10k,6926,10 Kronor - Carl XVI Gustaf,2001-2009,, Check dates
-Sweden,Krona,20k,37765,"20 Kronor - Oscar II (""O"" in title; without middle shield)",1873-1876,, Check dates
-Sweden,Krona,20k,22193,"20 Kronor - Oscar II (""O"" in title; with middle shield)",1876-1877,, Check dates
-Sweden,Krona,20k,22272,"20 Kronor - Oscar II (""OCH"" in title)",1877-1899,, Check dates
-Sweden,Krona,20k,37778,20 Kronor - Oscar II,1900-1902,, Check dates
-Sweden,Krona,20k,28881,20 Kronor - Gustaf V,1925,, Check dates
+Sweden,Krona,20k,37765,"20 Kronor - Oscar II (""O"" in title; without middle shield)",1873-1876,gold, Check dates
+Sweden,Krona,20k,22193,"20 Kronor - Oscar II (""O"" in title; with middle shield)",1876-1877,gold, Check dates
+Sweden,Krona,20k,22272,"20 Kronor - Oscar II (""OCH"" in title)",1877-1899,gold, Check dates
+Sweden,Krona,20k,37778,20 Kronor - Oscar II,1900-1902,gold, Check dates
+Sweden,Krona,20k,28881,20 Kronor - Gustaf V,1925,gold, Check dates
 Finland,Markka,1p,22682,1 Penni - Alexander II,1864-1876,, Check dates
 Finland,Markka,1p,21952,1 Penni - Alexander III,1881-1894,, Check dates
 Finland,Markka,1p,6796,1 Penni - Nicholas II,1895-1916,, Check dates
@@ -1283,42 +1283,42 @@ Finland,Markka,10p,10388,10 Penniä (Civil War Coinage),1917,, Check dates
 Finland,Markka,10p,7023,10 Pennia,1919-1940,, Check dates
 Finland,Markka,10p,7613,10 Pennia (with center hole),1941-1943,, Check dates
 Finland,Markka,10p,7050,10 Pennia (with center hole),1943-1945,, Check dates
-Finland,Markka,25p,21085,25 Penniä (with crown),1865-1917,, Check dates
-Finland,Markka,25p,10389,25 Pennia (Civil War Coinage; without crown),1917,, Check dates
+Finland,Markka,25p,21085,25 Penniä (with crown),1865-1917,silver, Check dates
+Finland,Markka,25p,10389,25 Pennia (Civil War Coinage; without crown),1917,silver, Check dates
 Finland,Markka,25p,8725,25 Pennia,1921-1940,, Check dates
 Finland,Markka,25p,5846,25 Pennia,1940-1943,, Check dates
 Finland,Markka,25p,9254,25 Pennia,1943-1945,, Check dates
-Finland,Markka,50p,96973,50 Pennia (large lettering),1864-1871,, Check dates
-Finland,Markka,50p,7825,50 Penniä,1872-1917,, Check dates
-Finland,Markka,50p,10390,50 Pennia (Civil War Coinage; without crown),1917,, Check dates
+Finland,Markka,50p,96973,50 Pennia (large lettering),1864-1871,silver, Check dates
+Finland,Markka,50p,7825,50 Penniä,1872-1917,silver, Check dates
+Finland,Markka,50p,10390,50 Pennia (Civil War Coinage; without crown),1917,silver, Check dates
 Finland,Markka,50p,7144,50 Pennia,1921-1940,, Check dates
 Finland,Markka,50p,7827,50 Pennia,1940-1943,, Check dates
 Finland,Markka,50p,7826,50 Pennia,1943-1948,, Check dates
-Finland,Markka,1m,96976,1 Markka (large lettering),1864-1870,, Check dates
-Finland,Markka,1m,4435,1 Markka,1872-1915,, Check dates
+Finland,Markka,1m,96976,1 Markka (large lettering),1864-1870,silver, Check dates
+Finland,Markka,1m,4435,1 Markka,1872-1915,silver, Check dates
 Finland,Markka,1m,10391,1 Markka,1921-1924,, Check dates
 Finland,Markka,1m,7683,1 Markka,1928-1940,, Check dates
 Finland,Markka,1m,2371,1 Markka,1940-1951,, Check dates
 Finland,Markka,1m,7685,1 Markka,1943-1952,, Check dates
 Finland,Markka,1m,7689,1 Markka,1952-1953,, Check dates
 Finland,Markka,1m,5058,1 Markka,1953-1962,, Check dates
-Finland,Markka,2m,32440,2 Markkaa,1865-1908,, Check dates
+Finland,Markka,2m,32440,2 Markkaa,1865-1908,silver, Check dates
 Finland,Markka,5m,6599,5 Markkaa,1928-1946,, Check dates
 Finland,Markka,5m,8964,5 Markkaa,1946-1952,, Check dates
 Finland,Markka,5m,5683,5 Markkaa,1952-1953,, Check dates
 Finland,Markka,5m,5057,5 Markkaa,1953-1962,, Check dates
-Finland,Markka,10m,22278,10 Markkaa,1878-1913,, Check dates
+Finland,Markka,10m,22278,10 Markkaa,1878-1913,gold, Check dates
 Finland,Markka,10m,6626,10 Markkaa,1928-1939,, Check dates
 Finland,Markka,10m,7829,10 Markkaa,1952-1962,, Check dates
-Finland,Markka,20m,22279,20 Markkaa,1878-1913,, Check dates
+Finland,Markka,20m,22279,20 Markkaa,1878-1913,gold, Check dates
 Finland,Markka,20m,11013,20 Markkaa,1931-1939,, Check dates
 Finland,Markka,20m,1062,20 Markkaa,1952-1962,, Check dates
 Finland,Markka,50m,7828,50 Markkaa,1952-1962,, Check dates
-Finland,Markka,100m,34567,100 Markkaa,1926,, Check dates
-Finland,Markka,100m,11011,100 Markkaa,1956-1960,, Check dates
-Finland,Markka,200m,22280,200 Markkaa,1926,, Check dates
-Finland,Markka,200m,11012,200 Markkaa,1956-1959,, Check dates
-Finland,Markka,500m,10394,500 Markkaa (Olympic Games),1951-1952,, Check dates
+Finland,Markka,100m,34567,100 Markkaa,1926,gold, Check dates
+Finland,Markka,100m,11011,100 Markkaa,1956-1960,silver, Check dates
+Finland,Markka,200m,22280,200 Markkaa,1926,gold, Check dates
+Finland,Markka,200m,11012,200 Markkaa,1956-1959,silver, Check dates
+Finland,Markka,500m,10394,500 Markkaa (Olympic Games),1951-1952,silver, Check dates
 Finland,New Markka,1p,1059,1 Penni,1963-1969,, Check dates
 Finland,New Markka,1p,3280,1 Penni,1969-1979,, Check dates
 Finland,New Markka,5p,1532,5 Pennia,1963-1977,, Check dates
@@ -1329,7 +1329,7 @@ Finland,New Markka,10p,1008,10 Pennia,1990-2001,, Check dates
 Finland,New Markka,20p,1060,20 Pennia,1963-1990,, Check dates
 Finland,New Markka,50p,1529,50 Pennia,1963-1990,, Check dates
 Finland,New Markka,50p,4390,50 Pennia,1990-2001,, Check dates
-Finland,New Markka,1m,1528,1 Markka,1964-1968,, Check dates
+Finland,New Markka,1m,1528,1 Markka,1964-1968,silver, Check dates
 Finland,New Markka,1m,3737,1 Markka,1969-1993,, Check dates
 Finland,New Markka,1m,1527,1 Markka,1993-2001,, Check dates
 Finland,New Markka,5m,10396,5 Markkaa,1972-1978,, Check dates
@@ -1338,8 +1338,8 @@ Finland,New Markka,5m,7379,5 Markkaa,1992-2001,, Check dates
 Finland,New Markka,10m,3279,10 Markkaa,1993-2001,, Check dates
 Finland,New Markka,10m,12393,10 Markkaa (Finland's European Union membership),1995,,
 Finland,New Markka,10m,34839,10 Markkaa (European Union Presidency),1999,,
-Austria,Krone,20k,299144,20 Kronen,1923-1924,,
-Austria,Krone,100k,33408,100 Kronen,1923-1924,,
+Austria,Krone,20k,299144,20 Kronen,1923-1924,gold,
+Austria,Krone,100k,33408,100 Kronen,1923-1924,gold,
 Austria,Krone,100k,3834,100 Kronen,1923-1924,,
 Austria,Krone,200k,5319,200 Kronen,1924,,
 Austria,Krone,1000k,5743,1000 Kronen,1924,,
@@ -1347,27 +1347,27 @@ Austria,First Schilling,1g,1942,1 Groschen,1925-1938,, Check dates
 Austria,First Schilling,2g,1944,2 Groschen,1925-1938,, Check dates
 Austria,First Schilling,5g,5318,5 Groschen,1931-1938,, Check dates
 Austria,First Schilling,10g,2347,10 Groschen,1925-1929,, Check dates
-Austria,First Schilling,50g,9781,½ Schilling,1924-1926,, Check dates
+Austria,First Schilling,50g,9781,½ Schilling,1924-1926,silver, Check dates
 Austria,First Schilling,50g,14764,"50 Groschen (""Nachtschilling"")",1934,, Check dates
 Austria,First Schilling,50g,9184,50 Groschen,1935-1936,, Check dates
-Austria,First Schilling,1s,9794,1 Schilling,1924,, Check dates
-Austria,First Schilling,1s,6223,1 Schilling,1925-1932,, Check dates
+Austria,First Schilling,1s,9794,1 Schilling,1924,silver, Check dates
+Austria,First Schilling,1s,6223,1 Schilling,1925-1932,silver, Check dates
 Austria,First Schilling,1s,10087,1 Schilling,1934-1935,, Check dates
-Austria,First Schilling,2s,10287,2 Schillings (Franz Schubert),1928,, Check dates
-Austria,First Schilling,2s,12316,2 Schillings (Theodor Billroth),1929,, Check dates
-Austria,First Schilling,2s,12317,2 Schillings (Walther von der Vogelweide),1930,, Check dates
-Austria,First Schilling,2s,12318,2 Schillings (Wolfgang Amadeus Mozart),1931,, Check dates
-Austria,First Schilling,2s,12319,2 Schillings (Joseph Haydn),1932,, Check dates
-Austria,First Schilling,2s,12320,2 Schillings (Ignaz Seipel),1933,, Check dates
-Austria,First Schilling,2s,12321,2 Schillings (Death of Engelbert Dollfuss),1934,, Check dates
-Austria,First Schilling,2s,12322,2 Schillings (Death of Karl Lueger),1935,, Check dates
-Austria,First Schilling,2s,12323,2 Schillings (Prince Eugen of Savoy),1936,, Check dates
-Austria,First Schilling,2s,12324,2 Schillings (St. Karl Church),1937,, Check dates
-Austria,First Schilling,5s,14765,5 Schilling,1934-1936,, Check dates
-Austria,First Schilling,25s,14763,25 Schilling,1926-1934,, Check dates
-Austria,First Schilling,25s,33407,25 Schilling (St. Leopold),1935-1938,, Check dates
-Austria,First Schilling,100s,15149,100 Schilling,1926-1934,, Check dates
-Austria,First Schilling,100s,33406,100 Schilling (Magna Mater),1935-1938,, Check dates
+Austria,First Schilling,2s,10287,2 Schillings (Franz Schubert),1928,silver,
+Austria,First Schilling,2s,12316,2 Schillings (Theodor Billroth),1929,silver,
+Austria,First Schilling,2s,12317,2 Schillings (Walther von der Vogelweide),1930,silver,
+Austria,First Schilling,2s,12318,2 Schillings (Wolfgang Amadeus Mozart),1931,silver,
+Austria,First Schilling,2s,12319,2 Schillings (Joseph Haydn),1932,silver,
+Austria,First Schilling,2s,12320,2 Schillings (Ignaz Seipel),1933,silver,
+Austria,First Schilling,2s,12321,2 Schillings (Death of Engelbert Dollfuss),1934,silver,
+Austria,First Schilling,2s,12322,2 Schillings (Death of Karl Lueger),1935,silver,
+Austria,First Schilling,2s,12323,2 Schillings (Prince Eugen of Savoy),1936,silver,
+Austria,First Schilling,2s,12324,2 Schillings (St. Karl Church),1937,silver,
+Austria,First Schilling,5s,14765,5 Schilling,1934-1936,silver, Check dates
+Austria,First Schilling,25s,14763,25 Schilling,1926-1934,gold, Check dates
+Austria,First Schilling,25s,33407,25 Schilling (St. Leopold),1935-1938,gold, Check dates
+Austria,First Schilling,100s,15149,100 Schilling,1926-1934,gold, Check dates
+Austria,First Schilling,100s,33406,100 Schilling (Magna Mater),1935-1938,gold, Check dates
 Austria,Second Schilling,1g,746,1 Groschen,1947,,
 Austria,Second Schilling,2g,745,2 Groschen,1950-1994,, Check dates
 Austria,Second Schilling,5g,744,5 Groschen,1948-1994,, Check dates
@@ -1380,9 +1380,9 @@ Austria,Second Schilling,1s,739,1 Schilling,1946-1957,, Check dates
 Austria,Second Schilling,1s,740,1 Schilling,1959-2001,, Check dates
 Austria,Second Schilling,2s,1943,2 Schilling,1946-1952,, Check dates
 Austria,Second Schilling,5s,1905,5 Schilling,1952-1957,, Check dates
-Austria,Second Schilling,5s,741,5 Schilling (Silver),1960-1968,, Check dates
+Austria,Second Schilling,5s,741,5 Schilling (Silver),1960-1968,silver, Check dates
 Austria,Second Schilling,5s,742,5 Schilling (Copper-nickel),1968-2001,, Check dates
-Austria,Second Schilling,10s,1941,10 Schilling (Silver),1957-1973,, Check dates
+Austria,Second Schilling,10s,1941,10 Schilling (Silver),1957-1973,silver, Check dates
 Austria,Second Schilling,10s,743,10 Schilling (Copper-nickel),1974-2001,, Check dates
 Austria,Second Schilling,20s,6635,20 Schilling (Nine Austrian Provinces),1980-1993,, Check dates
 Austria,Second Schilling,20s,6636,20 Schilling (Joseph Haydn),1982-1993,, Check dates
@@ -1454,11 +1454,11 @@ United Kingdom,Pound,0.5p,870,½ Penny - George VI (with 'IND:IMP'),1937-1948,, 
 United Kingdom,Pound,0.5p,3593,½ Penny - George VI (without 'IND:IMP'),1949-1952,, Check dates
 United Kingdom,Pound,0.5p,668,½ Penny - Elizabeth II (1st portrait; with 'BRITT:OMN'),1953,, Check dates
 United Kingdom,Pound,0.5p,5824,½ Penny - Elizabeth II (1st portrait; without 'BRITT:OMN'),1954-1970,, Check dates
-United Kingdom,Pound,1p,83492,1 Penny - George I (incl. Maundy),1716-1727,, Check dates
-United Kingdom,Pound,1p,13097,1 Penny - George II (incl. Maundy),1729-1760,, Check dates
-United Kingdom,Pound,1p,13144,1 Penny - George III (incl. Maundy),1763-1786,, Check dates
-United Kingdom,Pound,1p,24795,1 Penny - George III (Thin numerals; incl. Maundy),1792,, Check dates
-United Kingdom,Pound,1p,23649,1 Penny - George III (Normal numerals; incl. Maundy),1795-1800,, Check dates
+United Kingdom,Pound,1p,83492,1 Penny - George I (incl. Maundy),1716-1727,silver, Check dates
+United Kingdom,Pound,1p,13097,1 Penny - George II (incl. Maundy),1729-1760,silver, Check dates
+United Kingdom,Pound,1p,13144,1 Penny - George III (incl. Maundy),1763-1786,silver, Check dates
+United Kingdom,Pound,1p,24795,1 Penny - George III (Thin numerals; incl. Maundy),1792,silver, Check dates
+United Kingdom,Pound,1p,23649,1 Penny - George III (Normal numerals; incl. Maundy),1795-1800,silver, Check dates
 United Kingdom,Pound,1p,947,1 Penny - George III (2nd Issue; 'Cartwheel'),1797,, Check dates
 United Kingdom,Pound,1p,12981,1 Penny - George III (4th Issue),1806-1808,, Check dates
 United Kingdom,Pound,1p,8083,1 Penny - George IV (2nd issue),1825-1827,, Check dates
@@ -1474,97 +1474,97 @@ United Kingdom,Pound,1p,5985,1 Penny - George V (smaller portrait),1928-1936,, C
 United Kingdom,Pound,1p,669,1 Penny - George VI (with 'IND:IMP'),1937-1948,, Check dates
 United Kingdom,Pound,1p,7604,1 Penny - George VI (without 'IND:IMP'),1949-1952,, Check dates
 United Kingdom,Pound,1p,858,1 Penny - Elizabeth II (1st portrait; without 'BRITT:OMN'),1954-1970,, Check dates
-United Kingdom,Pound,1.5p,18048,1½ Pence - William IV (Colonial issue),1834-1837,, Check dates
-United Kingdom,Pound,1.5p,13826,1½ Pence - Victoria (1st portrait; Colonial issue),1838-1870,, Check dates
-United Kingdom,Pound,2p,27959,2 Pence - Anne (2nd bust; incl. Maundy),1703-1713,, Check dates
-United Kingdom,Pound,2p,83516,2 Pence - George I (incl. Maundy),1716-1727,, Check dates
-United Kingdom,Pound,2p,13098,2 Pence - George II (incl. Maundy),1729-1760,, Check dates
-United Kingdom,Pound,2p,12815,2 Pence - George III (incl. Maundy),1763-1786,, Check dates
-United Kingdom,Pound,2p,24847,2 Pence - George III (Thin numerals; incl. Maundy),1792,, Check dates
-United Kingdom,Pound,2p,24848,2 Pence - George III (Normal numerals; incl. Maundy),1795-1800,, Check dates
+United Kingdom,Pound,1.5p,18048,1½ Pence - William IV (Colonial issue),1834-1837,silver, Check dates
+United Kingdom,Pound,1.5p,13826,1½ Pence - Victoria (1st portrait; Colonial issue),1838-1870,silver, Check dates
+United Kingdom,Pound,2p,27959,2 Pence - Anne (2nd bust; incl. Maundy),1703-1713,silver, Check dates
+United Kingdom,Pound,2p,83516,2 Pence - George I (incl. Maundy),1716-1727,silver, Check dates
+United Kingdom,Pound,2p,13098,2 Pence - George II (incl. Maundy),1729-1760,silver, Check dates
+United Kingdom,Pound,2p,12815,2 Pence - George III (incl. Maundy),1763-1786,silver, Check dates
+United Kingdom,Pound,2p,24847,2 Pence - George III (Thin numerals; incl. Maundy),1792,silver, Check dates
+United Kingdom,Pound,2p,24848,2 Pence - George III (Normal numerals; incl. Maundy),1795-1800,silver, Check dates
 United Kingdom,Pound,2p,1287,2 Pence - George III (2nd issue; 'Cartwheel'),1797,, Check dates
-United Kingdom,Pound,2p,13207,2 Pence - Victoria (1st portrait; Colonial and Maundy issues),1838-1887,, Check dates
-United Kingdom,Pound,3p,27960,3 Pence - Anne (3rd bust; incl. Maundy),1707-1713,, Check dates
-United Kingdom,Pound,3p,83549,3 Pence - George I (incl. Maundy),1717-1727,, Check dates
-United Kingdom,Pound,3p,13099,3 Pence - George II (incl. Maundy),1729-1760,, Check dates
-United Kingdom,Pound,3p,13145,3 Pence - George III (incl. Maundy),1762-1786,, Check dates
-United Kingdom,Pound,3p,83550,3 Pence - George III (Thin numerals; incl. Maundy),1792,, Check dates
-United Kingdom,Pound,3p,83551,3 Pence - George III (Normal numerals; incl. Maundy),1795-1800,, Check dates
-United Kingdom,Pound,3p,10935,3 Pence - William IV (Maundy and Colonial issues),1831-1837,, Check dates
-United Kingdom,Pound,3p,4412,3 Pence - Victoria (1st portrait; incl. Maundy and Colonial),1838-1887,, Check dates
-United Kingdom,Pound,3p,5838,3 Pence - Victoria (2nd portrait; incl. Maundy),1887-1893,, Check dates
-United Kingdom,Pound,3p,5839,3 Pence - Victoria (3rd portrait; incl. Maundy),1893-1901,, Check dates
-United Kingdom,Pound,3p,9537,3 Pence - Edward VII (incl. Maundy),1902-1910,, Check dates
-United Kingdom,Pound,3p,21182,3 Pence - George V (1st issue; incl. Maundy),1911-1920,, Check dates
-United Kingdom,Pound,3p,2788,3 Pence - George V (2nd issue; incl. Maundy),1920-1927,, Check dates
-United Kingdom,Pound,3p,5650,3 Pence - George V (4th issue),1927-1936,, Check dates
-United Kingdom,Pound,3p,2840,3 Pence - George VI (incl. Colonial),1937-1945,, Check dates
+United Kingdom,Pound,2p,13207,2 Pence - Victoria (1st portrait; Colonial and Maundy issues),1838-1887,silver, Check dates
+United Kingdom,Pound,3p,27960,3 Pence - Anne (3rd bust; incl. Maundy),1707-1713,silver, Check dates
+United Kingdom,Pound,3p,83549,3 Pence - George I (incl. Maundy),1717-1727,silver, Check dates
+United Kingdom,Pound,3p,13099,3 Pence - George II (incl. Maundy),1729-1760,silver, Check dates
+United Kingdom,Pound,3p,13145,3 Pence - George III (incl. Maundy),1762-1786,silver, Check dates
+United Kingdom,Pound,3p,83550,3 Pence - George III (Thin numerals; incl. Maundy),1792,silver, Check dates
+United Kingdom,Pound,3p,83551,3 Pence - George III (Normal numerals; incl. Maundy),1795-1800,silver, Check dates
+United Kingdom,Pound,3p,10935,3 Pence - William IV (Maundy and Colonial issues),1831-1837,silver, Check dates
+United Kingdom,Pound,3p,4412,3 Pence - Victoria (1st portrait; incl. Maundy and Colonial),1838-1887,silver, Check dates
+United Kingdom,Pound,3p,5838,3 Pence - Victoria (2nd portrait; incl. Maundy),1887-1893,silver, Check dates
+United Kingdom,Pound,3p,5839,3 Pence - Victoria (3rd portrait; incl. Maundy),1893-1901,silver, Check dates
+United Kingdom,Pound,3p,9537,3 Pence - Edward VII (incl. Maundy),1902-1910,silver, Check dates
+United Kingdom,Pound,3p,21182,3 Pence - George V (1st issue; incl. Maundy),1911-1920,silver, Check dates
+United Kingdom,Pound,3p,2788,3 Pence - George V (2nd issue; incl. Maundy),1920-1927,silver, Check dates
+United Kingdom,Pound,3p,5650,3 Pence - George V (4th issue),1927-1936,silver, Check dates
+United Kingdom,Pound,3p,2840,3 Pence - George VI (incl. Colonial),1937-1945,silver, Check dates
 United Kingdom,Pound,3p,1020,3 Pence - George VI (with 'IND:IMP'),1937-1948,, Check dates
 United Kingdom,Pound,3p,6979,3 Pence - George VI (without 'IND:IMP'),1949-1952,, Check dates
 United Kingdom,Pound,3p,6965,3 Pence - Elizabeth II (1st portrait; with 'BRITT:OMN'),1953,, Check dates
 United Kingdom,Pound,3p,71,3 Pence - Elizabeth II (1st portrait; without 'BRITT:OMN'),1954-1970,, Check dates
-United Kingdom,Pound,4p,13059,4 Pence - Anne (incl. Maundy),1703-1713,, Check dates
-United Kingdom,Pound,4p,13082,4 Pence - George I (incl. Maundy),1717-1727,, Check dates
-United Kingdom,Pound,4p,13100,4 Pence - George II (incl. Maundy),1729-1760,, Check dates
-United Kingdom,Pound,4p,13156,4 Pence - George III (incl. Maundy),1763-1786,, Check dates
-United Kingdom,Pound,4p,13832,4 Pence - George III (Thin numerals; incl. Maundy),1792,, Check dates
-United Kingdom,Pound,4p,46322,4 Pence - George III (Normal numerals; incl. Maundy),1795-1800,, Check dates
-United Kingdom,Pound,4p,10563,4 Pence - William IV,1836-1837,, Check dates
-United Kingdom,Pound,4p,13209,4 Pence - Victoria (1st portrait),1837-1862,, Check dates
-United Kingdom,Pound,4p,41181,4 Pence - Victoria (2nd portrait; Colonial issue),1888,, Check dates
-United Kingdom,Pound,6p,23647,6 Pence - Anne (incl. 'Edinburgh' bust),1707-1710,, Check dates
-United Kingdom,Pound,6p,13064,6 Pence - Anne (Normal bust),1707-1711,, Check dates
-United Kingdom,Pound,6p,13083,6 Pence - George I,1717-1726,, Check dates
-United Kingdom,Pound,6p,27966,6 Pence - George II (Young bust),1728-1741,, Check dates
-United Kingdom,Pound,6p,13120,6 Pence - George II (Older bust),1743-1758,, Check dates
-United Kingdom,Pound,6p,3384,6 Pence - George III (Early coinage),1787,, Check dates
-United Kingdom,Pound,6p,13167,6 Pence - George III (New coinage),1816-1820,, Check dates
-United Kingdom,Pound,6p,13179,6 Pence - George IIII (1st reverse),1820-1821,, Check dates
-United Kingdom,Pound,6p,13186,6 Pence - George IIII (2nd reverse),1824-1826,, Check dates
-United Kingdom,Pound,6p,13196,6 Pence - George IV (3rd reverse),1826-1829,, Check dates
-United Kingdom,Pound,6p,4719,6 Pence - William IV,1831-1837,, Check dates
-United Kingdom,Pound,6p,13210,6 Pence - Victoria (1st portrait; 1st type),1838-1868,, Check dates
-United Kingdom,Pound,6p,13213,6 Pence - Victoria (1st portrait; 2nd type),1867-1880,, Check dates
-United Kingdom,Pound,6p,8477,6 Pence - Victoria (1st portrait; 3rd type),1880-1887,, Check dates
-United Kingdom,Pound,6p,4722,6 Pence - Victoria (2nd portrait; 1st reverse),1887,, Check dates
-United Kingdom,Pound,6p,8479,6 Pence - Victoria (2nd portrait; 2nd reverse),1887-1893,, Check dates
-United Kingdom,Pound,6p,4718,6 Pence - Victoria (3rd portrait),1893-1901,, Check dates
-United Kingdom,Pound,6p,4211,6 Pence - Edward VII,1902-1910,, Check dates
-United Kingdom,Pound,6p,4929,6 Pence - George V (1st coinage),1911-1920,, Check dates
-United Kingdom,Pound,6p,21938,6 Pence - George V (2nd coinage),1920-1926,, Check dates
-United Kingdom,Pound,6p,2344,6 Pence - George V (3rd coinage; Modified Effigy),1926-1927,, Check dates
-United Kingdom,Pound,6p,575,6 Pence - George V (4th coinage),1927-1936,, Check dates
-United Kingdom,Pound,6p,1125,6 Pence - George VI (1st coinage),1937-1946,, Check dates
+United Kingdom,Pound,4p,13059,4 Pence - Anne (incl. Maundy),1703-1713,silver, Check dates
+United Kingdom,Pound,4p,13082,4 Pence - George I (incl. Maundy),1717-1727,silver, Check dates
+United Kingdom,Pound,4p,13100,4 Pence - George II (incl. Maundy),1729-1760,silver, Check dates
+United Kingdom,Pound,4p,13156,4 Pence - George III (incl. Maundy),1763-1786,silver, Check dates
+United Kingdom,Pound,4p,13832,4 Pence - George III (Thin numerals; incl. Maundy),1792,silver, Check dates
+United Kingdom,Pound,4p,46322,4 Pence - George III (Normal numerals; incl. Maundy),1795-1800,silver, Check dates
+United Kingdom,Pound,4p,10563,4 Pence - William IV,1836-1837,silver, Check dates
+United Kingdom,Pound,4p,13209,4 Pence - Victoria (1st portrait),1837-1862,silver, Check dates
+United Kingdom,Pound,4p,41181,4 Pence - Victoria (2nd portrait; Colonial issue),1888,silver, Check dates
+United Kingdom,Pound,6p,23647,6 Pence - Anne (incl. 'Edinburgh' bust),1707-1710,silver, Check dates
+United Kingdom,Pound,6p,13064,6 Pence - Anne (Normal bust),1707-1711,silver, Check dates
+United Kingdom,Pound,6p,13083,6 Pence - George I,1717-1726,silver, Check dates
+United Kingdom,Pound,6p,27966,6 Pence - George II (Young bust),1728-1741,silver, Check dates
+United Kingdom,Pound,6p,13120,6 Pence - George II (Older bust),1743-1758,silver, Check dates
+United Kingdom,Pound,6p,3384,6 Pence - George III (Early coinage),1787,silver, Check dates
+United Kingdom,Pound,6p,13167,6 Pence - George III (New coinage),1816-1820,silver, Check dates
+United Kingdom,Pound,6p,13179,6 Pence - George IIII (1st reverse),1820-1821,silver, Check dates
+United Kingdom,Pound,6p,13186,6 Pence - George IIII (2nd reverse),1824-1826,silver, Check dates
+United Kingdom,Pound,6p,13196,6 Pence - George IV (3rd reverse),1826-1829,silver, Check dates
+United Kingdom,Pound,6p,4719,6 Pence - William IV,1831-1837,silver, Check dates
+United Kingdom,Pound,6p,13210,6 Pence - Victoria (1st portrait; 1st type),1838-1868,silver, Check dates
+United Kingdom,Pound,6p,13213,6 Pence - Victoria (1st portrait; 2nd type),1867-1880,silver, Check dates
+United Kingdom,Pound,6p,8477,6 Pence - Victoria (1st portrait; 3rd type),1880-1887,silver, Check dates
+United Kingdom,Pound,6p,4722,6 Pence - Victoria (2nd portrait; 1st reverse),1887,silver, Check dates
+United Kingdom,Pound,6p,8479,6 Pence - Victoria (2nd portrait; 2nd reverse),1887-1893,silver, Check dates
+United Kingdom,Pound,6p,4718,6 Pence - Victoria (3rd portrait),1893-1901,silver, Check dates
+United Kingdom,Pound,6p,4211,6 Pence - Edward VII,1902-1910,silver, Check dates
+United Kingdom,Pound,6p,4929,6 Pence - George V (1st coinage),1911-1920,silver, Check dates
+United Kingdom,Pound,6p,21938,6 Pence - George V (2nd coinage),1920-1926,silver, Check dates
+United Kingdom,Pound,6p,2344,6 Pence - George V (3rd coinage; Modified Effigy),1926-1927,silver, Check dates
+United Kingdom,Pound,6p,575,6 Pence - George V (4th coinage),1927-1936,silver, Check dates
+United Kingdom,Pound,6p,1125,6 Pence - George VI (1st coinage),1937-1946,silver, Check dates
 United Kingdom,Pound,6p,4003,6 Pence - George VI (2nd coinage),1947-1948,, Check dates
 United Kingdom,Pound,6p,877,6 Pence - George VI (3rd coinage),1949-1952,, Check dates
 United Kingdom,Pound,6p,6984,6 Pence - Elizabeth II (1st portrait; with 'BRITT:OMN'),1953,, Check dates
 United Kingdom,Pound,6p,576,6 Pence - Elizabeth II (1st portrait; without 'BRITT:OMN'),1954-1970,, Check dates
-United Kingdom,Pound,1s,83892,1 Shilling - Anne (2nd bust),1707-1708,, Check dates
-United Kingdom,Pound,1s,13066,1 Shilling - Anne ('Edinburgh' bust),1707-1709,, Check dates
-United Kingdom,Pound,1s,13065,1 Shilling - Anne (3rd bust),1707-1711,, Check dates
-United Kingdom,Pound,1s,13071,1 Shilling - Anne (4th bust),1710-1714,, Check dates
-United Kingdom,Pound,1s,13074,1 Shilling - George I (1st bust),1715-1723,, Check dates
-United Kingdom,Pound,1s,13088,1 Shilling - George I (2nd bust),1723-1727,, Check dates
-United Kingdom,Pound,1s,13093,1 Shilling - George II (Young bust),1727-1741,, Check dates
-United Kingdom,Pound,1s,13121,1 Shilling - George II (Older bust),1743-1758,, Check dates
-United Kingdom,Pound,1s,13146,1 Shilling - George III (Young bust; 'Northumberland Shilling'),1763,, Check dates
-United Kingdom,Pound,1s,13154,1 Shilling - George III (Older bust),1787-1798,, Check dates
-United Kingdom,Pound,1s,8476,1 Shilling - George III (New coinage),1816-1820,, Check dates
-United Kingdom,Pound,1s,23722,1 Shilling - George IV (1st portrait; 1st reverse),1820-1821,, Check dates
-United Kingdom,Pound,1s,13183,1 Shilling - George IV (1st portrait; 2nd reverse),1823-1825,, Check dates
-United Kingdom,Pound,1s,12811,1 Shilling - George IV (2nd portrait; 3rd reverse),1825-1829,, Check dates
-United Kingdom,Pound,1s,10595,1 Shilling - William IV,1831-1837,, Check dates
-United Kingdom,Pound,1s,7248,1 Shilling - Victoria (1st portrait; 'Young Head'),1838-1887,, Check dates
-United Kingdom,Pound,1s,5615,1 Shilling - Victoria (2nd portrait; 1st type),1887-1889,, Check dates
-United Kingdom,Pound,1s,10676,1 Shilling - Victoria (2nd portrait; 2nd type),1889-1892,, Check dates
-United Kingdom,Pound,1s,7172,1 Shilling - Victoria (3rd portrait; 'Old Head'),1893-1901,, Check dates
-United Kingdom,Pound,1s,13225,1 Shilling - Edward VII,1902-1910,, Check dates
-United Kingdom,Pound,1s,4717,1 Shilling - George V (1st type),1911-1919,, Check dates
-United Kingdom,Pound,1s,21941,1 Shilling - George V (2nd type),1920-1926,, Check dates
-United Kingdom,Pound,1s,4928,1 Shilling - George V (3rd type; modified effigy),1926-1927,, Check dates
-United Kingdom,Pound,1s,4416,1 Shilling - George V (4th type),1927-1936,, Check dates
-United Kingdom,Pound,1s,6982,1 Shilling - George VI (English crest; with 'IND:IMP'),1937-1946,, Check dates
-United Kingdom,Pound,1s,7246,1 Shilling - George VI (Scottish crest; with 'IND:IMP'),1937-1946,, Check dates
+United Kingdom,Pound,1s,83892,1 Shilling - Anne (2nd bust),1707-1708,silver, Check dates
+United Kingdom,Pound,1s,13066,1 Shilling - Anne ('Edinburgh' bust),1707-1709,silver, Check dates
+United Kingdom,Pound,1s,13065,1 Shilling - Anne (3rd bust),1707-1711,silver, Check dates
+United Kingdom,Pound,1s,13071,1 Shilling - Anne (4th bust),1710-1714,silver, Check dates
+United Kingdom,Pound,1s,13074,1 Shilling - George I (1st bust),1715-1723,silver, Check dates
+United Kingdom,Pound,1s,13088,1 Shilling - George I (2nd bust),1723-1727,silver, Check dates
+United Kingdom,Pound,1s,13093,1 Shilling - George II (Young bust),1727-1741,silver, Check dates
+United Kingdom,Pound,1s,13121,1 Shilling - George II (Older bust),1743-1758,silver, Check dates
+United Kingdom,Pound,1s,13146,1 Shilling - George III (Young bust; 'Northumberland Shilling'),1763,silver, Check dates
+United Kingdom,Pound,1s,13154,1 Shilling - George III (Older bust),1787-1798,silver, Check dates
+United Kingdom,Pound,1s,8476,1 Shilling - George III (New coinage),1816-1820,silver, Check dates
+United Kingdom,Pound,1s,23722,1 Shilling - George IV (1st portrait; 1st reverse),1820-1821,silver, Check dates
+United Kingdom,Pound,1s,13183,1 Shilling - George IV (1st portrait; 2nd reverse),1823-1825,silver, Check dates
+United Kingdom,Pound,1s,12811,1 Shilling - George IV (2nd portrait; 3rd reverse),1825-1829,silver, Check dates
+United Kingdom,Pound,1s,10595,1 Shilling - William IV,1831-1837,silver, Check dates
+United Kingdom,Pound,1s,7248,1 Shilling - Victoria (1st portrait; 'Young Head'),1838-1887,silver, Check dates
+United Kingdom,Pound,1s,5615,1 Shilling - Victoria (2nd portrait; 1st type),1887-1889,silver, Check dates
+United Kingdom,Pound,1s,10676,1 Shilling - Victoria (2nd portrait; 2nd type),1889-1892,silver, Check dates
+United Kingdom,Pound,1s,7172,1 Shilling - Victoria (3rd portrait; 'Old Head'),1893-1901,silver, Check dates
+United Kingdom,Pound,1s,13225,1 Shilling - Edward VII,1902-1910,silver, Check dates
+United Kingdom,Pound,1s,4717,1 Shilling - George V (1st type),1911-1919,silver, Check dates
+United Kingdom,Pound,1s,21941,1 Shilling - George V (2nd type),1920-1926,silver, Check dates
+United Kingdom,Pound,1s,4928,1 Shilling - George V (3rd type; modified effigy),1926-1927,silver, Check dates
+United Kingdom,Pound,1s,4416,1 Shilling - George V (4th type),1927-1936,silver, Check dates
+United Kingdom,Pound,1s,6982,1 Shilling - George VI (English crest; with 'IND:IMP'),1937-1946,silver, Check dates
+United Kingdom,Pound,1s,7246,1 Shilling - George VI (Scottish crest; with 'IND:IMP'),1937-1946,silver, Check dates
 United Kingdom,Pound,1s,2346,1 Shilling - George VI (English crest; with 'IND:IMP'),1947-1948,, Check dates
 United Kingdom,Pound,1s,1112,1 Shilling - George VI (Scottish crest; with 'IND:IMP'),1947-1948,, Check dates
 United Kingdom,Pound,1s,3335,1 Shilling - George VI (Scottish crest; without 'IND:IMP'),1949-1951,, Check dates
@@ -1573,135 +1573,135 @@ United Kingdom,Pound,1s,7183,1 Shilling - Elizabeth II (English shield; with 'BR
 United Kingdom,Pound,1s,8254,1 Shilling - Elizabeth II (Scottish shield; with 'BRITT:OMN'),1953,, Check dates
 United Kingdom,Pound,1s,882,1 Shilling - Elizabeth II (English shield; without 'BRITT:OMN'),1954-1970,, Check dates
 United Kingdom,Pound,1s,919,1 Shilling - Elizabeth II (Scottish shield; without 'BRITT:OMN'),1954-1970,, Check dates
-United Kingdom,Pound,2s,3609,2 Shillings - George VI (with 'IND:IMP'),1937-1946,, Check dates
+United Kingdom,Pound,2s,3609,2 Shillings - George VI (with 'IND:IMP'),1937-1946,silver, Check dates
 United Kingdom,Pound,2s,883,2 Shillings - George VI (with 'IND:IMP'),1947-1948,, Check dates
 United Kingdom,Pound,2s,884,2 Shillings - George VI (without 'IND:IMP'),1949-1951,, Check dates
 United Kingdom,Pound,2s,6981,2 Shillings - Elizabeth II (1st portrait; with 'BRITT:OMN'),1953,, Check dates
 United Kingdom,Pound,2s,885,2 Shillings - Elizabeth II (1st portrait; without 'BRITT:OMN'),1954-1970,, Check dates
-United Kingdom,Pound,1f,12805,1 Florin - Victoria (1st portrait; 'Godless' type),1848-1849,, Check dates
-United Kingdom,Pound,1f,4840,1 Florin - Victoria (1st portrait; 'Gothic' type),1851-1887,, Check dates
-United Kingdom,Pound,1f,13214,1 Florin - Victoria (2nd portrait),1887-1892,, Check dates
-United Kingdom,Pound,1f,12802,1 Florin - Victoria (3rd portrait),1893-1901,, Check dates
-United Kingdom,Pound,1f,4716,1 Florin - Edward VII,1902-1910,, Check dates
-United Kingdom,Pound,1f,4240,1 Florin - George V (1st issue),1911-1919,, Check dates
-United Kingdom,Pound,1f,21946,1 Florin - George V (2nd issue),1920-1926,, Check dates
-United Kingdom,Pound,1f,3470,1 Florin - George V (3rd issue),1927-1936,, Check dates
-United Kingdom,Pound,0.5c,13067,½ Crown - Anne (post-Union),1707-1714,, Check dates
-United Kingdom,Pound,0.5c,13075,½ Crown - George I,1715-1726,, Check dates
-United Kingdom,Pound,0.5c,13104,½ Crown - George II (Young bust),1731-1741,, Check dates
-United Kingdom,Pound,0.5c,13122,½ Crown - George II (Older bust),1743-1751,, Check dates
-United Kingdom,Pound,0.5c,13168,½ Crown - George III (1st portrait),1816-1817,, Check dates
-United Kingdom,Pound,0.5c,13169,½ Crown - George III (2nd portrait),1817-1820,, Check dates
-United Kingdom,Pound,0.5c,13178,½ Crown - George IV (1st portrait; 1st reverse),1820-1823,, Check dates
-United Kingdom,Pound,0.5c,13184,½ Crown - George IV (1st portrait; 2nd reverse),1823-1824,, Check dates
-United Kingdom,Pound,0.5c,13188,½ Crown - George IV (2nd portrait; 3rd reverse),1824-1829,, Check dates
-United Kingdom,Pound,0.5c,12808,½ Crown - William IV,1831-1837,, Check dates
-United Kingdom,Pound,0.5c,19488,½ Crown - Victoria (1st portrait; 1st type),1839-1864,, Check dates
-United Kingdom,Pound,0.5c,12819,½ Crown - Victoria (1st portrait; 2nd type),1874-1887,, Check dates
-United Kingdom,Pound,0.5c,8474,½ Crown - Victoria (2nd portrait),1887-1892,, Check dates
-United Kingdom,Pound,0.5c,7858,½ Crown - Victoria (3rd portrait),1893-1901,, Check dates
-United Kingdom,Pound,0.5c,12799,½ Crown - Edward VII,1902-1910,, Check dates
-United Kingdom,Pound,0.5c,3156,½ Crown - George V (1st type),1911-1919,, Check dates
-United Kingdom,Pound,0.5c,21964,½ Crown - George V (2nd type),1920-1926,, Check dates
-United Kingdom,Pound,0.5c,8120,½ Crown - George V (3rd type; Modified Effigy),1926-1927,, Check dates
-United Kingdom,Pound,0.5c,2754,½ Crown - George V (4th type),1927-1936,, Check dates
-United Kingdom,Pound,0.5c,7181,½ Crown - George VI (1st type),1937-1946,, Check dates
+United Kingdom,Pound,1fl,12805,1 Florin - Victoria (1st portrait; 'Godless' type),1848-1849,silver, Check dates
+United Kingdom,Pound,1fl,4840,1 Florin - Victoria (1st portrait; 'Gothic' type),1851-1887,silver, Check dates
+United Kingdom,Pound,1fl,13214,1 Florin - Victoria (2nd portrait),1887-1892,silver, Check dates
+United Kingdom,Pound,1fl,12802,1 Florin - Victoria (3rd portrait),1893-1901,silver, Check dates
+United Kingdom,Pound,1fl,4716,1 Florin - Edward VII,1902-1910,silver, Check dates
+United Kingdom,Pound,1fl,4240,1 Florin - George V (1st issue),1911-1919,silver, Check dates
+United Kingdom,Pound,1fl,21946,1 Florin - George V (2nd issue),1920-1926,silver, Check dates
+United Kingdom,Pound,1fl,3470,1 Florin - George V (3rd issue),1927-1936,silver, Check dates
+United Kingdom,Pound,0.5c,13067,½ Crown - Anne (post-Union),1707-1714,silver, Check dates
+United Kingdom,Pound,0.5c,13075,½ Crown - George I,1715-1726,silver, Check dates
+United Kingdom,Pound,0.5c,13104,½ Crown - George II (Young bust),1731-1741,silver, Check dates
+United Kingdom,Pound,0.5c,13122,½ Crown - George II (Older bust),1743-1751,silver, Check dates
+United Kingdom,Pound,0.5c,13168,½ Crown - George III (1st portrait),1816-1817,silver, Check dates
+United Kingdom,Pound,0.5c,13169,½ Crown - George III (2nd portrait),1817-1820,silver, Check dates
+United Kingdom,Pound,0.5c,13178,½ Crown - George IV (1st portrait; 1st reverse),1820-1823,silver, Check dates
+United Kingdom,Pound,0.5c,13184,½ Crown - George IV (1st portrait; 2nd reverse),1823-1824,silver, Check dates
+United Kingdom,Pound,0.5c,13188,½ Crown - George IV (2nd portrait; 3rd reverse),1824-1829,silver, Check dates
+United Kingdom,Pound,0.5c,12808,½ Crown - William IV,1831-1837,silver, Check dates
+United Kingdom,Pound,0.5c,19488,½ Crown - Victoria (1st portrait; 1st type),1839-1864,silver, Check dates
+United Kingdom,Pound,0.5c,12819,½ Crown - Victoria (1st portrait; 2nd type),1874-1887,silver, Check dates
+United Kingdom,Pound,0.5c,8474,½ Crown - Victoria (2nd portrait),1887-1892,silver, Check dates
+United Kingdom,Pound,0.5c,7858,½ Crown - Victoria (3rd portrait),1893-1901,silver, Check dates
+United Kingdom,Pound,0.5c,12799,½ Crown - Edward VII,1902-1910,silver, Check dates
+United Kingdom,Pound,0.5c,3156,½ Crown - George V (1st type),1911-1919,silver, Check dates
+United Kingdom,Pound,0.5c,21964,½ Crown - George V (2nd type),1920-1926,silver, Check dates
+United Kingdom,Pound,0.5c,8120,½ Crown - George V (3rd type; Modified Effigy),1926-1927,silver, Check dates
+United Kingdom,Pound,0.5c,2754,½ Crown - George V (4th type),1927-1936,silver, Check dates
+United Kingdom,Pound,0.5c,7181,½ Crown - George VI (1st type),1937-1946,silver, Check dates
 United Kingdom,Pound,0.5c,1295,½ Crown - George VI (2nd type),1947-1948,, Check dates
 United Kingdom,Pound,0.5c,1296,½ Crown - George VI (3rd type; no 'IND:IMP'),1949-1952,, Check dates
 United Kingdom,Pound,0.5c,9538,½ Crown - Elizabeth II (1st portrait; with 'BRITT:OMN'),1953,, Check dates
 United Kingdom,Pound,0.5c,1069,½ Crown - Elizabeth II (1st portrait; without 'BRITT:OMN'),1954-1970,, Check dates
-United Kingdom,Pound,2f,11098,2 Florins - Victoria (2nd portrait; 'Double Florin'),1887-1890,, Check dates
-United Kingdom,Pound,1c,13068,1 Crown - Anne (2nd bust),1707-1708,, Check dates
-United Kingdom,Pound,1c,27963,1 Crown - Anne (3rd bust),1713,, Check dates
-United Kingdom,Pound,1c,13078,1 Crown - George I,1716-1726,, Check dates
-United Kingdom,Pound,1c,13105,1 Crown - George II (Young bust),1732-1741,, Check dates
-United Kingdom,Pound,1c,13123,1 Crown - George II (Older bust),1743-1751,, Check dates
-United Kingdom,Pound,1c,13172,1 Crown - George III,1818-1820,, Check dates
-United Kingdom,Pound,1c,13181,1 Crown - George IV (1st portrait),1821-1822,, Check dates
-United Kingdom,Pound,1c,23652,1 Crown - Victoria (1st portrait),1839-1847,, Check dates
-United Kingdom,Pound,1c,11102,1 Crown - Victoria (2nd portrait),1887-1892,, Check dates
-United Kingdom,Pound,1c,12800,1 Crown - Victoria (3rd portrait),1893-1900,, Check dates
-United Kingdom,Pound,1c,2343,1 Crown - Edward VII,1902,, Check dates
-United Kingdom,Pound,1c,10337,1 Crown - George V (Silver Jubilee),1935,, Check dates
-United Kingdom,Pound,1c,8473,1 Crown - George VI (Coronation),1937,, Check dates
+United Kingdom,Pound,2fl,11098,2 Florins - Victoria (2nd portrait; 'Double Florin'),1887-1890,silver, Check dates
+United Kingdom,Pound,1c,13068,1 Crown - Anne (2nd bust),1707-1708,silver, Check dates
+United Kingdom,Pound,1c,27963,1 Crown - Anne (3rd bust),1713,silver, Check dates
+United Kingdom,Pound,1c,13078,1 Crown - George I,1716-1726,silver, Check dates
+United Kingdom,Pound,1c,13105,1 Crown - George II (Young bust),1732-1741,silver, Check dates
+United Kingdom,Pound,1c,13123,1 Crown - George II (Older bust),1743-1751,silver, Check dates
+United Kingdom,Pound,1c,13172,1 Crown - George III,1818-1820,silver, Check dates
+United Kingdom,Pound,1c,13181,1 Crown - George IV (1st portrait),1821-1822,silver, Check dates
+United Kingdom,Pound,1c,23652,1 Crown - Victoria (1st portrait),1839-1847,silver, Check dates
+United Kingdom,Pound,1c,11102,1 Crown - Victoria (2nd portrait),1887-1892,silver, Check dates
+United Kingdom,Pound,1c,12800,1 Crown - Victoria (3rd portrait),1893-1900,silver, Check dates
+United Kingdom,Pound,1c,2343,1 Crown - Edward VII,1902,silver, Check dates
+United Kingdom,Pound,1c,10337,1 Crown - George V (Silver Jubilee),1935,silver, Check dates
+United Kingdom,Pound,1c,8473,1 Crown - George VI (Coronation),1937,silver, Check dates
 United Kingdom,Pound,1c,6898,1 Crown - Elizabeth II (Churchill),1965,, Check dates
-United Kingdom,Pound,0.25g,13086,¼ Guinea - George I,1718,, Check dates
-United Kingdom,Pound,0.25g,13141,¼ Guinea - George III,1762,, Check dates
-United Kingdom,Pound,0.33g,13159,⅓ Guinea - George III,1797-1800,, Check dates
-United Kingdom,Pound,0.33g,13163,⅓ Guinea - George III,1801-1803,, Check dates
-United Kingdom,Pound,0.33g,13164,⅓ Guinea - George III,1804-1813,, Check dates
-United Kingdom,Pound,0.5s,13170,½ Sovereign - George III,1817-1820,, Check dates
-United Kingdom,Pound,0.5s,84706,½ Sovereign - George IV (1st reverse),1821,, Check dates
-United Kingdom,Pound,0.5s,23725,½ Sovereign - George IV (2nd reverse),1823-1825,, Check dates
-United Kingdom,Pound,0.5s,23726,½ Sovereign - George IV,1826-1828,, Check dates
-United Kingdom,Pound,0.5s,23733,½ Sovereign - William IV (small type),1831-1834,, Check dates
-United Kingdom,Pound,0.5s,40451,½ Sovereign - William IV (large type),1835-1837,, Check dates
-United Kingdom,Pound,0.5s,23736,½ Sovereign - Victoria (1st portrait),1838-1885,, Check dates
-United Kingdom,Pound,0.5s,13218,½ Sovereign - Victoria (2nd portrait),1887-1893,, Check dates
-United Kingdom,Pound,0.5s,13219,½ Sovereign - Victoria (3rd portrait),1893-1901,, Check dates
-United Kingdom,Pound,0.5s,5502,½ Sovereign - Edward VII,1902-1910,, Check dates
-United Kingdom,Pound,0.5s,13258,½ Sovereign - George V,1911-1915,, Check dates
-United Kingdom,Pound,0.5g,13076,½ Guinea - George I,1715-1724,, Check dates
-United Kingdom,Pound,0.5g,13090,½ Guinea - George I,1725-1727,, Check dates
-United Kingdom,Pound,0.5g,13095,½ Guinea - George II,1728-1739,, Check dates
-United Kingdom,Pound,0.5g,84721,½ Guinea - George II,1740-1746,, Check dates
-United Kingdom,Pound,0.5g,13125,½ Guinea - George II,1747-1760,, Check dates
-United Kingdom,Pound,0.5g,13142,½ Guinea - George III (1st portrait),1762-1763,, Check dates
-United Kingdom,Pound,0.5g,13149,½ Guinea - George III (2nd portrait),1764-1775,, Check dates
-United Kingdom,Pound,0.5g,169920,½ Guinea - George III (3rd portrait),1774-1775,, Check dates
-United Kingdom,Pound,0.5g,13153,½ Guinea - George III (4th portrait),1775-1786,, Check dates
-United Kingdom,Pound,0.5g,13157,½ Guinea - George III (5th portrait),1787-1800,, Check dates
-United Kingdom,Pound,0.5g,27969,½ Guinea - George III (6th portrait),1801-1803,, Check dates
-United Kingdom,Pound,0.5g,13165,½ Guinea - George III (7th portrait),1804-1813,, Check dates
-United Kingdom,Pound,0.5g,13069,½ Guinea - Anne,1707-1714,, Check dates
-United Kingdom,Pound,1s,13171,1 Sovereign - George III,1817-1820,, Check dates
-United Kingdom,Pound,1s,13182,1 Sovereign - George IV,1821-1825,, Check dates
-United Kingdom,Pound,1s,13189,1 Sovereign - George IV,1825-1830,, Check dates
-United Kingdom,Pound,1s,12807,1 Sovereign - William IV,1831-1837,, Check dates
-United Kingdom,Pound,1s,5760,1 Sovereign - Victoria (1st portrait; Shield),1838-1874,, Check dates
-United Kingdom,Pound,1s,1526,1 Sovereign - Victoria (1st portrait; St George),1871-1885,, Check dates
-United Kingdom,Pound,1s,12816,1 Sovereign - Victoria (2nd portrait),1887-1892,, Check dates
-United Kingdom,Pound,1s,4024,1 Sovereign - Victoria (3rd portrait),1893-1901,, Check dates
-United Kingdom,Pound,1s,13226,1 Sovereign - Edward VII,1902-1910,, Check dates
-United Kingdom,Pound,1s,22058,1 Sovereign - Edward VII (Ottawa mint),1908-1910,, Check dates
-United Kingdom,Pound,1s,11463,1 Sovereign - George V,1911-1925,, Check dates
-United Kingdom,Pound,1s,46001,1 Sovereign - George V (Bombay mint),1918,, Check dates
-United Kingdom,Pound,1g,13079,1 Guinea - George I (4th portrait),1716-1723,, Check dates
-United Kingdom,Pound,1g,13089,1 Guinea - George I (5th portrait),1723-1727,, Check dates
-United Kingdom,Pound,1g,13094,1 Guinea - George II (1st young portrait),1727,, Check dates
-United Kingdom,Pound,1g,84953,1 Guinea - George II (1st young portrait),1727-1728,, Check dates
-United Kingdom,Pound,1g,27967,1 Guinea - George II (2nd young portrait),1729-1738,, Check dates
-United Kingdom,Pound,1g,13116,1 Guinea - George II (Intermediate portrait),1739-1746,, Check dates
-United Kingdom,Pound,1g,13126,1 Guinea - George II (Older portrait),1747-1760,, Check dates
-United Kingdom,Pound,1g,82807,1 Guinea - George III (1st portrait),1761,, Check dates
-United Kingdom,Pound,1g,13148,1 Guinea - George III (2nd portrait),1763-1764,, Check dates
-United Kingdom,Pound,1g,82806,1 Guinea - George III (3rd portrait),1765-1773,, Check dates
-United Kingdom,Pound,1g,12814,1 Guinea - George III (4th portrait),1774-1786,, Check dates
-United Kingdom,Pound,1g,13158,1 Guinea - George III (5th portrait; 'Spade' Guinea),1787-1799,, Check dates
-United Kingdom,Pound,1g,13166,1 Guinea - George III (6th portrait),1813,, Check dates
-United Kingdom,Pound,1g,84836,1 Guinea - Anne (1st bust),1707-1708,, Check dates
-United Kingdom,Pound,1g,84837,1 Guinea - Anne (2nd bust),1707-1709,, Check dates
-United Kingdom,Pound,1g,13072,1 Guinea - Anne (3rd bust),1710-1714,, Check dates
-United Kingdom,Pound,1g,27964,1 Guinea - George I (1st portrait),1714,, Check dates
-United Kingdom,Pound,1g,13077,1 Guinea - George I (2nd portrait),1715,, Check dates
-United Kingdom,Pound,1g,84852,1 Guinea - George I (3rd portrait),1715-1716,, Check dates
-United Kingdom,Pound,2p,13185,2 Pounds - George IV,1823,, Check dates
-United Kingdom,Pound,2p,13217,2 Pounds - Victoria (2nd portrait),1887,, Check dates
-United Kingdom,Pound,2p,13220,2 Pounds - Victoria (3rd portrait),1893,, Check dates
-United Kingdom,Pound,2p,13227,2 Pounds - Edward VII,1902,, Check dates
-United Kingdom,Pound,2g,13084,2 Guineas - George I,1717-1726,, Check dates
-United Kingdom,Pound,2g,13115,2 Guineas - George II (Young portrait),1734-1739,, Check dates
-United Kingdom,Pound,2g,13117,2 Guineas - George II (Intermediate portrait),1739-1740,, Check dates
-United Kingdom,Pound,2g,82846,2 Guineas - George II (Older portrait),1748-1753,, Check dates
-United Kingdom,Pound,2g,13070,2 Guineas - Anne,1709-1714,, Check dates
-United Kingdom,Pound,5p,13216,5 Pounds - Victoria (2nd portrait),1887,, Check dates
-United Kingdom,Pound,5p,13221,5 Pounds - Victoria (3rd portrait),1893,, Check dates
-United Kingdom,Pound,5p,13228,5 Pounds - Edward VII,1902,, Check dates
-United Kingdom,Pound,5g,27965,5 Guineas - George I,1716-1726,, Check dates
-United Kingdom,Pound,5g,13101,5 Guineas - George II (Young portrait),1729-1741,, Check dates
-United Kingdom,Pound,5g,13124,5 Guineas - George II (Older portrait),1746-1753,, Check dates
-United Kingdom,Pound,5g,52720,5 Guineas - Anne (post-union shields),1706,, Check dates
-United Kingdom,Pound,5g,80825,5 Guineas - Anne,1711-1714,, Check dates
+United Kingdom,Pound,0.25g,13086,¼ Guinea - George I,1718,gold, Check dates
+United Kingdom,Pound,0.25g,13141,¼ Guinea - George III,1762,gold, Check dates
+United Kingdom,Pound,0.33g,13159,⅓ Guinea - George III,1797-1800,gold, Check dates
+United Kingdom,Pound,0.33g,13163,⅓ Guinea - George III,1801-1803,gold, Check dates
+United Kingdom,Pound,0.33g,13164,⅓ Guinea - George III,1804-1813,gold, Check dates
+United Kingdom,Pound,0.5s,13170,½ Sovereign - George III,1817-1820,gold, Check dates
+United Kingdom,Pound,0.5s,84706,½ Sovereign - George IV (1st reverse),1821,gold, Check dates
+United Kingdom,Pound,0.5s,23725,½ Sovereign - George IV (2nd reverse),1823-1825,gold, Check dates
+United Kingdom,Pound,0.5s,23726,½ Sovereign - George IV,1826-1828,gold, Check dates
+United Kingdom,Pound,0.5s,23733,½ Sovereign - William IV (small type),1831-1834,gold, Check dates
+United Kingdom,Pound,0.5s,40451,½ Sovereign - William IV (large type),1835-1837,gold, Check dates
+United Kingdom,Pound,0.5s,23736,½ Sovereign - Victoria (1st portrait),1838-1885,gold, Check dates
+United Kingdom,Pound,0.5s,13218,½ Sovereign - Victoria (2nd portrait),1887-1893,gold, Check dates
+United Kingdom,Pound,0.5s,13219,½ Sovereign - Victoria (3rd portrait),1893-1901,gold, Check dates
+United Kingdom,Pound,0.5s,5502,½ Sovereign - Edward VII,1902-1910,gold, Check dates
+United Kingdom,Pound,0.5s,13258,½ Sovereign - George V,1911-1915,gold, Check dates
+United Kingdom,Pound,0.5g,13076,½ Guinea - George I,1715-1724,gold, Check dates
+United Kingdom,Pound,0.5g,13090,½ Guinea - George I,1725-1727,gold, Check dates
+United Kingdom,Pound,0.5g,13095,½ Guinea - George II,1728-1739,gold, Check dates
+United Kingdom,Pound,0.5g,84721,½ Guinea - George II,1740-1746,gold, Check dates
+United Kingdom,Pound,0.5g,13125,½ Guinea - George II,1747-1760,gold, Check dates
+United Kingdom,Pound,0.5g,13142,½ Guinea - George III (1st portrait),1762-1763,gold, Check dates
+United Kingdom,Pound,0.5g,13149,½ Guinea - George III (2nd portrait),1764-1775,gold, Check dates
+United Kingdom,Pound,0.5g,169920,½ Guinea - George III (3rd portrait),1774-1775,gold, Check dates
+United Kingdom,Pound,0.5g,13153,½ Guinea - George III (4th portrait),1775-1786,gold, Check dates
+United Kingdom,Pound,0.5g,13157,½ Guinea - George III (5th portrait),1787-1800,gold, Check dates
+United Kingdom,Pound,0.5g,27969,½ Guinea - George III (6th portrait),1801-1803,gold, Check dates
+United Kingdom,Pound,0.5g,13165,½ Guinea - George III (7th portrait),1804-1813,gold, Check dates
+United Kingdom,Pound,0.5g,13069,½ Guinea - Anne,1707-1714,gold, Check dates
+United Kingdom,Pound,1s,13171,1 Sovereign - George III,1817-1820,gold, Check dates
+United Kingdom,Pound,1s,13182,1 Sovereign - George IV,1821-1825,gold, Check dates
+United Kingdom,Pound,1s,13189,1 Sovereign - George IV,1825-1830,gold, Check dates
+United Kingdom,Pound,1s,12807,1 Sovereign - William IV,1831-1837,gold, Check dates
+United Kingdom,Pound,1s,5760,1 Sovereign - Victoria (1st portrait; Shield),1838-1874,gold, Check dates
+United Kingdom,Pound,1s,1526,1 Sovereign - Victoria (1st portrait; St George),1871-1885,gold, Check dates
+United Kingdom,Pound,1s,12816,1 Sovereign - Victoria (2nd portrait),1887-1892,gold, Check dates
+United Kingdom,Pound,1s,4024,1 Sovereign - Victoria (3rd portrait),1893-1901,gold, Check dates
+United Kingdom,Pound,1s,13226,1 Sovereign - Edward VII,1902-1910,gold, Check dates
+United Kingdom,Pound,1s,22058,1 Sovereign - Edward VII (Ottawa mint),1908-1910,gold, Check dates
+United Kingdom,Pound,1s,11463,1 Sovereign - George V,1911-1925,gold, Check dates
+United Kingdom,Pound,1s,46001,1 Sovereign - George V (Bombay mint),1918,gold, Check dates
+United Kingdom,Pound,1g,13079,1 Guinea - George I (4th portrait),1716-1723,gold, Check dates
+United Kingdom,Pound,1g,13089,1 Guinea - George I (5th portrait),1723-1727,gold, Check dates
+United Kingdom,Pound,1g,13094,1 Guinea - George II (1st young portrait),1727,gold, Check dates
+United Kingdom,Pound,1g,84953,1 Guinea - George II (1st young portrait),1727-1728,gold, Check dates
+United Kingdom,Pound,1g,27967,1 Guinea - George II (2nd young portrait),1729-1738,gold, Check dates
+United Kingdom,Pound,1g,13116,1 Guinea - George II (Intermediate portrait),1739-1746,gold, Check dates
+United Kingdom,Pound,1g,13126,1 Guinea - George II (Older portrait),1747-1760,gold, Check dates
+United Kingdom,Pound,1g,82807,1 Guinea - George III (1st portrait),1761,gold, Check dates
+United Kingdom,Pound,1g,13148,1 Guinea - George III (2nd portrait),1763-1764,gold, Check dates
+United Kingdom,Pound,1g,82806,1 Guinea - George III (3rd portrait),1765-1773,gold, Check dates
+United Kingdom,Pound,1g,12814,1 Guinea - George III (4th portrait),1774-1786,gold, Check dates
+United Kingdom,Pound,1g,13158,1 Guinea - George III (5th portrait; 'Spade' Guinea),1787-1799,gold, Check dates
+United Kingdom,Pound,1g,13166,1 Guinea - George III (6th portrait),1813,gold, Check dates
+United Kingdom,Pound,1g,84836,1 Guinea - Anne (1st bust),1707-1708,gold, Check dates
+United Kingdom,Pound,1g,84837,1 Guinea - Anne (2nd bust),1707-1709,gold, Check dates
+United Kingdom,Pound,1g,13072,1 Guinea - Anne (3rd bust),1710-1714,gold, Check dates
+United Kingdom,Pound,1g,27964,1 Guinea - George I (1st portrait),1714,gold, Check dates
+United Kingdom,Pound,1g,13077,1 Guinea - George I (2nd portrait),1715,gold, Check dates
+United Kingdom,Pound,1g,84852,1 Guinea - George I (3rd portrait),1715-1716,gold, Check dates
+United Kingdom,Pound,2p,13185,2 Pounds - George IV,1823,gold, Check dates
+United Kingdom,Pound,2p,13217,2 Pounds - Victoria (2nd portrait),1887,gold, Check dates
+United Kingdom,Pound,2p,13220,2 Pounds - Victoria (3rd portrait),1893,gold, Check dates
+United Kingdom,Pound,2p,13227,2 Pounds - Edward VII,1902,gold, Check dates
+United Kingdom,Pound,2g,13084,2 Guineas - George I,1717-1726,gold, Check dates
+United Kingdom,Pound,2g,13115,2 Guineas - George II (Young portrait),1734-1739,gold, Check dates
+United Kingdom,Pound,2g,13117,2 Guineas - George II (Intermediate portrait),1739-1740,gold, Check dates
+United Kingdom,Pound,2g,82846,2 Guineas - George II (Older portrait),1748-1753,gold, Check dates
+United Kingdom,Pound,2g,13070,2 Guineas - Anne,1709-1714,gold, Check dates
+United Kingdom,Pound,5p,13216,5 Pounds - Victoria (2nd portrait),1887,gold, Check dates
+United Kingdom,Pound,5p,13221,5 Pounds - Victoria (3rd portrait),1893,gold, Check dates
+United Kingdom,Pound,5p,13228,5 Pounds - Edward VII,1902,gold, Check dates
+United Kingdom,Pound,5g,27965,5 Guineas - George I,1716-1726,gold, Check dates
+United Kingdom,Pound,5g,13101,5 Guineas - George II (Young portrait),1729-1741,gold, Check dates
+United Kingdom,Pound,5g,13124,5 Guineas - George II (Older portrait),1746-1753,gold, Check dates
+United Kingdom,Pound,5g,52720,5 Guineas - Anne (post-union shields),1706,gold, Check dates
+United Kingdom,Pound,5g,80825,5 Guineas - Anne,1711-1714,gold, Check dates
 United Kingdom,"Pound, decimalized",0.5p,856,½ New Penny - Elizabeth II (2nd portrait),1971-1981,, Check dates
 United Kingdom,"Pound, decimalized",0.5p,6899,½ Penny - Elizabeth II (2nd portrait),1982-1984,, Check dates
 United Kingdom,"Pound, decimalized",1p,665,1 New Penny - Elizabeth II (2nd portrait),1971-1981,, Check dates
