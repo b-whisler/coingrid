@@ -26,12 +26,22 @@ td:has(a) {
 	background-color:white;
 }
 
+div[metal="gold"]{
+	background: repeating-linear-gradient( 45deg, gold, gold 10px, transparent 10px, transparent 20px );
+	background-color: white;
+}
+
+div[metal="silver"]{
+	background: repeating-linear-gradient( 45deg, silver, silver 10px, transparent 10px, transparent 20px );
+	background-color: white;
+}
+
 .collectedYear {
-	background-color: lightgreen;
+	background-color: lightgreen !important;
 }
 
 .collectedType {
-	background-color: lightblue;
+	background-color: lightblue !important;
 }
 
 td:has(.collectedYear) {
@@ -41,6 +51,8 @@ td:has(.collectedYear) {
 td:has(.collectedType) {
 	background-color: lightblue;
 }
+
+
 
 table, th, td {
 	border: 1px solid;

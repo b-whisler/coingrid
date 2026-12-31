@@ -39,7 +39,11 @@ const currencies = [["United States","Dollar"],
 ["Austria","First Schilling"],
 ["Austria","Second Schilling"],
 ["United Kingdom","Pound"],
-["United Kingdom","Pound, decimalized"]
+["United Kingdom","Pound, decimalized"],
+["Italy","Lira"],
+["Luxembourg","Franc"],
+["Switzerland","Franc"],
+["Spain","Peseta"]
 ];
 var countriesTemp = [];
 for (let i = 0; i < currencies.length; i++){
@@ -240,6 +244,12 @@ const updateTable = (currency) => {
 			let newDiv = document.createElement("div");
 			newDiv.setAttribute("NID",currencyCoins[coin]["N ID"]);
 			newDiv.setAttribute("Year",currencyCoins[coin]["YearsExpanded"][year]);
+			if (currencyCoins[coin]["Metal"].toLowerCase() == "silver"){
+				newDiv.setAttribute("Metal","silver");
+			} else if (currencyCoins[coin]["Metal"].toLowerCase() == "gold"){
+				newDiv.setAttribute("Metal","gold");
+			}
+			
 			newDiv.innerHTML = '<a href="https://en.numista.com/' + currencyCoins[coin]["N ID"] + '" target="_blank">' + currencyCoins[coin]["N ID"] + '</a>';
 			document.getElementById(currencyCoins[coin]["YearsExpanded"][year] + "_" + currencyCoins[coin]["Denomination"]).appendChild(newDiv);
 		}
